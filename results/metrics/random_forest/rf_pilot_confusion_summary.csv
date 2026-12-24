@@ -1,0 +1,4 @@
+Pilot ID,Classifier,True negatives,False positives,False negatives,True positives
+RF_PILOT_01,Unweighted,1453,2,60,38
+RF_PILOT_02,Balanced,1453,2,41,57
+RF_PILOT_03,Balanced subsample,1455,0,69,29

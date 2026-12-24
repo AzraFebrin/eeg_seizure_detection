@@ -1,0 +1,48 @@
+{
+    "payload": {
+        "search_fingerprint": "6674ffabbdc4ecb420cf006be1e7859591ff2bfba684ead1ed542d9e01de14a5",
+        "configuration_id": "vgg16_stft_baseline",
+        "candidate": {
+            "Candidate ID": "SVM_C016",
+            "C": 0.1,
+            "class_weight": "balanced",
+            "gamma": 0.01,
+            "kernel": "rbf"
+        },
+        "metrics": {
+            "Kernel": "rbf",
+            "C": 0.1,
+            "Gamma": "0.01",
+            "Class weight": "balanced",
+            "Training observations": 7249,
+            "Validation observations": 1553,
+            "Feature dimensions": 512,
+            "Training time (seconds)": 5.335804066002311,
+            "Validation scoring time (seconds)": 2.0173453639981744,
+            "Amortised validation scoring time (ms)": 1.2989989465538794,
+            "Support vectors": 5991,
+            "Class 0 support vectors": 5535,
+            "Class 1 support vectors": 456,
+            "Support vectors (%)": 82.64588219064699,
+            "Solver iterations": 6104,
+            "Converged": true,
+            "Accuracy": 0.5988409529942048,
+            "Balanced accuracy": 0.7716354583070342,
+            "Precision": 0.13286713286713286,
+            "Recall": 0.9693877551020408,
+            "Sensitivity": 0.9693877551020408,
+            "Specificity": 0.5738831615120275,
+            "F1-score": 0.23370233702337023,
+            "ROC-AUC": 0.9478013885966758,
+            "Average precision": 0.7758710019190593,
+            "MCC": 0.2650244613444542,
+            "True negatives": 835,
+            "False positives": 620,
+            "False negatives": 3,
+            "True positives": 95
+        },
+        "completed": true,
+        "held_out_test_evaluation": false
+    },
+    "payload_sha256": "533bada77b3e9c02c0f927f5e7da71c12b7d71fb4602cf5f452478934dce11cf"
+}

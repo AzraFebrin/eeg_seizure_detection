@@ -1,0 +1,31 @@
+{
+    "notebook": "11_random_forest_classification",
+    "classifier": "Random Forest",
+    "input_provenance_sha256": "0bf6b1bc643b9d9bf858467ac86a6a20e7ed68fd2b09512af1c872c0fab54a73",
+    "pilot_config_sha256": "37cf9f2ebc506ed5eff3e5e4d4540b68387e4d93874017ea5fbc6492fdca98f5",
+    "benchmark_protocol_sha256": "65e40491490b0cd5efa22abd9d1a96577b7fa1c80f109270ec3b22a96d9f076a",
+    "benchmark_configurations": [
+        "vgg16_stft_baseline",
+        "resnet50_cwt_baseline",
+        "inceptionv3_cwt_baseline"
+    ],
+    "candidates_per_configuration": 7,
+    "completed_benchmark_fits": 21,
+    "all_benchmark_fits_complete": true,
+    "reference_benchmark_metrics_reproduced": true,
+    "total_training_seconds": 34.93675447101123,
+    "total_scoring_seconds": 0.7037953749822918,
+    "total_benchmark_execution_seconds": 43.27809223400982,
+    "assumed_hourly_rate_rm": 8.27,
+    "estimated_benchmark_execution_cost_rm": 0.09941939521535033,
+    "estimated_final_model_storage_mib": 20.67137963431222,
+    "larger_model_storage_scenario_mib": 44.43358612060547,
+    "benchmark_results_sha256": "25dc2e9e56b8a7aa6e05419004ae46a00629c62b124c7bb77c2df244c192a00e",
+    "search_budget_summary_sha256": "6de0a7b2dc5dfb45ed752abadacafa797e613c49e06c08dd2b8d158ee79e8cae",
+    "benchmarking_complete": true,
+    "final_search_grid_selected": false,
+    "full_hyperparameter_search_complete": false,
+    "threshold_optimization_complete": false,
+    "held_out_test_evaluation_performed": false,
+    "status": "Passed"
+}

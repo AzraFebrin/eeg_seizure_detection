@@ -1,0 +1,14 @@
+{
+    "protocol_sha256": "ea40f768dd232cf3932f9e5c002d992f45d96527666464729f66ccee363c7c22",
+    "sample_sha256": "fd944c50b9c6db1433e5fb2cd7d7e998377e11fa9c3db9428ff21adc41d8d780",
+    "verified_pipelines": 36,
+    "pilot_observation_index": 3300,
+    "feature_consistency_verified": true,
+    "prediction_consistency_verified": true,
+    "timing_arithmetic_verified": true,
+    "pilot_included_in_final_measurements": false,
+    "pilot_output_sha256": "32cca2dbe39deac34afa5241f657337adbb8b0606c4e176aa9156c24daf988a6",
+    "execution_seconds": 7.171638243991765,
+    "pilot_complete": true,
+    "status": "Passed"
+}

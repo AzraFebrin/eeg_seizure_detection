@@ -1,0 +1,30 @@
+{
+    "dataset_name": "CHB-MIT derived Kaggle EEG dataset",
+    "source": "subirbiswas19/eeg-dataset",
+    "original_filename": "EEG_Scaled_data.csv",
+    "original_observations": 11233,
+    "cleaned_observations": 10356,
+    "features_per_observation": 36864,
+    "duplicate_groups": 463,
+    "duplicates_removed": 877,
+    "conflicting_label_groups": 0,
+    "class_distribution": {
+        "0": 9704,
+        "1": 652
+    },
+    "label_mapping_verified": false,
+    "signal_configuration": {
+        "candidate_channels": 18,
+        "candidate_samples_per_channel": 2048,
+        "assumed_sampling_rate_hz": 256,
+        "candidate_segment_duration_seconds": 8,
+        "candidate_flattening_order": "channel-major",
+        "configuration_verified": false
+    },
+    "patient_identifiers_available": false,
+    "recording_identifiers_available": false,
+    "previous_standard_scaling": true,
+    "original_scaling_method_verified": false,
+    "dtype": "float32",
+    "random_seed": 42
+}

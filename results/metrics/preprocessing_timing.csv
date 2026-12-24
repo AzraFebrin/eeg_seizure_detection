@@ -1,0 +1,5 @@
+Operation,Observations,Total time (s),Mean time per observation (ms)
+Baseline dataset preparation,10356,13.161157556001854,1.2708726879105692
+Band-pass filtering,10356,17.002906654997787,1.6418411215718218
+Normalization fitting,7249,0.6909738840040518,0.09531989019230953
+Normalization transformation,10356,8.339315409000847,0.8052641376014723

@@ -1,0 +1,14 @@
+{
+    "architectures": [
+        "resnet50"
+    ],
+    "target_configurations": 6,
+    "completed_configurations_in_execution": 6,
+    "newly_trained_candidates": 216,
+    "recovered_candidates": 0,
+    "global_completed_candidates": 432,
+    "global_selected_models": 12,
+    "execution_duration_seconds": 3532.254426869,
+    "estimated_execution_cost_rm": 8.114373363946285,
+    "held_out_test_evaluation": false
+}

@@ -1,0 +1,19 @@
+Configuration ID,Checkpoint directory,Model output directory,Checkpoint directory exists,Model output directory exists
+vgg16_stft_baseline,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/vgg16_stft_baseline,/home/user/22036701/eeg_seizure_detection/models/svm/vgg16/stft/baseline,True,True
+vgg16_stft_enhanced,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/vgg16_stft_enhanced,/home/user/22036701/eeg_seizure_detection/models/svm/vgg16/stft/enhanced,True,True
+vgg16_dwt_baseline,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/vgg16_dwt_baseline,/home/user/22036701/eeg_seizure_detection/models/svm/vgg16/dwt/baseline,True,True
+vgg16_dwt_enhanced,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/vgg16_dwt_enhanced,/home/user/22036701/eeg_seizure_detection/models/svm/vgg16/dwt/enhanced,True,True
+vgg16_cwt_baseline,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/vgg16_cwt_baseline,/home/user/22036701/eeg_seizure_detection/models/svm/vgg16/cwt/baseline,True,True
+vgg16_cwt_enhanced,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/vgg16_cwt_enhanced,/home/user/22036701/eeg_seizure_detection/models/svm/vgg16/cwt/enhanced,True,True
+resnet50_stft_baseline,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/resnet50_stft_baseline,/home/user/22036701/eeg_seizure_detection/models/svm/resnet50/stft/baseline,True,True
+resnet50_stft_enhanced,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/resnet50_stft_enhanced,/home/user/22036701/eeg_seizure_detection/models/svm/resnet50/stft/enhanced,True,True
+resnet50_dwt_baseline,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/resnet50_dwt_baseline,/home/user/22036701/eeg_seizure_detection/models/svm/resnet50/dwt/baseline,True,True
+resnet50_dwt_enhanced,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/resnet50_dwt_enhanced,/home/user/22036701/eeg_seizure_detection/models/svm/resnet50/dwt/enhanced,True,True
+resnet50_cwt_baseline,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/resnet50_cwt_baseline,/home/user/22036701/eeg_seizure_detection/models/svm/resnet50/cwt/baseline,True,True
+resnet50_cwt_enhanced,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/resnet50_cwt_enhanced,/home/user/22036701/eeg_seizure_detection/models/svm/resnet50/cwt/enhanced,True,True
+inceptionv3_stft_baseline,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/inceptionv3_stft_baseline,/home/user/22036701/eeg_seizure_detection/models/svm/inceptionv3/stft/baseline,True,True
+inceptionv3_stft_enhanced,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/inceptionv3_stft_enhanced,/home/user/22036701/eeg_seizure_detection/models/svm/inceptionv3/stft/enhanced,True,True
+inceptionv3_dwt_baseline,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/inceptionv3_dwt_baseline,/home/user/22036701/eeg_seizure_detection/models/svm/inceptionv3/dwt/baseline,True,True
+inceptionv3_dwt_enhanced,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/inceptionv3_dwt_enhanced,/home/user/22036701/eeg_seizure_detection/models/svm/inceptionv3/dwt/enhanced,True,True
+inceptionv3_cwt_baseline,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/inceptionv3_cwt_baseline,/home/user/22036701/eeg_seizure_detection/models/svm/inceptionv3/cwt/baseline,True,True
+inceptionv3_cwt_enhanced,/home/user/22036701/eeg_seizure_detection/results/metrics/svm/search_checkpoints/inceptionv3_cwt_enhanced,/home/user/22036701/eeg_seizure_detection/models/svm/inceptionv3/cwt/enhanced,True,True

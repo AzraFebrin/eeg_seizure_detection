@@ -1,0 +1,7 @@
+Variant,Representation,Observations,Maximum absolute difference,Mean absolute difference,Bitwise identical,Consistent
+baseline,STFT,20,0.0,0.0,True,True
+baseline,DWT,20,0.0,0.0,True,True
+baseline,CWT,20,0.0,0.0,True,True
+enhanced,STFT,20,0.0,0.0,True,True
+enhanced,DWT,20,0.0,0.0,True,True
+enhanced,CWT,20,0.0,0.0,True,True

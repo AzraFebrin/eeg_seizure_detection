@@ -1,0 +1,32 @@
+{
+    "run_id": "ea40f768dd232cf3",
+    "protocol_sha256": "ea40f768dd232cf3932f9e5c002d992f45d96527666464729f66ccee363c7c22",
+    "sample_sha256": "fd944c50b9c6db1433e5fb2cd7d7e998377e11fa9c3db9428ff21adc41d8d780",
+    "implementation_sha256": "7a92d867295b563440c111009837d0d9527c769928040303394781e8829912b9",
+    "classification_pipelines": 36,
+    "benchmark_observations": 20,
+    "recorded_measurements": 720,
+    "stage_summary_groups": 252,
+    "feature_matches": 720,
+    "prediction_matches": 720,
+    "feature_mismatches": 0,
+    "prediction_mismatches": 0,
+    "duplicate_measurements_detected": false,
+    "warmup_measurements_excluded": true,
+    "test_partition_excluded": true,
+    "timing_arithmetic_verified": true,
+    "output_fingerprints": {
+        "results/metrics/latency_analysis/full_latency_measurements.csv": "2758ceabd949b24ac4bc159259061447406b2587676af7a4799a3767c6b99cd6",
+        "results/metrics/latency_analysis/latency_pipeline_summary.csv": "5400708a273d1b8c0a2f4d7f2f3b09cccae134f02eeb09fde17182398bedc137",
+        "results/metrics/latency_analysis/latency_stage_summary.csv": "ac35649d4f254d1a02f9577d7bdf03e78150985948befbb87b10b0f556f0f97f",
+        "results/metrics/latency_analysis/latency_checkpoint_verification.csv": "73447d15336d7766a95e8281c3cf021b88a5e764ef0bf9945e76b6b942e298e4",
+        "results/metrics/latency_analysis/latency_classifier_loading.csv": "df88af458b21bd7303c2332fde49bf8ba4ef6305b682c3d45a0671c9b86410e0",
+        "results/metrics/latency_analysis/latency_consistency_summary.csv": "16ac03f65b8fafd6b0cde56a43cc31cc78ee80f159877b6ff10b771aafd767c4",
+        "results/metrics/latency_analysis/latency_feature_mismatches.csv": "2a107551eead9ed14cbeec58a5761e508145f2fd9253d820fa831885bd9b4635",
+        "results/metrics/latency_analysis/latency_prediction_mismatches.csv": "2a107551eead9ed14cbeec58a5761e508145f2fd9253d820fa831885bd9b4635"
+    },
+    "aggregation_seconds": 1.4920694180036662,
+    "aggregation_complete": true,
+    "numerical_consistency_complete": true,
+    "status": "Passed"
+}

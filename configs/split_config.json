@@ -1,0 +1,27 @@
+{
+    "splitting_method": "stratified_observation_level",
+    "random_seed": 42,
+    "shuffle": true,
+    "stratified": true,
+    "patient_independent": false,
+    "recording_independent": false,
+    "total_observations": 10356,
+    "requested_ratios": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "actual_counts": {
+        "train": 7249,
+        "validation": 1553,
+        "test": 1554
+    },
+    "training_class_weights": {
+        "0": 0.5335639629029884,
+        "1": 7.948464912280702
+    },
+    "exact_signal_hash_overlap": false,
+    "oversampling_applied": false,
+    "undersampling_applied": false,
+    "additional_scaling_applied": false
+}

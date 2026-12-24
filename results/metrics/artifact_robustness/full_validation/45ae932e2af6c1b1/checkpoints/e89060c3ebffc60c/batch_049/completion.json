@@ -1,0 +1,42 @@
+{
+    "batch_id": 49,
+    "observation_indices": [
+        10257,
+        10261,
+        10289,
+        10295,
+        10301,
+        10302,
+        10310,
+        10314,
+        10322,
+        10334,
+        10335,
+        10337,
+        10339,
+        10340,
+        10343,
+        10344,
+        10353
+    ],
+    "observations": 17,
+    "protocol_sha256": "45ae932e2af6c1b1e9fd3770e98c439e94b306e2f1cc82aa25dc6b5542b8174a",
+    "implementation_sha256": "e89060c3ebffc60cc135a2e04246515860b743d10d2cadfd8fb6025583990981",
+    "predictions_sha256": "ad139fccf4ab2777a4c582abcd00df13764ff81c9e4c98f79d6d6febc5516c37",
+    "audit_sha256": "1d4667a7c30677585bb63231303fe4f307d10499a0db5d702e872ebe39d3d93b",
+    "resources": {
+        "signal_generation_seconds": 22.373140413008514,
+        "feature_extraction_seconds": 80.627006507013,
+        "classifier_scoring_seconds": 3.445517246975214,
+        "logical_feature_vectors": 3978,
+        "new_feature_vectors": 3672,
+        "total_seconds": 111.9392186319892
+    },
+    "verification": {
+        "prediction_count": 7956,
+        "artifact_injection_count": 102,
+        "fallback_prediction_pairs": 1188,
+        "pilot_predictions_verified": 0
+    },
+    "completed": true
+}

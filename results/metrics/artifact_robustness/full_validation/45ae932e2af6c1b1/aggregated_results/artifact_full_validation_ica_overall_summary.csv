@@ -1,0 +1,2 @@
+Artifact injections,ICA converged,ICA nonconverged,ICA convergence rate (%),Components removed,Component removal rate (%),Fallback observations,Fallback rate (%),Fallback prediction pairs,Mean ICA time (seconds),Maximum SNR error (dB)
+9318,6133,3185,65.8188452457609,6128,65.76518566215927,3190,34.23481433784074,114840,0.22683883714195024,5.17059923765828e-08

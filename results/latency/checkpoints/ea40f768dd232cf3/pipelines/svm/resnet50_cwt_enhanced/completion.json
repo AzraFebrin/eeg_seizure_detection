@@ -1,0 +1,21 @@
+{
+    "classifier": "SVM",
+    "configuration_id": "resnet50_cwt_enhanced",
+    "architecture": "resnet50",
+    "representation": "CWT",
+    "variant": "enhanced",
+    "protocol_sha256": "ea40f768dd232cf3932f9e5c002d992f45d96527666464729f66ccee363c7c22",
+    "sample_sha256": "fd944c50b9c6db1433e5fb2cd7d7e998377e11fa9c3db9428ff21adc41d8d780",
+    "implementation_sha256": "7a92d867295b563440c111009837d0d9527c769928040303394781e8829912b9",
+    "warmup_executions": 5,
+    "recorded_measurements": 20,
+    "classifier_loading_seconds": 0.08000320999417454,
+    "feature_matches": 20,
+    "prediction_matches": 20,
+    "mean_end_to_end_ms": 66.80496959816082,
+    "median_end_to_end_ms": 66.76489999517798,
+    "p95_end_to_end_ms": 67.42689338934724,
+    "measurements_sha256": "48b24d9a0ac52456e0829784ff6744ec69b7d06bcd1fd1ba13255dc0d51ab7ae",
+    "pipeline_processing_seconds": 1.9179694710037438,
+    "completed": true
+}

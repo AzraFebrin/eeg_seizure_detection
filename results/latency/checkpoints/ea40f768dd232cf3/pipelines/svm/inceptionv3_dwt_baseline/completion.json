@@ -1,0 +1,21 @@
+{
+    "classifier": "SVM",
+    "configuration_id": "inceptionv3_dwt_baseline",
+    "architecture": "inceptionv3",
+    "representation": "DWT",
+    "variant": "baseline",
+    "protocol_sha256": "ea40f768dd232cf3932f9e5c002d992f45d96527666464729f66ccee363c7c22",
+    "sample_sha256": "fd944c50b9c6db1433e5fb2cd7d7e998377e11fa9c3db9428ff21adc41d8d780",
+    "implementation_sha256": "7a92d867295b563440c111009837d0d9527c769928040303394781e8829912b9",
+    "warmup_executions": 5,
+    "recorded_measurements": 20,
+    "classifier_loading_seconds": 0.10115908599982504,
+    "feature_matches": 20,
+    "prediction_matches": 20,
+    "mean_end_to_end_ms": 17.07398384969565,
+    "median_end_to_end_ms": 17.11938150401693,
+    "p95_end_to_end_ms": 17.171345197129995,
+    "measurements_sha256": "90787029d4655d7e3845456a67d8cf5a43e2d3f03dad28e93084a5ed6d667ce5",
+    "pipeline_processing_seconds": 0.7073246720101452,
+    "completed": true
+}

@@ -1,0 +1,203 @@
+{
+    "search_fingerprint": "60d929e3edacc5857867024f891aa0a78af35ec17f94afa302d0681cc429ee6a",
+    "selected_configurations": {
+        "resnet50_cwt_baseline": {
+            "candidate_id": "RF_C036",
+            "parameters": {
+                "class_weight": "balanced",
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_leaf": 4,
+                "min_samples_split": 2,
+                "n_estimators": 300
+            }
+        },
+        "resnet50_cwt_enhanced": {
+            "candidate_id": "RF_C047",
+            "parameters": {
+                "class_weight": "balanced_subsample",
+                "max_depth": 20,
+                "max_features": "sqrt",
+                "min_samples_leaf": 4,
+                "min_samples_split": 2,
+                "n_estimators": 200
+            }
+        },
+        "vgg16_stft_enhanced": {
+            "candidate_id": "RF_C036",
+            "parameters": {
+                "class_weight": "balanced",
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_leaf": 4,
+                "min_samples_split": 2,
+                "n_estimators": 300
+            }
+        },
+        "vgg16_dwt_baseline": {
+            "candidate_id": "RF_C009",
+            "parameters": {
+                "class_weight": null,
+                "max_depth": 20,
+                "max_features": "sqrt",
+                "min_samples_leaf": 1,
+                "min_samples_split": 2,
+                "n_estimators": 300
+            }
+        },
+        "resnet50_dwt_baseline": {
+            "candidate_id": "RF_C034",
+            "parameters": {
+                "class_weight": "balanced",
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_leaf": 4,
+                "min_samples_split": 2,
+                "n_estimators": 100
+            }
+        },
+        "vgg16_stft_baseline": {
+            "candidate_id": "RF_C035",
+            "parameters": {
+                "class_weight": "balanced",
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_leaf": 4,
+                "min_samples_split": 2,
+                "n_estimators": 200
+            }
+        },
+        "inceptionv3_cwt_baseline": {
+            "candidate_id": "RF_C018",
+            "parameters": {
+                "class_weight": null,
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_leaf": 4,
+                "min_samples_split": 2,
+                "n_estimators": 300
+            }
+        },
+        "vgg16_cwt_baseline": {
+            "candidate_id": "RF_C018",
+            "parameters": {
+                "class_weight": null,
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_leaf": 4,
+                "min_samples_split": 2,
+                "n_estimators": 300
+            }
+        },
+        "inceptionv3_cwt_enhanced": {
+            "candidate_id": "RF_C024",
+            "parameters": {
+                "class_weight": "balanced",
+                "max_depth": 10,
+                "max_features": "sqrt",
+                "min_samples_leaf": 4,
+                "min_samples_split": 2,
+                "n_estimators": 300
+            }
+        },
+        "vgg16_cwt_enhanced": {
+            "candidate_id": "RF_C029",
+            "parameters": {
+                "class_weight": "balanced",
+                "max_depth": 20,
+                "max_features": "sqrt",
+                "min_samples_leaf": 4,
+                "min_samples_split": 2,
+                "n_estimators": 200
+            }
+        },
+        "resnet50_dwt_enhanced": {
+            "candidate_id": "RF_C015",
+            "parameters": {
+                "class_weight": null,
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_leaf": 1,
+                "min_samples_split": 2,
+                "n_estimators": 300
+            }
+        },
+        "resnet50_stft_baseline": {
+            "candidate_id": "RF_C036",
+            "parameters": {
+                "class_weight": "balanced",
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_leaf": 4,
+                "min_samples_split": 2,
+                "n_estimators": 300
+            }
+        },
+        "vgg16_dwt_enhanced": {
+            "candidate_id": "RF_C025",
+            "parameters": {
+                "class_weight": "balanced",
+                "max_depth": 20,
+                "max_features": "sqrt",
+                "min_samples_leaf": 1,
+                "min_samples_split": 2,
+                "n_estimators": 100
+            }
+        },
+        "resnet50_stft_enhanced": {
+            "candidate_id": "RF_C015",
+            "parameters": {
+                "class_weight": null,
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_leaf": 1,
+                "min_samples_split": 2,
+                "n_estimators": 300
+            }
+        },
+        "inceptionv3_stft_baseline": {
+            "candidate_id": "RF_C036",
+            "parameters": {
+                "class_weight": "balanced",
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_leaf": 4,
+                "min_samples_split": 2,
+                "n_estimators": 300
+            }
+        },
+        "inceptionv3_stft_enhanced": {
+            "candidate_id": "RF_C036",
+            "parameters": {
+                "class_weight": "balanced",
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_leaf": 4,
+                "min_samples_split": 2,
+                "n_estimators": 300
+            }
+        },
+        "inceptionv3_dwt_baseline": {
+            "candidate_id": "RF_C054",
+            "parameters": {
+                "class_weight": "balanced_subsample",
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_leaf": 4,
+                "min_samples_split": 2,
+                "n_estimators": 300
+            }
+        },
+        "inceptionv3_dwt_enhanced": {
+            "candidate_id": "RF_C054",
+            "parameters": {
+                "class_weight": "balanced_subsample",
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_leaf": 4,
+                "min_samples_split": 2,
+                "n_estimators": 300
+            }
+        }
+    }
+}

@@ -1,0 +1,2 @@
+Total observations,Candidate channels,Samples per candidate channel,Assumed sampling frequency,Assumed duration (seconds),Additional segmentation applied,Fixed array dimensions verified,Physiological configuration verified
+10356,18,2048,256,8.0,False,True,False

@@ -1,0 +1,48 @@
+{
+    "payload": {
+        "search_fingerprint": "6674ffabbdc4ecb420cf006be1e7859591ff2bfba684ead1ed542d9e01de14a5",
+        "configuration_id": "resnet50_dwt_enhanced",
+        "candidate": {
+            "Candidate ID": "SVM_C001",
+            "C": 0.1,
+            "class_weight": null,
+            "gamma": "scale",
+            "kernel": "linear"
+        },
+        "metrics": {
+            "Kernel": "linear",
+            "C": 0.1,
+            "Gamma": "Not applicable",
+            "Class weight": "None",
+            "Training observations": 7249,
+            "Validation observations": 1553,
+            "Feature dimensions": 2048,
+            "Training time (seconds)": 4.5354096189985285,
+            "Validation scoring time (seconds)": 0.26738999799999874,
+            "Amortised validation scoring time (ms)": 0.17217643142305136,
+            "Support vectors": 604,
+            "Class 0 support vectors": 401,
+            "Class 1 support vectors": 203,
+            "Support vectors (%)": 8.332183749482686,
+            "Solver iterations": 35956,
+            "Converged": true,
+            "Accuracy": 0.978750804893754,
+            "Balanced accuracy": 0.9077670243355074,
+            "Precision": 0.8350515463917526,
+            "Recall": 0.826530612244898,
+            "Sensitivity": 0.826530612244898,
+            "Specificity": 0.9890034364261169,
+            "F1-score": 0.8307692307692308,
+            "ROC-AUC": 0.9886948593870537,
+            "Average precision": 0.889589627321248,
+            "MCC": 0.8194455053975077,
+            "True negatives": 1439,
+            "False positives": 16,
+            "False negatives": 17,
+            "True positives": 81
+        },
+        "completed": true,
+        "held_out_test_evaluation": false
+    },
+    "payload_sha256": "3c01bafa783c1a9bcafe188f50b436351eb17b8e910f3fa599fdd3fa3df268cf"
+}

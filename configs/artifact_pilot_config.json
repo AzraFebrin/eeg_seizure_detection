@@ -1,0 +1,63 @@
+{
+    "notebook": "12_artifact_robustness_analysis",
+    "random_seed": 42,
+    "nominal_sampling_frequency_hz": 256.0,
+    "sampling_frequency_verified": false,
+    "channels": 18,
+    "samples_per_channel": 2048,
+    "upstream_config_fingerprints": {
+        "Dataset": "740c184ef057967c4f149d64ff48913543a701446053683bd228f0f4452cd330",
+        "Dataset splitting": "08f921dd55e1b4c7ca66a5bebf8e5b17f2653be3cfb1dc1f40120d49d8519310",
+        "Preprocessing": "bce67b5ba387c3cd2009de56377604b8beaf340cf31ceaeffdab0759c876626c",
+        "STFT": "23b1a4bea186e3b8869beb3c462411f4bc17aa4aaf78b8d231bf2ffcbeaf07c7",
+        "DWT": "522346097ab2ca9e148f2121b335ec8dcbe649f81ba1f1451ff3044141f6463f",
+        "CWT": "37ecbaf89f6c2e615e6dc701cd666f243f5ca4df647c5c7b449a0bb6a846f944",
+        "VGG16": "c67a560c77e3900d48db15c33e98aeef89cfa798f02bdc84c3a6115c70b47843",
+        "ResNet50": "d0b2a4a70c3d008057198f542342bb62eba08e6deabdb30f9620010e7802a5c7",
+        "InceptionV3": "d3610a449550bb1136b45e0360a057dd80bbbb0a33903cb8e981f3b10753122e",
+        "SVM": "9f2b45199cc951858a78e5b4fbb6d55d2c23410bdc6f875d4272d3b09e2f1ec9",
+        "Random Forest": "51532207a9310136d12265c1f4c004374fe6cb8f24ba2f91864478d1c0387a78"
+    },
+    "evaluation_partition": "Validation",
+    "pilot_observation_indices": [
+        724,
+        1165,
+        1322,
+        1668,
+        1670,
+        1854,
+        2315,
+        2974,
+        3425,
+        3684,
+        3697,
+        3977,
+        5349,
+        6675,
+        7867,
+        8446
+    ],
+    "pilot_observations": 16,
+    "artifact_types": [
+        "ocular_like",
+        "muscle_like",
+        "power_line"
+    ],
+    "snr_levels_db": [
+        10.0,
+        0.0
+    ],
+    "completed_contamination_conditions": 96,
+    "maximum_snr_error_db": 2.3087308065328216e-08,
+    "deterministic_generation_verified": true,
+    "reference_signals_verified_artifact_free": false,
+    "synthetic_spatial_mixing": true,
+    "available_svm_models": 18,
+    "available_random_forest_models": 18,
+    "input_verification_complete": true,
+    "artifact_generation_pilot_complete": true,
+    "artifact_mitigation_complete": false,
+    "classification_robustness_complete": false,
+    "held_out_test_evaluation_performed": false,
+    "status": "Passed"
+}

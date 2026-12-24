@@ -1,0 +1,11 @@
+{
+    "verified_pipelines": 36,
+    "validation_observations": 1553,
+    "reproduced_validation_predictions": 55908,
+    "maximum_ap_difference": 0.0,
+    "maximum_f1_difference": 0.0,
+    "verification_sha256": "a07ddfb8308e0b807f56d15637442fdead6ab961c6511e29da442b04f7369969",
+    "frozen_inference_verified": true,
+    "held_out_test_evaluation_performed": false,
+    "status": "Passed"
+}

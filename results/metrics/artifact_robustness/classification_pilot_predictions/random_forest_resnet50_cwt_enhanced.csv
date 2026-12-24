@@ -1,0 +1,209 @@
+Classifier,Configuration ID,Signal position,Variant,Observation index,Label,Condition,Artifact type,Target SNR (dB),ICA status,Component removed,Architecture,Representation,Score,Predicted label,Optimized threshold,Correct prediction
+Random Forest,resnet50_cwt_enhanced,0,enhanced,724,1,reference,none,,Not applicable,False,ResNet50,CWT,0.7560364731557052,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,1,enhanced,1165,0,reference,none,,Not applicable,False,ResNet50,CWT,0.08829444988322882,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,2,enhanced,1322,1,reference,none,,Not applicable,False,ResNet50,CWT,0.8401942055664314,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,3,enhanced,1668,1,reference,none,,Not applicable,False,ResNet50,CWT,0.13919168098842372,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,4,enhanced,1670,1,reference,none,,Not applicable,False,ResNet50,CWT,0.7382936375989718,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,5,enhanced,1854,0,reference,none,,Not applicable,False,ResNet50,CWT,0.01925452939610767,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,6,enhanced,2315,0,reference,none,,Not applicable,False,ResNet50,CWT,0.004126142595978062,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,7,enhanced,2974,1,reference,none,,Not applicable,False,ResNet50,CWT,0.6187318608737101,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,8,enhanced,3425,0,reference,none,,Not applicable,False,ResNet50,CWT,0.004791099427283823,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,9,enhanced,3684,1,reference,none,,Not applicable,False,ResNet50,CWT,0.9462911058863577,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,10,enhanced,3697,1,reference,none,,Not applicable,False,ResNet50,CWT,0.9923393003757605,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,11,enhanced,3977,1,reference,none,,Not applicable,False,ResNet50,CWT,0.9391897360214372,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,12,enhanced,5349,0,reference,none,,Not applicable,False,ResNet50,CWT,0.018151188758473564,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,13,enhanced,6675,0,reference,none,,Not applicable,False,ResNet50,CWT,0.11762263797394949,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,14,enhanced,7867,0,reference,none,,Not applicable,False,ResNet50,CWT,0.01666520199521491,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,15,enhanced,8446,0,reference,none,,Not applicable,False,ResNet50,CWT,0.028025811478777012,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,16,enhanced,724,1,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.5594237719018749,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,17,enhanced,724,1,ica_mitigated,ocular_like,10.0,ICA convergence failed,False,ResNet50,CWT,0.5594237719018749,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,18,enhanced,724,1,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.663152039939111,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,19,enhanced,724,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.663152039939111,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,20,enhanced,724,1,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.8634351506841834,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,21,enhanced,724,1,ica_mitigated,muscle_like,10.0,Component removed,True,ResNet50,CWT,0.7269235480603179,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,22,enhanced,724,1,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.63479217233398,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,23,enhanced,724,1,ica_mitigated,muscle_like,0.0,Component removed,True,ResNet50,CWT,0.7317921979473155,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,24,enhanced,724,1,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.40646069070004,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,25,enhanced,724,1,ica_mitigated,power_line,10.0,Component removed,True,ResNet50,CWT,0.7227088971001128,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,26,enhanced,724,1,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.2181899603163252,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,27,enhanced,724,1,ica_mitigated,power_line,0.0,Component removed,True,ResNet50,CWT,0.7507294523675396,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,28,enhanced,1165,0,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.05246118659060997,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,29,enhanced,1165,0,ica_mitigated,ocular_like,10.0,Component removed,True,ResNet50,CWT,0.0860336237788094,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,30,enhanced,1165,0,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.050893856198964034,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,31,enhanced,1165,0,ica_mitigated,ocular_like,0.0,Component removed,True,ResNet50,CWT,0.06408077208944205,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,32,enhanced,1165,0,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.05417969084787954,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,33,enhanced,1165,0,ica_mitigated,muscle_like,10.0,Component removed,True,ResNet50,CWT,0.09542197935380957,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,34,enhanced,1165,0,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.07076767291424921,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,35,enhanced,1165,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.07076767291424921,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,36,enhanced,1165,0,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.1358149739612349,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,37,enhanced,1165,0,ica_mitigated,power_line,10.0,Component removed,True,ResNet50,CWT,0.06628455871176325,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,38,enhanced,1165,0,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.13869569178781815,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,39,enhanced,1165,0,ica_mitigated,power_line,0.0,Component removed,True,ResNet50,CWT,0.08857263788845128,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,40,enhanced,1322,1,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.7840470578571107,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,41,enhanced,1322,1,ica_mitigated,ocular_like,10.0,Component removed,True,ResNet50,CWT,0.8752999694508968,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,42,enhanced,1322,1,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.31687516485184875,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,43,enhanced,1322,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.31687516485184875,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,44,enhanced,1322,1,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.7277125522292701,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,45,enhanced,1322,1,ica_mitigated,muscle_like,10.0,ICA convergence failed,False,ResNet50,CWT,0.7277125522292701,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,46,enhanced,1322,1,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.4409349580445444,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,47,enhanced,1322,1,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.4409349580445444,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,48,enhanced,1322,1,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.7082062140860153,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,49,enhanced,1322,1,ica_mitigated,power_line,10.0,ICA convergence failed,False,ResNet50,CWT,0.7082062140860153,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,50,enhanced,1322,1,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.28566208063868476,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,51,enhanced,1322,1,ica_mitigated,power_line,0.0,Component removed,True,ResNet50,CWT,0.8529654913595535,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,52,enhanced,1668,1,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.1460381482791654,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,53,enhanced,1668,1,ica_mitigated,ocular_like,10.0,Component removed,True,ResNet50,CWT,0.14514613045179522,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,54,enhanced,1668,1,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.13259675697726847,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,55,enhanced,1668,1,ica_mitigated,ocular_like,0.0,Component removed,True,ResNet50,CWT,0.16114256202910152,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,56,enhanced,1668,1,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.1792741725254097,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,57,enhanced,1668,1,ica_mitigated,muscle_like,10.0,Component removed,True,ResNet50,CWT,0.12060842044431577,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,58,enhanced,1668,1,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.17737541369217424,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,59,enhanced,1668,1,ica_mitigated,muscle_like,0.0,Component removed,True,ResNet50,CWT,0.11839264962326337,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,60,enhanced,1668,1,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.23114455474780382,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,61,enhanced,1668,1,ica_mitigated,power_line,10.0,Component removed,True,ResNet50,CWT,0.12015582505158337,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,62,enhanced,1668,1,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.2304406267733792,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,63,enhanced,1668,1,ica_mitigated,power_line,0.0,Component removed,True,ResNet50,CWT,0.13957037649476456,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,64,enhanced,1670,1,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.7495757582500961,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,65,enhanced,1670,1,ica_mitigated,ocular_like,10.0,ICA convergence failed,False,ResNet50,CWT,0.7495757582500961,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,66,enhanced,1670,1,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.6738547134090338,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,67,enhanced,1670,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.6738547134090338,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,68,enhanced,1670,1,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.6436781555218272,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,69,enhanced,1670,1,ica_mitigated,muscle_like,10.0,ICA convergence failed,False,ResNet50,CWT,0.6436781555218272,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,70,enhanced,1670,1,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.46405280430677875,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,71,enhanced,1670,1,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.46405280430677875,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,72,enhanced,1670,1,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.5039198033360708,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,73,enhanced,1670,1,ica_mitigated,power_line,10.0,ICA convergence failed,False,ResNet50,CWT,0.5039198033360708,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,74,enhanced,1670,1,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.24614990505499923,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,75,enhanced,1670,1,ica_mitigated,power_line,0.0,ICA convergence failed,False,ResNet50,CWT,0.24614990505499923,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,76,enhanced,1854,0,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.022512339131163354,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,77,enhanced,1854,0,ica_mitigated,ocular_like,10.0,Component removed,True,ResNet50,CWT,0.023538399358566085,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,78,enhanced,1854,0,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.012957566855363867,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,79,enhanced,1854,0,ica_mitigated,ocular_like,0.0,Component removed,True,ResNet50,CWT,0.03074458417561106,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,80,enhanced,1854,0,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.03974276752141465,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,81,enhanced,1854,0,ica_mitigated,muscle_like,10.0,Component removed,True,ResNet50,CWT,0.02393103650053587,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,82,enhanced,1854,0,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.05974321620655271,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,83,enhanced,1854,0,ica_mitigated,muscle_like,0.0,Component removed,True,ResNet50,CWT,0.009368373267369938,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,84,enhanced,1854,0,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.049464003853006255,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,85,enhanced,1854,0,ica_mitigated,power_line,10.0,Component removed,True,ResNet50,CWT,0.014368373267369939,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,86,enhanced,1854,0,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.15574968691044044,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,87,enhanced,1854,0,ica_mitigated,power_line,0.0,Component removed,True,ResNet50,CWT,0.014117959787162813,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,88,enhanced,2315,0,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.009679955855980136,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,89,enhanced,2315,0,ica_mitigated,ocular_like,10.0,ICA convergence failed,False,ResNet50,CWT,0.009679955855980136,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,90,enhanced,2315,0,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.008164321350752022,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,91,enhanced,2315,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.008164321350752022,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,92,enhanced,2315,0,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.009603110484741228,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,93,enhanced,2315,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False,ResNet50,CWT,0.009603110484741228,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,94,enhanced,2315,0,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.040097039447647115,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,95,enhanced,2315,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.040097039447647115,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,96,enhanced,2315,0,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.026049437643327164,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,97,enhanced,2315,0,ica_mitigated,power_line,10.0,ICA convergence failed,False,ResNet50,CWT,0.026049437643327164,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,98,enhanced,2315,0,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.030400063845689173,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,99,enhanced,2315,0,ica_mitigated,power_line,0.0,ICA convergence failed,False,ResNet50,CWT,0.030400063845689173,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,100,enhanced,2974,1,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.7386543110668137,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,101,enhanced,2974,1,ica_mitigated,ocular_like,10.0,Component removed,True,ResNet50,CWT,0.6439572362291929,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,102,enhanced,2974,1,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.6362701243535479,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,103,enhanced,2974,1,ica_mitigated,ocular_like,0.0,Component removed,True,ResNet50,CWT,0.5711185541446521,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,104,enhanced,2974,1,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.5957344641497391,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,105,enhanced,2974,1,ica_mitigated,muscle_like,10.0,Component removed,True,ResNet50,CWT,0.6032915787481077,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,106,enhanced,2974,1,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.45946177213594597,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,107,enhanced,2974,1,ica_mitigated,muscle_like,0.0,Component removed,True,ResNet50,CWT,0.669135817286358,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,108,enhanced,2974,1,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.5099320505745251,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,109,enhanced,2974,1,ica_mitigated,power_line,10.0,Component removed,True,ResNet50,CWT,0.5963042120055841,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,110,enhanced,2974,1,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.22021705309986164,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,111,enhanced,2974,1,ica_mitigated,power_line,0.0,Component removed,True,ResNet50,CWT,0.663963884108439,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,112,enhanced,3425,0,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.0,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,113,enhanced,3425,0,ica_mitigated,ocular_like,10.0,ICA convergence failed,False,ResNet50,CWT,0.0,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,114,enhanced,3425,0,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.021997694347720677,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,115,enhanced,3425,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.021997694347720677,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,116,enhanced,3425,0,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.003828606658446363,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,117,enhanced,3425,0,ica_mitigated,muscle_like,10.0,Component removed,True,ResNet50,CWT,0.01348163847587317,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,118,enhanced,3425,0,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.003955328059562588,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,119,enhanced,3425,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.003955328059562588,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,120,enhanced,3425,0,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.004006809110119746,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,121,enhanced,3425,0,ica_mitigated,power_line,10.0,Component removed,True,ResNet50,CWT,0.004791099427283823,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,122,enhanced,3425,0,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.013619272195701448,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,123,enhanced,3425,0,ica_mitigated,power_line,0.0,Component removed,True,ResNet50,CWT,0.0,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,124,enhanced,3684,1,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.9033603577001773,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,125,enhanced,3684,1,ica_mitigated,ocular_like,10.0,ICA convergence failed,False,ResNet50,CWT,0.9033603577001773,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,126,enhanced,3684,1,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.9148540178540824,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,127,enhanced,3684,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.9148540178540824,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,128,enhanced,3684,1,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.816055244110721,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,129,enhanced,3684,1,ica_mitigated,muscle_like,10.0,ICA convergence failed,False,ResNet50,CWT,0.816055244110721,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,130,enhanced,3684,1,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.5857940363779693,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,131,enhanced,3684,1,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.5857940363779693,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,132,enhanced,3684,1,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.5423042698572624,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,133,enhanced,3684,1,ica_mitigated,power_line,10.0,ICA convergence failed,False,ResNet50,CWT,0.5423042698572624,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,134,enhanced,3684,1,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.354587003715617,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,135,enhanced,3684,1,ica_mitigated,power_line,0.0,ICA convergence failed,False,ResNet50,CWT,0.354587003715617,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,136,enhanced,3697,1,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.9800365955461239,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,137,enhanced,3697,1,ica_mitigated,ocular_like,10.0,Component removed,True,ResNet50,CWT,0.9854651772309134,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,138,enhanced,3697,1,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.9100930565538505,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,139,enhanced,3697,1,ica_mitigated,ocular_like,0.0,Component removed,True,ResNet50,CWT,0.896805061581003,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,140,enhanced,3697,1,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.9568791684223867,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,141,enhanced,3697,1,ica_mitigated,muscle_like,10.0,Component removed,True,ResNet50,CWT,0.9835654730864178,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,142,enhanced,3697,1,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.7586325781241969,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,143,enhanced,3697,1,ica_mitigated,muscle_like,0.0,Component removed,True,ResNet50,CWT,0.9983777806788872,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,144,enhanced,3697,1,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.8120451486575802,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,145,enhanced,3697,1,ica_mitigated,power_line,10.0,Component removed,True,ResNet50,CWT,0.9926214335472828,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,146,enhanced,3697,1,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.3852903471004655,0,0.39648572755415,False
+Random Forest,resnet50_cwt_enhanced,147,enhanced,3697,1,ica_mitigated,power_line,0.0,Component removed,True,ResNet50,CWT,0.9978177503886734,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,148,enhanced,3977,1,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.877541446582497,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,149,enhanced,3977,1,ica_mitigated,ocular_like,10.0,Component removed,True,ResNet50,CWT,0.9415327497416952,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,150,enhanced,3977,1,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.8158834062729555,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,151,enhanced,3977,1,ica_mitigated,ocular_like,0.0,Component removed,True,ResNet50,CWT,0.9675927527892502,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,152,enhanced,3977,1,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.683121666017241,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,153,enhanced,3977,1,ica_mitigated,muscle_like,10.0,Component removed,True,ResNet50,CWT,0.976234057217613,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,154,enhanced,3977,1,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.4020162275466584,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,155,enhanced,3977,1,ica_mitigated,muscle_like,0.0,Component removed,True,ResNet50,CWT,0.9640321320190093,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,156,enhanced,3977,1,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.6095538864653762,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,157,enhanced,3977,1,ica_mitigated,power_line,10.0,Component removed,True,ResNet50,CWT,0.943615728725881,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,158,enhanced,3977,1,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.4037425835995033,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,159,enhanced,3977,1,ica_mitigated,power_line,0.0,Component removed,True,ResNet50,CWT,0.9453829727063018,1,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,160,enhanced,5349,0,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.04020723157871284,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,161,enhanced,5349,0,ica_mitigated,ocular_like,10.0,Component removed,True,ResNet50,CWT,0.009693640077529334,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,162,enhanced,5349,0,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.08615887673487899,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,163,enhanced,5349,0,ica_mitigated,ocular_like,0.0,Component removed,True,ResNet50,CWT,0.00910277990277481,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,164,enhanced,5349,0,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.04120689148404505,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,165,enhanced,5349,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False,ResNet50,CWT,0.04120689148404505,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,166,enhanced,5349,0,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.09347890484077574,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,167,enhanced,5349,0,ica_mitigated,muscle_like,0.0,Component removed,True,ResNet50,CWT,0.02191131812839504,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,168,enhanced,5349,0,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.051776311724951736,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,169,enhanced,5349,0,ica_mitigated,power_line,10.0,Component removed,True,ResNet50,CWT,0.012373651704225934,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,170,enhanced,5349,0,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.0747277537029238,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,171,enhanced,5349,0,ica_mitigated,power_line,0.0,Component removed,True,ResNet50,CWT,0.02276829472828273,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,172,enhanced,6675,0,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.14490502045964115,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,173,enhanced,6675,0,ica_mitigated,ocular_like,10.0,Component removed,True,ResNet50,CWT,0.10190795166738775,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,174,enhanced,6675,0,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.1419917481451362,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,175,enhanced,6675,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.1419917481451362,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,176,enhanced,6675,0,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.1656189600550758,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,177,enhanced,6675,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False,ResNet50,CWT,0.1656189600550758,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,178,enhanced,6675,0,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.14322395679340694,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,179,enhanced,6675,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.14322395679340694,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,180,enhanced,6675,0,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.14869374538089086,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,181,enhanced,6675,0,ica_mitigated,power_line,10.0,ICA convergence failed,False,ResNet50,CWT,0.14869374538089086,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,182,enhanced,6675,0,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.14311634793625505,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,183,enhanced,6675,0,ica_mitigated,power_line,0.0,ICA convergence failed,False,ResNet50,CWT,0.14311634793625505,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,184,enhanced,7867,0,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.027292080034833317,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,185,enhanced,7867,0,ica_mitigated,ocular_like,10.0,ICA convergence failed,False,ResNet50,CWT,0.027292080034833317,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,186,enhanced,7867,0,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.013491364135243895,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,187,enhanced,7867,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.013491364135243895,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,188,enhanced,7867,0,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.013127670130221886,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,189,enhanced,7867,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False,ResNet50,CWT,0.013127670130221886,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,190,enhanced,7867,0,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.018165910568512852,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,191,enhanced,7867,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,ResNet50,CWT,0.018165910568512852,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,192,enhanced,7867,0,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.04021525814522011,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,193,enhanced,7867,0,ica_mitigated,power_line,10.0,ICA convergence failed,False,ResNet50,CWT,0.04021525814522011,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,194,enhanced,7867,0,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.07851761784717973,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,195,enhanced,7867,0,ica_mitigated,power_line,0.0,ICA convergence failed,False,ResNet50,CWT,0.07851761784717973,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,196,enhanced,8446,0,contaminated,ocular_like,10.0,Not applicable,False,ResNet50,CWT,0.009213215922338655,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,197,enhanced,8446,0,ica_mitigated,ocular_like,10.0,Component removed,True,ResNet50,CWT,0.0,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,198,enhanced,8446,0,contaminated,ocular_like,0.0,Not applicable,False,ResNet50,CWT,0.015212668696914759,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,199,enhanced,8446,0,ica_mitigated,ocular_like,0.0,Component removed,True,ResNet50,CWT,0.048831196330729215,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,200,enhanced,8446,0,contaminated,muscle_like,10.0,Not applicable,False,ResNet50,CWT,0.04594073139631814,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,201,enhanced,8446,0,ica_mitigated,muscle_like,10.0,Component removed,True,ResNet50,CWT,0.018802249301782543,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,202,enhanced,8446,0,contaminated,muscle_like,0.0,Not applicable,False,ResNet50,CWT,0.04114983724629298,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,203,enhanced,8446,0,ica_mitigated,muscle_like,0.0,Component removed,True,ResNet50,CWT,0.004664781349151607,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,204,enhanced,8446,0,contaminated,power_line,10.0,Not applicable,False,ResNet50,CWT,0.04130264197723512,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,205,enhanced,8446,0,ica_mitigated,power_line,10.0,Component removed,True,ResNet50,CWT,0.008802249301782543,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,206,enhanced,8446,0,contaminated,power_line,0.0,Not applicable,False,ResNet50,CWT,0.056272173390311,0,0.39648572755415,True
+Random Forest,resnet50_cwt_enhanced,207,enhanced,8446,0,ica_mitigated,power_line,0.0,Component removed,True,ResNet50,CWT,0.008802249301782543,0,0.39648572755415,True

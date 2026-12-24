@@ -1,0 +1,14 @@
+{
+    "architectures": [
+        "vgg16"
+    ],
+    "target_configurations": 6,
+    "completed_configurations_in_execution": 6,
+    "newly_trained_candidates": 180,
+    "recovered_candidates": 36,
+    "global_completed_candidates": 216,
+    "global_selected_models": 6,
+    "execution_duration_seconds": 570.2107288890002,
+    "estimated_execution_cost_rm": 1.3099007577533421,
+    "held_out_test_evaluation": false
+}

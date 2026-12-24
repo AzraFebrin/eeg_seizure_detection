@@ -1,0 +1,4 @@
+Architecture,Initialization seconds
+vgg16,1.2495465699903434
+resnet50,0.35819075199833605
+inceptionv3,0.35184522399504203

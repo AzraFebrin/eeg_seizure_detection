@@ -1,0 +1,20 @@
+{
+    "method": "FastICA",
+    "fitting_scope": "Individual contaminated observation",
+    "whiten": "unit-variance",
+    "algorithm": "parallel",
+    "random_seed": 42,
+    "maximum_iterations": 500,
+    "convergence_tolerance": 0.0001,
+    "relative_rank_tolerance": 1e-07,
+    "component_selection": "Maximum absolute correlation with injected artifact",
+    "minimum_component_correlation": 0.5,
+    "maximum_removed_components": 1,
+    "failed_convergence_policy": "Retain original contaminated signal",
+    "oracle_assisted_component_selection": true,
+    "seizure_labels_used_for_component_selection": false,
+    "natural_artifact_removal_verified": false,
+    "probability_thresholds_reoptimized": false,
+    "classifier_retraining": false,
+    "held_out_test_evaluation_performed": false
+}

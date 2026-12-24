@@ -1,0 +1,21 @@
+{
+    "classifier": "Random Forest",
+    "configuration_id": "resnet50_cwt_baseline",
+    "architecture": "resnet50",
+    "representation": "CWT",
+    "variant": "baseline",
+    "protocol_sha256": "ea40f768dd232cf3932f9e5c002d992f45d96527666464729f66ccee363c7c22",
+    "sample_sha256": "fd944c50b9c6db1433e5fb2cd7d7e998377e11fa9c3db9428ff21adc41d8d780",
+    "implementation_sha256": "7a92d867295b563440c111009837d0d9527c769928040303394781e8829912b9",
+    "warmup_executions": 5,
+    "recorded_measurements": 20,
+    "classifier_loading_seconds": 0.06644051900366321,
+    "feature_matches": 20,
+    "prediction_matches": 20,
+    "mean_end_to_end_ms": 80.30906744825188,
+    "median_end_to_end_ms": 80.41016649804078,
+    "p95_end_to_end_ms": 80.95257068998762,
+    "measurements_sha256": "e6c6c19b941318c459b1da7b38c7837276a70302002836fee4cfe24ee450b4ad",
+    "pipeline_processing_seconds": 2.5737528129975544,
+    "completed": true
+}

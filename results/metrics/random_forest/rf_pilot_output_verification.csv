@@ -1,0 +1,4 @@
+Pilot ID,Classifier,Validation observations,Output path,Output SHA-256,Reload verified
+RF_PILOT_01,Unweighted,1553,/home/user/22036701/eeg_seizure_detection/results/metrics/random_forest/pilot/rf_pilot_01_validation_predictions.csv,9578eb7ad9249e2672bf97b718ca8a5f7301f0723899a79d965810b5153aa4d0,True
+RF_PILOT_02,Balanced,1553,/home/user/22036701/eeg_seizure_detection/results/metrics/random_forest/pilot/rf_pilot_02_validation_predictions.csv,19059906ac71969cb21e6517edb125ab55eb135fabb53803ebd26c96bf3f28d3,True
+RF_PILOT_03,Balanced subsample,1553,/home/user/22036701/eeg_seizure_detection/results/metrics/random_forest/pilot/rf_pilot_03_validation_predictions.csv,0eefd94ddf59ad8f241908d1c8c6d3388ca511819535478bbcbebe5a3b58dac5,True

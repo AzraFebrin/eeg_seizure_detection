@@ -1,0 +1,37 @@
+Classifier,Configuration ID,Reference observations,Optimized threshold,Maximum score difference,Scores exactly identical,Scores numerically consistent,Prediction mismatches,Predictions identical
+SVM,vgg16_stft_baseline,16,-0.4514771180645389,0.0,True,True,0,True
+Random Forest,vgg16_stft_baseline,16,0.46450103530813003,0.0,True,True,0,True
+SVM,vgg16_stft_enhanced,16,-0.11507093623613596,0.0,True,True,0,True
+Random Forest,vgg16_stft_enhanced,16,0.5060032890956829,0.0,True,True,0,True
+SVM,vgg16_dwt_baseline,16,-0.32026981661092,0.0,True,True,0,True
+Random Forest,vgg16_dwt_baseline,16,0.32054459987602196,0.0,True,True,0,True
+SVM,vgg16_dwt_enhanced,16,-0.24597549789308792,0.0,True,True,0,True
+Random Forest,vgg16_dwt_enhanced,16,0.4378476299791525,0.0,True,True,0,True
+SVM,vgg16_cwt_baseline,16,-0.23108999535696162,0.0,True,True,0,True
+Random Forest,vgg16_cwt_baseline,16,0.23370292670292675,0.0,True,True,0,True
+SVM,vgg16_cwt_enhanced,16,-0.05984266531011306,0.0,True,True,0,True
+Random Forest,vgg16_cwt_enhanced,16,0.43108087810465684,0.0,True,True,0,True
+SVM,resnet50_stft_baseline,16,0.10934945997052026,0.0,True,True,0,True
+Random Forest,resnet50_stft_baseline,16,0.5267584569884963,0.0,True,True,0,True
+SVM,resnet50_stft_enhanced,16,-0.3441593069507111,0.0,True,True,0,True
+Random Forest,resnet50_stft_enhanced,16,0.27666666666666667,0.0,True,True,0,True
+SVM,resnet50_dwt_baseline,16,-0.0678976320750711,0.0,True,True,0,True
+Random Forest,resnet50_dwt_baseline,16,0.47847419059176893,0.0,True,True,0,True
+SVM,resnet50_dwt_enhanced,16,-0.16086430986539596,0.0,True,True,0,True
+Random Forest,resnet50_dwt_enhanced,16,0.2833333333333333,0.0,True,True,0,True
+SVM,resnet50_cwt_baseline,16,-0.041611369357132943,0.0,True,True,0,True
+Random Forest,resnet50_cwt_baseline,16,0.5581299943110849,0.0,True,True,0,True
+SVM,resnet50_cwt_enhanced,16,0.13476472915740634,0.0,True,True,0,True
+Random Forest,resnet50_cwt_enhanced,16,0.39648572755415,0.0,True,True,0,True
+SVM,inceptionv3_stft_baseline,16,-0.08006011762227905,0.0,True,True,0,True
+Random Forest,inceptionv3_stft_baseline,16,0.4520444355239979,0.0,True,True,0,True
+SVM,inceptionv3_stft_enhanced,16,-0.22274914368421217,0.0,True,True,0,True
+Random Forest,inceptionv3_stft_enhanced,16,0.42684417862135443,0.0,True,True,0,True
+SVM,inceptionv3_dwt_baseline,16,-0.16045834733215114,0.0,True,True,0,True
+Random Forest,inceptionv3_dwt_baseline,16,0.2937277168715996,0.0,True,True,0,True
+SVM,inceptionv3_dwt_enhanced,16,-0.2809927994614039,0.0,True,True,0,True
+Random Forest,inceptionv3_dwt_enhanced,16,0.33045215062243743,0.0,True,True,0,True
+SVM,inceptionv3_cwt_baseline,16,-0.39577999552461574,0.0,True,True,0,True
+Random Forest,inceptionv3_cwt_baseline,16,0.2402021127021128,0.0,True,True,0,True
+SVM,inceptionv3_cwt_enhanced,16,-0.20169472885028897,0.0,True,True,0,True
+Random Forest,inceptionv3_cwt_enhanced,16,0.4565153776431616,0.0,True,True,0,True

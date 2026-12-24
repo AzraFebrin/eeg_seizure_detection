@@ -1,0 +1,13 @@
+{
+    "method": "FastICA",
+    "numerical_feasibility": true,
+    "synthetic_artifact_identification": true,
+    "selected_artifact_component": 6,
+    "evaluation_observations": 20,
+    "improved_observations": 16,
+    "mean_snr_improvement_db": 6.200702340403375,
+    "natural_artifact_removal_verified": false,
+    "apply_ica_to_original_dataset": false,
+    "controlled_artifact_experiment": true,
+    "signal_configuration_verified": false
+}

@@ -1,0 +1,11 @@
+Test case,Rejected correctly,Message
+Incorrect feature dimensions,True,"Expected 2048 features, received 2047."
+Empty observation batch,True,At least one observation is required.
+Three-dimensional input,True,Features must be a one- or two-dimensional array.
+Scalar input,True,Features must be a one- or two-dimensional array.
+NaN feature values,True,Features contain NaN or infinite values.
+Infinite feature values,True,Features contain NaN or infinite values.
+Invalid operating point,True,Operating point must be default or optimized.
+Unknown model configuration,True,Unknown or duplicated configuration: unknown_configuration
+default threshold boundary,,"Boundary predictions matched [0, 0, 1]"
+optimized threshold boundary,,"Boundary predictions matched [0, 0, 1]"

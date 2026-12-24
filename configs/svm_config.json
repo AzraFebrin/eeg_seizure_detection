@@ -1,0 +1,418 @@
+{
+    "notebook": "10_svm_classification",
+    "classifier": "Support Vector Machine",
+    "implementation": "scikit-learn SVC",
+    "search_fingerprint": "6674ffabbdc4ecb420cf006be1e7859591ff2bfba684ead1ed542d9e01de14a5",
+    "random_seed": 42,
+    "architectures": [
+        "vgg16",
+        "resnet50",
+        "inceptionv3"
+    ],
+    "representations": [
+        "STFT",
+        "DWT",
+        "CWT"
+    ],
+    "preprocessing_variants": [
+        "baseline",
+        "enhanced"
+    ],
+    "feature_dimensions": {
+        "vgg16": 512,
+        "resnet50": 2048,
+        "inceptionv3": 2048
+    },
+    "feature_configurations": 18,
+    "dataset_partition": {
+        "training_observations": 7249,
+        "validation_observations": 1553,
+        "held_out_test_observations": 1554,
+        "patient_independent": false,
+        "labels_sha256": "36ec7063d13d323850e8e4252217749715833fda787f765e82956e178166ae50",
+        "split_fingerprints": {
+            "train": "1852ab680e5af078eda5359323859e98032a2710743e3093d1a4868d7599226c",
+            "val": "c02a26c4bf649a36e784b4601fbc986859708ca98bc850e1b255bf1de578903c",
+            "test": "a38bd37ee385deaf5ceed72b3f8d8e557069f2f0a57d109624ea67765d29958a"
+        }
+    },
+    "hyperparameter_search": {
+        "candidates_per_configuration": 36,
+        "completed_candidate_fits": 648,
+        "selected_models": 18,
+        "all_candidates_converged": true,
+        "feature_standardization": "Training-only StandardScaler",
+        "selection_partition": "Validation",
+        "primary_selection_metric": "Average precision",
+        "tie_breakers": [
+            "F1-score",
+            "Balanced accuracy",
+            "Candidate ID"
+        ],
+        "candidate_registry": [
+            {
+                "Candidate ID": "SVM_C001",
+                "C": 0.1,
+                "class_weight": null,
+                "gamma": "scale",
+                "kernel": "linear"
+            },
+            {
+                "Candidate ID": "SVM_C002",
+                "C": 0.1,
+                "class_weight": "balanced",
+                "gamma": "scale",
+                "kernel": "linear"
+            },
+            {
+                "Candidate ID": "SVM_C003",
+                "C": 1.0,
+                "class_weight": null,
+                "gamma": "scale",
+                "kernel": "linear"
+            },
+            {
+                "Candidate ID": "SVM_C004",
+                "C": 1.0,
+                "class_weight": "balanced",
+                "gamma": "scale",
+                "kernel": "linear"
+            },
+            {
+                "Candidate ID": "SVM_C005",
+                "C": 10.0,
+                "class_weight": null,
+                "gamma": "scale",
+                "kernel": "linear"
+            },
+            {
+                "Candidate ID": "SVM_C006",
+                "C": 10.0,
+                "class_weight": "balanced",
+                "gamma": "scale",
+                "kernel": "linear"
+            },
+            {
+                "Candidate ID": "SVM_C007",
+                "C": 0.1,
+                "class_weight": null,
+                "gamma": "scale",
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C008",
+                "C": 0.1,
+                "class_weight": null,
+                "gamma": "auto",
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C009",
+                "C": 0.1,
+                "class_weight": null,
+                "gamma": 0.0001,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C010",
+                "C": 0.1,
+                "class_weight": null,
+                "gamma": 0.001,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C011",
+                "C": 0.1,
+                "class_weight": null,
+                "gamma": 0.01,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C012",
+                "C": 0.1,
+                "class_weight": "balanced",
+                "gamma": "scale",
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C013",
+                "C": 0.1,
+                "class_weight": "balanced",
+                "gamma": "auto",
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C014",
+                "C": 0.1,
+                "class_weight": "balanced",
+                "gamma": 0.0001,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C015",
+                "C": 0.1,
+                "class_weight": "balanced",
+                "gamma": 0.001,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C016",
+                "C": 0.1,
+                "class_weight": "balanced",
+                "gamma": 0.01,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C017",
+                "C": 1.0,
+                "class_weight": null,
+                "gamma": "scale",
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C018",
+                "C": 1.0,
+                "class_weight": null,
+                "gamma": "auto",
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C019",
+                "C": 1.0,
+                "class_weight": null,
+                "gamma": 0.0001,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C020",
+                "C": 1.0,
+                "class_weight": null,
+                "gamma": 0.001,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C021",
+                "C": 1.0,
+                "class_weight": null,
+                "gamma": 0.01,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C022",
+                "C": 1.0,
+                "class_weight": "balanced",
+                "gamma": "scale",
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C023",
+                "C": 1.0,
+                "class_weight": "balanced",
+                "gamma": "auto",
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C024",
+                "C": 1.0,
+                "class_weight": "balanced",
+                "gamma": 0.0001,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C025",
+                "C": 1.0,
+                "class_weight": "balanced",
+                "gamma": 0.001,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C026",
+                "C": 1.0,
+                "class_weight": "balanced",
+                "gamma": 0.01,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C027",
+                "C": 10.0,
+                "class_weight": null,
+                "gamma": "scale",
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C028",
+                "C": 10.0,
+                "class_weight": null,
+                "gamma": "auto",
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C029",
+                "C": 10.0,
+                "class_weight": null,
+                "gamma": 0.0001,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C030",
+                "C": 10.0,
+                "class_weight": null,
+                "gamma": 0.001,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C031",
+                "C": 10.0,
+                "class_weight": null,
+                "gamma": 0.01,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C032",
+                "C": 10.0,
+                "class_weight": "balanced",
+                "gamma": "scale",
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C033",
+                "C": 10.0,
+                "class_weight": "balanced",
+                "gamma": "auto",
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C034",
+                "C": 10.0,
+                "class_weight": "balanced",
+                "gamma": 0.0001,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C035",
+                "C": 10.0,
+                "class_weight": "balanced",
+                "gamma": 0.001,
+                "kernel": "rbf"
+            },
+            {
+                "Candidate ID": "SVM_C036",
+                "C": 10.0,
+                "class_weight": "balanced",
+                "gamma": 0.01,
+                "kernel": "rbf"
+            }
+        ]
+    },
+    "decision_threshold_optimization": {
+        "selection_partition": "Validation",
+        "selection_metric": "F1-score",
+        "tie_breakers": [
+            "Sensitivity",
+            "Specificity",
+            "Distance from default",
+            "Threshold"
+        ],
+        "default_threshold": 0.0,
+        "prediction_rule": "decision_score > threshold",
+        "optimized_configurations": 18,
+        "additional_svm_fits": 0,
+        "mean_default_f1": 0.8411488546312629,
+        "mean_optimized_f1": 0.8676133095535943,
+        "threshold_fingerprints": {
+            "vgg16_stft_baseline": "53c71bf3f8879ff19ab80a8b6596f494b0bb79dbab86aebd60eb3bdc72402e26",
+            "vgg16_stft_enhanced": "8f7c4f655969e5e7d4fbd52983e3017c4db88ac02048fd2fac6155e25d970655",
+            "vgg16_dwt_baseline": "5d56451aa11db08b2d2d6e3aedc57a0601f16351304cfd2440f181dca10d47e5",
+            "vgg16_dwt_enhanced": "ba62daaadf5a2afcea8f6d7f9c5e58b071d2263e0fa32f01e19d7814a2061d33",
+            "vgg16_cwt_baseline": "ec7e0a6d5d9f886de5b3fe659fe099351a3c2af863dba86de19e9b601ed6b669",
+            "vgg16_cwt_enhanced": "ca38c0f40bfb097be0e1028f127ca37559ccb854beac5d37b5bfd3f3013a06e3",
+            "resnet50_stft_baseline": "e8cb193ba7201a8ca92ffb91f328785759962e8d813aa962cb6f8b5987baf16e",
+            "resnet50_stft_enhanced": "d11e76436a637e56cec7864cec4b19c4a2c9d2ea34a102c5ce84ddeed93d3679",
+            "resnet50_dwt_baseline": "2720962e6e798d201f5f9c7dd13f16059cc7039fbac1cc4ee23fe1665ebc2051",
+            "resnet50_dwt_enhanced": "86491070d8228d3c7ededde4584895576e2484a0628885a7e5414225c8f0e9a9",
+            "resnet50_cwt_baseline": "f71ce7fba5f36e852d102f2380f55eb1c62a2e412edc233f629c337ced50394f",
+            "resnet50_cwt_enhanced": "03d2862016fc0d3355dd2c61d415e693bf6f08070fec261d16d09ab73d566032",
+            "inceptionv3_stft_baseline": "164671955ff1c569337f949711d94a7382628b866c544155365dd4625076316a",
+            "inceptionv3_stft_enhanced": "73f7c56aa140f1425ee5d6b1b4ddaaa5e9f051e88c4223a2ebce7b1bb4440214",
+            "inceptionv3_dwt_baseline": "ca6527dad8788fce32c38c235459f43fb3849cc0ecd01baf5da64d4a586ba1df",
+            "inceptionv3_dwt_enhanced": "5151c03368eced53d4c85a330d2631bc7e349b9dcdac786f816f23254f1bd64d",
+            "inceptionv3_cwt_baseline": "ace9369cddd33505db3b9f16f614e84daf627fcb23325cbd3a96fee8807efb79",
+            "inceptionv3_cwt_enhanced": "14e206bdedc11004ef97414470075b2472e30ec0ef30de3880ba71e882fc9b11"
+        }
+    },
+    "validation_findings": {
+        "highest_average_precision": {
+            "configuration_id": "resnet50_cwt_baseline",
+            "average_precision": 0.968941704694194,
+            "optimized_f1": 0.9148936170212766
+        },
+        "highest_optimized_f1": {
+            "configuration_id": "resnet50_dwt_baseline",
+            "f1_score": 0.9239130434782609,
+            "average_precision": 0.9624657697236642
+        },
+        "mean_optimized_metrics": {
+            "Accuracy": 0.9838305788080418,
+            "Balanced accuracy": 0.9157650918328384,
+            "Precision": 0.90154917878693,
+            "Sensitivity": 0.8378684807256236,
+            "Specificity": 0.9936617029400535,
+            "F1-score": 0.8676133095535943,
+            "ROC-AUC": 0.986434883231643,
+            "Average precision": 0.9224909446663223
+        }
+    },
+    "reproducibility": {
+        "verified_configurations": 18,
+        "reproduced_validation_scores": 27954,
+        "bitwise_identical_configurations": 18,
+        "maximum_absolute_score_difference": 0.0,
+        "single_observation_inference_verified": true,
+        "batch_inference_verified": true,
+        "input_validation_cases_passed": 10
+    },
+    "reusable_module": {
+        "relative_path": "src/classification/svm_classifier.py",
+        "sha256": "d096a32257496d0b8601f54c74c60d207af501c8d34e3f805e9f2baf1d1f522a",
+        "classifier_class": "EEGSVMClassifier",
+        "input_type": "CNN feature vectors",
+        "probability_calibration_enabled": false
+    },
+    "persistent_outputs": {
+        "candidate_checkpoints": 648,
+        "essential_model_artifacts": 72,
+        "inventoried_files": 806,
+        "inventoried_storage_mib": 269.41629791259766,
+        "model_registry": "results/metrics/svm/svm_final_model_registry.csv",
+        "model_registry_sha256": "2978e2c87e8f23d91d8d27e0a0463020076b05df682ba16fd336b829699d48c8",
+        "validation_results": "results/metrics/svm/svm_final_validation_results.csv",
+        "validation_results_sha256": "da359f056092d138ee2a31c1e62b680607f0847922f9b07eab0404e60e27cbde",
+        "output_manifest": "results/metrics/svm/svm_final_output_manifest.csv",
+        "output_manifest_sha256": "62352d873924a5bdeef5e57985e7665808a64ced43498441387d07f348ba786e"
+    },
+    "computational_summary": {
+        "candidate_training_seconds": 6022.296673044049,
+        "candidate_validation_scoring_seconds": 1788.0189396790047,
+        "selected_model_refit_seconds": 85.41426097498697,
+        "selected_model_storage_mib": 249.53427982330322,
+        "hourly_hpc_rate_rm": 8.27,
+        "estimated_candidate_training_cost_rm": 13.834553746131746
+    },
+    "methodological_limitations": {
+        "label_mapping_clinically_verified": false,
+        "patient_independent_evaluation": false,
+        "original_signal_configuration_verified": false,
+        "natural_artifact_removal_verified": false,
+        "probability_calibration_enabled": false,
+        "external_validation_performed": false,
+        "real_time_clinical_deployment_verified": false,
+        "validation_reused_for_model_and_threshold_selection": true
+    },
+    "full_hyperparameter_search_complete": true,
+    "threshold_optimization_complete": true,
+    "final_model_reproducibility_complete": true,
+    "reusable_classification_module_complete": true,
+    "final_quality_review_complete": true,
+    "held_out_test_evaluation_performed": false,
+    "status": "Passed"
+}

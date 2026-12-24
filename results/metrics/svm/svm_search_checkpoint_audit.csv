@@ -1,0 +1,19 @@
+Configuration ID,Architecture,Representation,Variant,Completed candidates,Pending candidates,Total candidates,Completion (%)
+vgg16_stft_baseline,vgg16,STFT,baseline,36,0,36,100.0
+vgg16_stft_enhanced,vgg16,STFT,enhanced,0,36,36,0.0
+vgg16_dwt_baseline,vgg16,DWT,baseline,0,36,36,0.0
+vgg16_dwt_enhanced,vgg16,DWT,enhanced,0,36,36,0.0
+vgg16_cwt_baseline,vgg16,CWT,baseline,0,36,36,0.0
+vgg16_cwt_enhanced,vgg16,CWT,enhanced,0,36,36,0.0
+resnet50_stft_baseline,resnet50,STFT,baseline,0,36,36,0.0
+resnet50_stft_enhanced,resnet50,STFT,enhanced,0,36,36,0.0
+resnet50_dwt_baseline,resnet50,DWT,baseline,0,36,36,0.0
+resnet50_dwt_enhanced,resnet50,DWT,enhanced,0,36,36,0.0
+resnet50_cwt_baseline,resnet50,CWT,baseline,0,36,36,0.0
+resnet50_cwt_enhanced,resnet50,CWT,enhanced,0,36,36,0.0
+inceptionv3_stft_baseline,inceptionv3,STFT,baseline,0,36,36,0.0
+inceptionv3_stft_enhanced,inceptionv3,STFT,enhanced,0,36,36,0.0
+inceptionv3_dwt_baseline,inceptionv3,DWT,baseline,0,36,36,0.0
+inceptionv3_dwt_enhanced,inceptionv3,DWT,enhanced,0,36,36,0.0
+inceptionv3_cwt_baseline,inceptionv3,CWT,baseline,0,36,36,0.0
+inceptionv3_cwt_enhanced,inceptionv3,CWT,enhanced,0,36,36,0.0

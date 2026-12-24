@@ -1,0 +1,37 @@
+{
+    "module_path": "src/classification/svm_classifier.py",
+    "module_sha256": "d096a32257496d0b8601f54c74c60d207af501c8d34e3f805e9f2baf1d1f522a",
+    "module_size_bytes": 10918,
+    "classifier_class": "EEGSVMClassifier",
+    "search_fingerprint": "6674ffabbdc4ecb420cf006be1e7859591ff2bfba684ead1ed542d9e01de14a5",
+    "registered_configurations": 18,
+    "verified_configurations": 18,
+    "input_type": "CNN feature vectors",
+    "supported_feature_dimensions": [
+        512,
+        2048
+    ],
+    "supported_operating_points": [
+        "default",
+        "optimized"
+    ],
+    "prediction_rule": "decision_score > threshold",
+    "positive_class": 1,
+    "label_mapping_clinically_verified": false,
+    "probability_calibration_enabled": false,
+    "single_observation_inference_supported": true,
+    "batch_inference_supported": true,
+    "input_validation_cases_passed": 10,
+    "pilot_single_batch_observations": 32,
+    "pilot_single_batch_maximum_difference": 0.0,
+    "total_reproduced_validation_scores": 27954,
+    "bitwise_identical_configurations": 18,
+    "maximum_absolute_score_difference": 0.0,
+    "verification_duration_seconds": 35.57113898300304,
+    "all_module_predictions_verified": true,
+    "all_module_validation_metrics_verified": true,
+    "additional_svm_fits": 0,
+    "reusable_classification_module_complete": true,
+    "held_out_test_evaluation_performed": false,
+    "status": "Passed"
+}

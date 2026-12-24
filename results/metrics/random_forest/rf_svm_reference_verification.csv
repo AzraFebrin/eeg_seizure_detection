@@ -1,0 +1,5 @@
+Artifact,Relative path,Fingerprint matched,Status
+Final SVM model registry,results/metrics/svm/svm_final_model_registry.csv,True,Passed
+Final SVM validation results,results/metrics/svm/svm_final_validation_results.csv,True,Passed
+Final SVM output manifest,results/metrics/svm/svm_final_output_manifest.csv,True,Passed
+Reusable SVM classifier,src/classification/svm_classifier.py,True,Passed

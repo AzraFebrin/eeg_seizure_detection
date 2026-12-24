@@ -1,0 +1,94 @@
+{
+    "representation": "STFT",
+    "candidate_channels": 18,
+    "samples_per_channel": 2048,
+    "assumed_sampling_rate_hz": 256.0,
+    "signal_configuration_verified": false,
+    "window": "hann",
+    "nperseg": 256,
+    "noverlap": 128,
+    "nfft": 256,
+    "hop_length": 128,
+    "detrend": false,
+    "boundary": null,
+    "padded": false,
+    "return_onesided": true,
+    "frequency_bins": 129,
+    "time_frames": 15,
+    "transformation": "log1p squared magnitude",
+    "image_layout": {
+        "rows": 3,
+        "columns": 6,
+        "channel_order": "row-major",
+        "independent_channel_resize": true,
+        "frequency_axis_flipped": true,
+        "interpolation": "bilinear"
+    },
+    "intensity_scaling": {
+        "method": "shared percentile clipping",
+        "percentile": 99.5,
+        "minimum": 0.0,
+        "maximum": 0.19552095234394073,
+        "fitted_on": "Training subset only",
+        "variants": [
+            "baseline",
+            "enhanced"
+        ],
+        "calibration_observations": 1000,
+        "sampled_values_per_observation": 2048,
+        "gamma_correction": {
+            "enabled": true,
+            "selected_gamma": 0.25,
+            "tested_candidates": [
+                1.0,
+                0.75,
+                0.5,
+                0.25
+            ],
+            "applied_before_resizing": true,
+            "applied_before_quantization": true,
+            "shared_across_variants": true,
+            "selection_subset": "Training only",
+            "selection_basis": "Image intensity diversity, zero-valued pixels, saturation and computational performance",
+            "classification_improvement_verified": false
+        }
+    },
+    "image_format": "RGB",
+    "colour_mapping": "replicated grayscale",
+    "image_dtype": "uint8",
+    "image_sizes": {
+        "vgg16": 224,
+        "resnet50": 224,
+        "inceptionv3": 299
+    },
+    "generation_strategy": "on-demand",
+    "pilot_validation_complete": true,
+    "random_seed": 42,
+    "quality_validation": {
+        "training_observations": 200,
+        "observations_per_class": 100,
+        "independent_of_calibration_sample": true,
+        "independent_of_pilot_sample": true,
+        "evaluated_images": 1600,
+        "constant_images": 0,
+        "classification_validation": false
+    },
+    "module": {
+        "path": "src/representations/stft_representation.py",
+        "entry_function": "generate_stft_image",
+        "reproducibility_checks": 80,
+        "reproducibility_passed": true
+    },
+    "numerical_validation_complete": true,
+    "final_quality_review_complete": true,
+    "final_pilot_directory": "images/stft/final_pilot",
+    "final_quality_review": {
+        "status": "Passed",
+        "selected_gamma": 0.25,
+        "quality_validation_observations": 200,
+        "evaluated_images": 1600,
+        "constant_images": 0,
+        "module_reproducibility_passed": true,
+        "classification_improvement_verified": false
+    }
+}

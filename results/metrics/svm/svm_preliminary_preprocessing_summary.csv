@@ -1,0 +1,7 @@
+Metric,Improved pairs,Reduced pairs,Unchanged pairs,Mean change (pp)
+Average precision,3,6,0,-0.733787468478749
+F1-score,1,8,0,-1.0281806207489557
+Balanced accuracy,4,5,0,-0.18210720714402331
+Sensitivity,4,5,0,-0.22675736961451015
+Specificity,4,5,0,-0.13745704467353903
+ROC-AUC,2,7,0,0.005961147345535779

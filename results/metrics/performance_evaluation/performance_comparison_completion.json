@@ -1,0 +1,52 @@
+{
+    "evaluation_partition": "Testing",
+    "classification_pipelines": 36,
+    "representation_groups": 3,
+    "architecture_groups": 3,
+    "classifier_groups": 2,
+    "preprocessing_variants": 2,
+    "matched_classifier_comparisons": 18,
+    "matched_preprocessing_comparisons": 18,
+    "primary_selected_pipeline": {
+        "classifier": "SVM",
+        "configuration_id": "resnet50_cwt_baseline",
+        "architecture": "resnet50",
+        "representation": "CWT",
+        "variant": "baseline",
+        "validation_average_precision": 0.968941704694194,
+        "validation_f1_score": 0.9148936170212766,
+        "optimized_threshold": -0.041611369357132943,
+        "model_sha256": "6d4fa2e050a74dc65f7a1ebae36c1bae821969d70e5a71d271765814d5dacbca"
+    },
+    "highest_observed_test_ap_pipeline": {
+        "classifier": "SVM",
+        "configuration_id": "resnet50_cwt_enhanced",
+        "average_precision": 0.9811934640575551,
+        "f1_score": 0.9297297297297298
+    },
+    "output_fingerprints": {
+        "results/comparisons/performance_evaluation/overall_test_summary.csv": "45066a250ac55ebdb6816156397dcc8fa9747534cdc55e0ee2467cb957923d94",
+        "results/comparisons/performance_evaluation/overall_test_ranking.csv": "8b2b99e969ff5912c79af5e2acca1553d175ea0d368ab1724bcfea08d9ea404f",
+        "results/comparisons/performance_evaluation/representation_test_summary.csv": "80c5acebd2b0efa35247d7a37bb20fc1b3e64d3f55c9811fef6d9f7c31287eca",
+        "results/comparisons/performance_evaluation/representation_classifier_summary.csv": "eda63d3a7c0c71cb003235330711a01f22d92393858e4194cf214ccd9b599fd0",
+        "results/comparisons/performance_evaluation/representation_variant_summary.csv": "ab79a2a5d038eecc4f072d9b2bf7d2cd6d97aeba801eb2d77644412650eda252",
+        "results/comparisons/performance_evaluation/architecture_test_summary.csv": "f4375209fd01a29f060c24f899545dcbf445e3e954aa79b0cb9b85b39e8e2bd4",
+        "results/comparisons/performance_evaluation/architecture_classifier_summary.csv": "8bb60ecb080f88810f7a24874c80f033cb3b546db45bd7d95eb3964c42ba92e1",
+        "results/comparisons/performance_evaluation/architecture_representation_summary.csv": "89fc997ecafb1cb678528f7453b2f0d61642d8a12d4655338d4939cf53e9bd0e",
+        "results/comparisons/performance_evaluation/classifier_test_summary.csv": "31df9c13aa82391c91a80b5b7aad3b5659d6b8cb7c009174886b6190fe596843",
+        "results/comparisons/performance_evaluation/matched_classifier_comparison.csv": "48102311edd4a246c4f4eb1b2b9151b23757a906c50e8ab213b2251e996e77f1",
+        "results/comparisons/performance_evaluation/classifier_difference_summary.csv": "a00d191d1bddb97bc51cdf6b7dcd3e101fd238f80f49bacac25d285fe770cae0",
+        "results/comparisons/performance_evaluation/preprocessing_test_summary.csv": "6003880e38097ab899296be0276884cfb6a3fdb4e4fabd2eb9c1d2d31397ff25",
+        "results/comparisons/performance_evaluation/preprocessing_classifier_summary.csv": "93db9a0f9b78254a55c253ddf3b93af04403eedbb0275e23dfe1bb9ff2302b8d",
+        "results/comparisons/performance_evaluation/matched_preprocessing_comparison.csv": "2ecee9274f37c2bbbede3be53e394573cdd2d8ebb0b90e6864900e8c13fe46fa",
+        "results/comparisons/performance_evaluation/preprocessing_difference_summary.csv": "a1774bc9ea5961a69cce3c2372886e04bb64652d78aadf1fe8c3151be34f4445",
+        "results/comparisons/performance_evaluation/preprocessing_classifier_changes.csv": "57839f0ca747d049e7b8baf8c134ccac3ec9479a22ddc478766500f5a1de45f6",
+        "results/comparisons/performance_evaluation/performance_metric_extremes.csv": "ed594fa7100b2e0953557d5e693cbe8027c23645702b60802c8eea3577ef6074",
+        "results/comparisons/performance_evaluation/top_observed_test_pipelines.csv": "cd613ffa8b6b04995ab157a58d4490cd7fc06270ee7d24703a66d6fdd0521f0a",
+        "results/comparisons/performance_evaluation/bottom_observed_test_pipelines.csv": "302dc16cd1e7011babc332105aa875d532d0d7b4884248b05b447df9f66b491e",
+        "results/comparisons/performance_evaluation/classifier_performance_extremes.csv": "b77bc99ad92f6d2de58371a7462e0e8042c947d53432265e3808e155b98aeec3"
+    },
+    "test_based_model_reselection_performed": false,
+    "comparative_analysis_complete": true,
+    "status": "Passed"
+}

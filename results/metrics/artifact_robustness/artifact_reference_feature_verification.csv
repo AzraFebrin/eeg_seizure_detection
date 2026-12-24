@@ -1,0 +1,19 @@
+Configuration ID,Verified observations,Maximum absolute difference,Mean absolute difference,Bitwise identical,Numerically consistent,Original feature fingerprint verified,Representation fingerprint verified
+vgg16_stft_baseline,16,0.0,0.0,True,True,True,True
+vgg16_stft_enhanced,16,0.0,0.0,True,True,True,True
+vgg16_dwt_baseline,16,0.0,0.0,True,True,True,True
+vgg16_dwt_enhanced,16,0.0,0.0,True,True,True,True
+vgg16_cwt_baseline,16,0.0,0.0,True,True,True,True
+vgg16_cwt_enhanced,16,0.0,0.0,True,True,True,True
+resnet50_stft_baseline,16,0.0,0.0,True,True,True,True
+resnet50_stft_enhanced,16,0.0,0.0,True,True,True,True
+resnet50_dwt_baseline,16,0.0,0.0,True,True,True,True
+resnet50_dwt_enhanced,16,0.0,0.0,True,True,True,True
+resnet50_cwt_baseline,16,0.0,0.0,True,True,True,True
+resnet50_cwt_enhanced,16,0.0,0.0,True,True,True,True
+inceptionv3_stft_baseline,16,0.0,0.0,True,True,True,True
+inceptionv3_stft_enhanced,16,0.0,0.0,True,True,True,True
+inceptionv3_dwt_baseline,16,0.0,0.0,True,True,True,True
+inceptionv3_dwt_enhanced,16,0.0,0.0,True,True,True,True
+inceptionv3_cwt_baseline,16,0.0,0.0,True,True,True,True
+inceptionv3_cwt_enhanced,16,0.0,0.0,True,True,True,True

@@ -1,0 +1,67 @@
+{
+    "notebook": "12_preprocessing_comparison",
+    "random_seed": 42,
+    "evaluation_partition": "Validation",
+    "pilot_observations": 16,
+    "filtering_conditions": 96,
+    "ica_conditions": 96,
+    "filter_coefficients": [
+        [
+            0.02983797227390115,
+            0.0596759445478023,
+            0.02983797227390115,
+            1.0,
+            -0.5100773432060729,
+            0.10115747217430372
+        ],
+        [
+            1.0,
+            2.0,
+            1.0,
+            1.0,
+            -0.6766536273368736,
+            0.4974730049174285
+        ],
+        [
+            1.0,
+            -2.0,
+            1.0,
+            1.0,
+            -1.9771101546860328,
+            0.9772642462627724
+        ],
+        [
+            1.0,
+            -2.0,
+            1.0,
+            1.0,
+            -1.9906332195126653,
+            0.9907839716776363
+        ]
+    ],
+    "normalization_parameters_sha256": "0ebadd80a73725c58966f78d8012c96e37433f3172b102b0758cf8cadc3a3886",
+    "normalization_mean_key": "mean",
+    "normalization_std_key": "std",
+    "filter_intermediate_dtype": "float32",
+    "normalization_epsilon_mode": "maximum",
+    "normalization_epsilon": 1e-08,
+    "preprocessing_reconstruction_verified": true,
+    "maximum_preprocessing_reconstruction_difference": 0.0,
+    "filtering_pilot_seconds": 0.3989393069932703,
+    "ica_pilot_seconds": 26.42820512400067,
+    "ica_convergence_rate": 0.5833333333333334,
+    "ica_components_removed": 56,
+    "mean_filtering_attenuation_db": 6.770058053192351,
+    "mean_ica_attenuation_db": 10.577005235597847,
+    "mean_additional_filtered_ica_attenuation_db": 7.32021377868789,
+    "ica_reproducibility_verified": true,
+    "oracle_assisted_ica": true,
+    "natural_artifact_removal_verified": false,
+    "filtering_pilot_complete": true,
+    "ica_pilot_complete": true,
+    "signal_restoration_analysis_complete": true,
+    "cnn_artifact_feature_extraction_complete": false,
+    "classification_robustness_complete": false,
+    "held_out_test_evaluation_performed": false,
+    "status": "Passed"
+}

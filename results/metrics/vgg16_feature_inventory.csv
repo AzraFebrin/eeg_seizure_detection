@@ -1,0 +1,7 @@
+Representation,Variant,Observations,Feature dimensions,Training,Validation,Testing,Storage (MiB),Status
+STFT,baseline,10356,512,7249,1553,1554,20.2266845703125,Verified
+STFT,enhanced,10356,512,7249,1553,1554,20.2266845703125,Verified
+DWT,baseline,10356,512,7249,1553,1554,20.2266845703125,Verified
+DWT,enhanced,10356,512,7249,1553,1554,20.2266845703125,Verified
+CWT,baseline,10356,512,7249,1553,1554,20.2266845703125,Verified
+CWT,enhanced,10356,512,7249,1553,1554,20.2266845703125,Verified

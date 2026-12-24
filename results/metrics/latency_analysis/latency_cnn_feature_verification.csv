@@ -1,0 +1,19 @@
+Configuration ID,Architecture,Representation,Variant,Feature dimensions,Maximum absolute difference,Mean absolute difference,Relative L2 difference,Bitwise identical,Elementwise consistency
+vgg16_stft_baseline,vgg16,STFT,baseline,512,4.76837158203125e-07,4.0248130162012785e-08,2.642082896715672e-07,False,True
+vgg16_stft_enhanced,vgg16,STFT,enhanced,512,7.152557373046875e-07,3.326476871734485e-08,3.055173679967716e-07,False,True
+vgg16_dwt_baseline,vgg16,DWT,baseline,512,9.5367431640625e-07,4.378667384230539e-08,2.903933445715989e-07,False,True
+vgg16_dwt_enhanced,vgg16,DWT,enhanced,512,9.5367431640625e-07,5.2936229621991515e-08,3.201234838863293e-07,False,True
+vgg16_cwt_baseline,vgg16,CWT,baseline,512,1.430511474609375e-06,6.958023845982098e-08,3.6847060437388176e-07,False,True
+vgg16_cwt_enhanced,vgg16,CWT,enhanced,512,9.5367431640625e-07,6.62507773085963e-08,3.247629171482374e-07,False,True
+resnet50_stft_baseline,resnet50,STFT,baseline,2048,0.0,0.0,0.0,True,True
+resnet50_stft_enhanced,resnet50,STFT,enhanced,2048,0.0,0.0,0.0,True,True
+resnet50_dwt_baseline,resnet50,DWT,baseline,2048,0.0,0.0,0.0,True,True
+resnet50_dwt_enhanced,resnet50,DWT,enhanced,2048,0.0,0.0,0.0,True,True
+resnet50_cwt_baseline,resnet50,CWT,baseline,2048,0.0,0.0,0.0,True,True
+resnet50_cwt_enhanced,resnet50,CWT,enhanced,2048,0.0,0.0,0.0,True,True
+inceptionv3_stft_baseline,inceptionv3,STFT,baseline,2048,5.0067901611328125e-06,7.094333822621479e-07,2.2906488826809347e-06,False,True
+inceptionv3_stft_enhanced,inceptionv3,STFT,enhanced,2048,6.4373016357421875e-06,6.147173091664015e-07,2.1157970163994704e-06,False,True
+inceptionv3_dwt_baseline,inceptionv3,DWT,baseline,2048,5.4836273193359375e-06,4.7565306338093194e-07,1.5175316088392457e-06,False,True
+inceptionv3_dwt_enhanced,inceptionv3,DWT,enhanced,2048,3.814697265625e-06,4.5889571342883073e-07,1.637292416356715e-06,False,True
+inceptionv3_cwt_baseline,inceptionv3,CWT,baseline,2048,4.76837158203125e-06,4.3326782694919075e-07,1.443409638332202e-06,False,True
+inceptionv3_cwt_enhanced,inceptionv3,CWT,enhanced,2048,3.0994415283203125e-06,3.823267245017803e-07,1.3086606319268718e-06,False,True

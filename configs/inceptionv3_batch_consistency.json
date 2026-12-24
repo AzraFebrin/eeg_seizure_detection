@@ -1,0 +1,19 @@
+{
+    "reference_batch_size": 1,
+    "comparison_batch_size": 16,
+    "verified_observations": 128,
+    "maximum_absolute_difference": 1.2159347534179688e-05,
+    "mean_absolute_difference": 6.000183002843711e-07,
+    "mean_relative_l2_percent": 0.00021578700642412442,
+    "maximum_relative_l2_percent": 0.0003528746948065232,
+    "mean_cosine_similarity": 0.999999999997548,
+    "minimum_cosine_similarity": 0.9999999999939696,
+    "relative_l2_threshold_percent": 0.1,
+    "cosine_similarity_threshold": 0.9999,
+    "bitwise_identical": false,
+    "strict_allclose": true,
+    "tf32_matmul_enabled": false,
+    "tf32_cudnn_enabled": false,
+    "consistent": true,
+    "status": "Passed"
+}

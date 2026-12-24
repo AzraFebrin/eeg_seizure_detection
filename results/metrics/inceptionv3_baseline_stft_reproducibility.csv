@@ -1,0 +1,2 @@
+Variant,Representation,Pilot observations,Batch size,Maximum absolute difference,Mean absolute difference,Bitwise identical,Consistent
+baseline,STFT,20,16,0.0,0.0,True,True

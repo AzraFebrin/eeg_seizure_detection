@@ -1,0 +1,95 @@
+{
+    "dataset": "CHB-MIT-derived Kaggle EEG dataset",
+    "total_observations": 10356,
+    "output_shape": [
+        10356,
+        18,
+        2048
+    ],
+    "dtype": "float32",
+    "signal_configuration": {
+        "candidate_channels": 18,
+        "samples_per_channel": 2048,
+        "assumed_sampling_rate_hz": 256.0,
+        "assumed_window_duration_seconds": 8.0,
+        "configuration_verified": false,
+        "additional_segmentation": false
+    },
+    "baseline": {
+        "previous_standard_scaling": true,
+        "additional_filtering": false,
+        "additional_normalization": false,
+        "artifact_mitigation": false,
+        "file": "data/processed/baseline/X_baseline.npy"
+    },
+    "enhanced": {
+        "filter": {
+            "type": "Butterworth band-pass",
+            "low_cut_hz_assumed": 0.5,
+            "high_cut_hz_assumed": 45.0,
+            "design_order": 4,
+            "implementation": "sosfiltfilt",
+            "zero_phase": true,
+            "causal": false,
+            "sos_coefficients": [
+                [
+                    0.02983797227390115,
+                    0.0596759445478023,
+                    0.02983797227390115,
+                    1.0,
+                    -0.5100773432060729,
+                    0.10115747217430372
+                ],
+                [
+                    1.0,
+                    2.0,
+                    1.0,
+                    1.0,
+                    -0.6766536273368736,
+                    0.4974730049174285
+                ],
+                [
+                    1.0,
+                    -2.0,
+                    1.0,
+                    1.0,
+                    -1.9771101546860328,
+                    0.9772642462627724
+                ],
+                [
+                    1.0,
+                    -2.0,
+                    1.0,
+                    1.0,
+                    -1.9906332195126653,
+                    0.9907839716776363
+                ]
+            ]
+        },
+        "normalization": {
+            "method": "Channel-wise z-score",
+            "fitted_on": "Training subset only",
+            "training_observations": 7249,
+            "epsilon": 1e-08,
+            "parameters_file": "configs/normalization_parameters.npz"
+        },
+        "artifact_mitigation": false,
+        "file": "data/processed/enhanced/X_enhanced.npy"
+    },
+    "ica": {
+        "method": "FastICA",
+        "controlled_artifact_experiment": true,
+        "apply_to_original_dataset": false,
+        "natural_artifact_removal_verified": false,
+        "model_file": "configs/controlled_artifact_ica.joblib"
+    },
+    "split_sizes": {
+        "training": 7249,
+        "validation": 1553,
+        "testing": 1554
+    },
+    "patient_independent": false,
+    "batch_size": 128,
+    "random_seed": 42,
+    "supervisor_approval_confirmed": false
+}

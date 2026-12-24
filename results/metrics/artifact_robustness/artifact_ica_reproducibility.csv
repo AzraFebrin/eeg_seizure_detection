@@ -1,0 +1,4 @@
+Observation index,Artifact type,Target SNR (dB),ICA status,Maximum absolute difference,Reproducible
+724,ocular_like,10.0,ICA convergence failed,0.0,True
+724,muscle_like,10.0,Component removed,0.0,True
+724,power_line,10.0,Component removed,0.0,True

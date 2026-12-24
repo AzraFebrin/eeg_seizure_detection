@@ -1,0 +1,7 @@
+Representation,Variant,Pilot observations,Feature dimensions,Maximum absolute difference,Mean absolute difference,Bitwise identical,Consistent
+STFT,baseline,20,2048,0.0,0.0,True,True
+STFT,enhanced,20,2048,0.0,0.0,True,True
+DWT,baseline,20,2048,0.0,0.0,True,True
+DWT,enhanced,20,2048,0.0,0.0,True,True
+CWT,baseline,20,2048,0.0,0.0,True,True
+CWT,enhanced,20,2048,0.0,0.0,True,True

@@ -1,0 +1,94 @@
+{
+    "notebook": "12_preprocessing_comparison.ipynb",
+    "experiment": "Full validation synthetic artifact robustness",
+    "research_objective": "Assess the impact of preprocessing and artifact mitigation on classification performance",
+    "evaluation_partition": "Validation",
+    "dataset_observations": 10356,
+    "training_observations": 7249,
+    "validation_observations": 1553,
+    "reserved_test_observations": 1554,
+    "validation_negative_observations": 1455,
+    "validation_positive_observations": 98,
+    "architectures": [
+        "vgg16",
+        "resnet50",
+        "inceptionv3"
+    ],
+    "representations": [
+        "STFT",
+        "DWT",
+        "CWT"
+    ],
+    "preprocessing_variants": [
+        "baseline",
+        "enhanced"
+    ],
+    "classifiers": [
+        "SVM",
+        "Random Forest"
+    ],
+    "classification_pipelines": 36,
+    "artifact_types": [
+        "ocular_like",
+        "muscle_like",
+        "power_line"
+    ],
+    "target_snr_levels_db": [
+        10.0,
+        0.0
+    ],
+    "artifact_injections": 9318,
+    "classifier_predictions": 726804,
+    "classification_metric_groups": 468,
+    "matched_robustness_comparisons": 216,
+    "matched_preprocessing_comparisons": 234,
+    "performance_summary": {
+        "mean_reference_f1": 0.826334248828095,
+        "mean_contaminated_f1": 0.47218592263158066,
+        "mean_mitigated_f1": 0.6808868964970531,
+        "mean_f1_degradation_pp": -35.41483261965145,
+        "mean_f1_recovery_pp": 20.870097386547258,
+        "mean_f1_remaining_pp": -14.544735233104184,
+        "aggregate_f1_loss_recovered_percentage": 58.93038549889004
+    },
+    "ica_summary": {
+        "converged": 6133,
+        "nonconverged": 3185,
+        "components_removed": 6128,
+        "fallback_observations": 3190,
+        "convergence_rate": 0.6581884524576089,
+        "component_removal_rate": 0.6576518566215926
+    },
+    "methodological_restrictions": {
+        "synthetic_artifact_evaluation": true,
+        "oracle_assisted_component_selection": true,
+        "natural_artifact_removal_verified": false,
+        "classifier_retraining_performed": false,
+        "threshold_reoptimization_performed": false,
+        "held_out_test_evaluation_performed": false
+    },
+    "protocol_sha256": "45ae932e2af6c1b1e9fd3770e98c439e94b306e2f1cc82aa25dc6b5542b8174a",
+    "implementation_sha256": "e89060c3ebffc60cc135a2e04246515860b743d10d2cadfd8fb6025583990981",
+    "historical_validation_metric_checks": 144,
+    "maximum_reference_metric_difference": 0.0,
+    "historical_validation_metric_consistency_verified": true,
+    "historical_validation_score_file_integrity_verified": true,
+    "persistent_outputs": {
+        "experiment_directory": "results/metrics/artifact_robustness/full_validation/45ae932e2af6c1b1",
+        "results_directory": "results/metrics/artifact_robustness/full_validation/45ae932e2af6c1b1/aggregated_results",
+        "figures_directory": "results/figures/artifact_robustness/full_validation/45ae932e2af6c1b1",
+        "classification_metrics": "results/metrics/artifact_robustness/full_validation/45ae932e2af6c1b1/aggregated_results/artifact_full_validation_classification_metrics.csv",
+        "classification_metrics_sha256": "881f54df2701a87130b244d14157fbd031de9877a92f94098679391fabd3c8f2",
+        "output_manifest": "results/metrics/artifact_robustness/full_validation/45ae932e2af6c1b1/aggregated_results/artifact_full_output_manifest.csv",
+        "output_manifest_sha256": "2d12dde1743ba4d486af223a2ee9b823ca0c02b1bb60c94ea8adf6bad292fc24",
+        "final_quality_review": "results/metrics/artifact_robustness/full_validation/45ae932e2af6c1b1/aggregated_results/artifact_full_final_quality_review.csv",
+        "final_quality_review_sha256": "6ee5b877942bb508e3f9c77a933b5e9ff55437529076710dc90e55dc44cc8911"
+    },
+    "figures_generated": 9,
+    "persistent_artifacts_verified": 38,
+    "final_review_seconds": 0.3906665599934058,
+    "full_validation_experiment_complete": true,
+    "held_out_test_evaluation_performed": false,
+    "final_quality_review_complete": true,
+    "status": "Completed"
+}

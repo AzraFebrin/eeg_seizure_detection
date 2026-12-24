@@ -1,0 +1,23 @@
+{
+    "architecture": "VGG16",
+    "representation": "STFT",
+    "variant": "baseline",
+    "pilot_observations": 20,
+    "pilot_batch_size": 20,
+    "final_batch_size": 8,
+    "maximum_absolute_difference": 0.0015254020690917969,
+    "mean_absolute_difference": 4.3830335926031694e-05,
+    "mean_relative_l2_error_percent": 0.02787901443144233,
+    "maximum_relative_l2_error_percent": 0.03295044985234068,
+    "mean_cosine_similarity": 0.999999962337865,
+    "minimum_cosine_similarity": 0.9999999482064442,
+    "matched_batch_maximum_difference": 0.0,
+    "matched_batch_mean_difference": 0.0,
+    "matched_batch_bitwise_identical": true,
+    "matched_batch_consistent": true,
+    "cross_configuration_consistent": true,
+    "tf32_matmul_enabled": false,
+    "tf32_cudnn_enabled": false,
+    "individual_cause_of_difference_isolated": false,
+    "status": "Passed"
+}

@@ -1,0 +1,722 @@
+{
+    "search_fingerprint": "60d929e3edacc5857867024f891aa0a78af35ec17f94afa302d0681cc429ee6a",
+    "protocol": {
+        "notebook": "11_random_forest_classification",
+        "classifier": "Random Forest",
+        "search_protocol_version": 1,
+        "parameter_grid": {
+            "n_estimators": [
+                100,
+                200,
+                300
+            ],
+            "max_depth": [
+                10,
+                20,
+                null
+            ],
+            "max_features": [
+                "sqrt"
+            ],
+            "min_samples_split": [
+                2
+            ],
+            "min_samples_leaf": [
+                1,
+                4
+            ],
+            "class_weight": [
+                null,
+                "balanced",
+                "balanced_subsample"
+            ]
+        },
+        "candidates": [
+            {
+                "candidate_id": "RF_C001",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C002",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C003",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C004",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C005",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C006",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C007",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C008",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C009",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C010",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C011",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C012",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C013",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C014",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C015",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C016",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C017",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C018",
+                "parameters": {
+                    "class_weight": null,
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C019",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C020",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C021",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C022",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C023",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C024",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C025",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C026",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C027",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C028",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C029",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C030",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C031",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C032",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C033",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C034",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C035",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C036",
+                "parameters": {
+                    "class_weight": "balanced",
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C037",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C038",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C039",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C040",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C041",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C042",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": 10,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C043",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C044",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C045",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C046",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C047",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C048",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": 20,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C049",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C050",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C051",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 1,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            },
+            {
+                "candidate_id": "RF_C052",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 100
+                }
+            },
+            {
+                "candidate_id": "RF_C053",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                }
+            },
+            {
+                "candidate_id": "RF_C054",
+                "parameters": {
+                    "class_weight": "balanced_subsample",
+                    "max_depth": null,
+                    "max_features": "sqrt",
+                    "min_samples_leaf": 4,
+                    "min_samples_split": 2,
+                    "n_estimators": 300
+                }
+            }
+        ],
+        "configurations": [
+            "vgg16_stft_baseline",
+            "vgg16_stft_enhanced",
+            "vgg16_dwt_baseline",
+            "vgg16_dwt_enhanced",
+            "vgg16_cwt_baseline",
+            "vgg16_cwt_enhanced",
+            "resnet50_stft_baseline",
+            "resnet50_stft_enhanced",
+            "resnet50_dwt_baseline",
+            "resnet50_dwt_enhanced",
+            "resnet50_cwt_baseline",
+            "resnet50_cwt_enhanced",
+            "inceptionv3_stft_baseline",
+            "inceptionv3_stft_enhanced",
+            "inceptionv3_dwt_baseline",
+            "inceptionv3_dwt_enhanced",
+            "inceptionv3_cwt_baseline",
+            "inceptionv3_cwt_enhanced"
+        ],
+        "candidates_per_configuration": 54,
+        "total_candidate_fits": 972,
+        "random_seed": 42,
+        "training_cpu_workers": 8,
+        "validation_scoring_workers": 1,
+        "fixed_model_parameters": {
+            "bootstrap": true,
+            "ccp_alpha": 0.0,
+            "class_weight": null,
+            "criterion": "gini",
+            "max_depth": null,
+            "max_features": "sqrt",
+            "max_leaf_nodes": null,
+            "max_samples": null,
+            "min_impurity_decrease": 0.0,
+            "min_samples_leaf": 1,
+            "min_samples_split": 2,
+            "min_weight_fraction_leaf": 0.0,
+            "monotonic_cst": null,
+            "n_estimators": 100,
+            "n_jobs": 8,
+            "oob_score": false,
+            "random_state": 42,
+            "verbose": 0,
+            "warm_start": false
+        },
+        "numpy_version": "2.4.6",
+        "sklearn_version": "1.9.1",
+        "labels_sha256": "36ec7063d13d323850e8e4252217749715833fda787f765e82956e178166ae50",
+        "split_fingerprints": {
+            "train": "1852ab680e5af078eda5359323859e98032a2710743e3093d1a4868d7599226c",
+            "val": "c02a26c4bf649a36e784b4601fbc986859708ca98bc850e1b255bf1de578903c",
+            "test": "a38bd37ee385deaf5ceed72b3f8d8e557069f2f0a57d109624ea67765d29958a"
+        },
+        "feature_fingerprints": {
+            "vgg16_stft_baseline": "d2632731c71a2d288808c9a7e85a25edc0fcf744ba782da6f4742fd57a4277dd",
+            "vgg16_stft_enhanced": "23937daf864b83382b38b8326960407d76b9283b3193e283a77901a4de2cf75d",
+            "vgg16_dwt_baseline": "7048f587c2a48410665d909764c651f30da5346a2d84960f13db883db1cb0f37",
+            "vgg16_dwt_enhanced": "eb22f20fa5184683682d71895e1b52dd7d8a630dfdc9e4bb3d36b23a13f21c3d",
+            "vgg16_cwt_baseline": "0c40bdcef50703ec2629dd53f80739fbf545fee1bb2878f89abbdbc0d677a61c",
+            "vgg16_cwt_enhanced": "3d55dd3d111c51f37b05366d9ce6022e0e45265df662e1d7e68b89f54d1f0789",
+            "resnet50_stft_baseline": "5400026a81f7958c3d78dc2c959f6479caa444229a63459e27befcd213d13ea3",
+            "resnet50_stft_enhanced": "8e93e8c853d912bd7be44fee7f53a1488e9c6f3a78f5f4199c2aed60cd03af22",
+            "resnet50_dwt_baseline": "5304ecf77cfcd73b9b861f41995a222357f61efbb72065460ac2d2c2c87c8ee8",
+            "resnet50_dwt_enhanced": "ff7131fd81a4c0d80ad70dc73b446df56b39cf85ab47e311338ff1ba17f497a0",
+            "resnet50_cwt_baseline": "eab4a340b4ea2f5916260c1796243bacf3a06ce1d42a3fcf788ac2c90ed799d1",
+            "resnet50_cwt_enhanced": "a7c291cd407659c6ef14b2b7366a4085a8850ee277e366e80bd43ac3e5d1e350",
+            "inceptionv3_stft_baseline": "3dd55b5b3ced8556d92c705cc878f0d5b01f907184035fef517495789eb42b3a",
+            "inceptionv3_stft_enhanced": "22f1a012537f909f7f4819164ac51cacbd658dc5ec39b0886440128d936e228b",
+            "inceptionv3_dwt_baseline": "733e37f2d8b53b30cddc80f501001f46040202b5fba358aa514bd56836b1feb3",
+            "inceptionv3_dwt_enhanced": "92879056ca27ba9f4efbb2905774b96fe7f116f587127ed47073fb1bfef7b8af",
+            "inceptionv3_cwt_baseline": "7853a52f11c5676bf40f3de272e391a567e2de058ee326a7fb38e48b11a05f7f",
+            "inceptionv3_cwt_enhanced": "e8f1fff8ebb28f93b9d6b5d2d6d57cdb4aa6a25e388efeff0c5a5a8d35bbf405"
+        },
+        "processed_dataset_fingerprints": {
+            "baseline": "730426619321458a1d2e6233107884a6f03a0d18ff566347def02a4a687c8f18",
+            "enhanced": "d01e33d96716d8762ec7b728749291560bec05e91ebde27aa739e3203aabacd5"
+        },
+        "selection_metric": "Average precision",
+        "tie_breaking_order": [
+            "F1-score",
+            "Balanced accuracy",
+            "Candidate ID"
+        ],
+        "default_probability_threshold": 0.5,
+        "prediction_rule": "positive probability > threshold",
+        "training_partition": "Training",
+        "selection_partition": "Validation",
+        "feature_standardization": false,
+        "resampling_performed": false,
+        "held_out_test_evaluation_performed": false
+    }
+}

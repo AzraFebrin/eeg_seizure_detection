@@ -1,0 +1,37 @@
+Classifier,Configuration ID,Testing observations,Class 0,Class 1,Maximum metric difference,Threshold verified,Partition verified,Metrics verified
+Random Forest,inceptionv3_cwt_baseline,1554,1456,98,0.0,True,True,True
+Random Forest,inceptionv3_cwt_enhanced,1554,1456,98,0.0,True,True,True
+Random Forest,inceptionv3_dwt_baseline,1554,1456,98,0.0,True,True,True
+Random Forest,inceptionv3_dwt_enhanced,1554,1456,98,0.0,True,True,True
+Random Forest,inceptionv3_stft_baseline,1554,1456,98,0.0,True,True,True
+Random Forest,inceptionv3_stft_enhanced,1554,1456,98,0.0,True,True,True
+Random Forest,resnet50_cwt_baseline,1554,1456,98,0.0,True,True,True
+Random Forest,resnet50_cwt_enhanced,1554,1456,98,0.0,True,True,True
+Random Forest,resnet50_dwt_baseline,1554,1456,98,0.0,True,True,True
+Random Forest,resnet50_dwt_enhanced,1554,1456,98,0.0,True,True,True
+Random Forest,resnet50_stft_baseline,1554,1456,98,0.0,True,True,True
+Random Forest,resnet50_stft_enhanced,1554,1456,98,0.0,True,True,True
+Random Forest,vgg16_cwt_baseline,1554,1456,98,0.0,True,True,True
+Random Forest,vgg16_cwt_enhanced,1554,1456,98,0.0,True,True,True
+Random Forest,vgg16_dwt_baseline,1554,1456,98,0.0,True,True,True
+Random Forest,vgg16_dwt_enhanced,1554,1456,98,0.0,True,True,True
+Random Forest,vgg16_stft_baseline,1554,1456,98,0.0,True,True,True
+Random Forest,vgg16_stft_enhanced,1554,1456,98,0.0,True,True,True
+SVM,inceptionv3_cwt_baseline,1554,1456,98,0.0,True,True,True
+SVM,inceptionv3_cwt_enhanced,1554,1456,98,0.0,True,True,True
+SVM,inceptionv3_dwt_baseline,1554,1456,98,0.0,True,True,True
+SVM,inceptionv3_dwt_enhanced,1554,1456,98,0.0,True,True,True
+SVM,inceptionv3_stft_baseline,1554,1456,98,0.0,True,True,True
+SVM,inceptionv3_stft_enhanced,1554,1456,98,0.0,True,True,True
+SVM,resnet50_cwt_baseline,1554,1456,98,0.0,True,True,True
+SVM,resnet50_cwt_enhanced,1554,1456,98,0.0,True,True,True
+SVM,resnet50_dwt_baseline,1554,1456,98,0.0,True,True,True
+SVM,resnet50_dwt_enhanced,1554,1456,98,0.0,True,True,True
+SVM,resnet50_stft_baseline,1554,1456,98,0.0,True,True,True
+SVM,resnet50_stft_enhanced,1554,1456,98,0.0,True,True,True
+SVM,vgg16_cwt_baseline,1554,1456,98,0.0,True,True,True
+SVM,vgg16_cwt_enhanced,1554,1456,98,0.0,True,True,True
+SVM,vgg16_dwt_baseline,1554,1456,98,0.0,True,True,True
+SVM,vgg16_dwt_enhanced,1554,1456,98,0.0,True,True,True
+SVM,vgg16_stft_baseline,1554,1456,98,0.0,True,True,True
+SVM,vgg16_stft_enhanced,1554,1456,98,0.0,True,True,True

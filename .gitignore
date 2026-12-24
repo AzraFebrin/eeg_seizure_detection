@@ -1,0 +1,42 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Large datasets and generated artifacts
+data/raw/
+data/interim/
+data/processed/
+data/artifact_robustness/
+features/
+models/
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+
+# Credentials and sensitive files
+.env
+.env.*
+*.pem
+*.key
+kaggle.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+
+# Download archives
+github_supporting_files.zip

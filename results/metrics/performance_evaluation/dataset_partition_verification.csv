@@ -1,0 +1,4 @@
+Partition,Observations,Class 0,Class 1,Class 1 proportion (%),Unique indices,Labels verified
+Training,7249,6793,456,6.290522830735274,True,True
+Validation,1553,1455,98,6.310367031551835,True,True
+Testing,1554,1456,98,6.306306306306306,True,True

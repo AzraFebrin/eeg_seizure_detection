@@ -1,0 +1,9 @@
+Value,Selected models,Hyperparameter
+rbf,18,Kernel
+None,11,Class weight
+balanced,7,Class weight
+1.0,1,C
+10.0,17,C
+scale,14,Gamma
+0.001,2,Gamma
+auto,2,Gamma

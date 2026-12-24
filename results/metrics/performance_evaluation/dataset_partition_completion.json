@@ -1,0 +1,53 @@
+{
+    "total_observations": 10356,
+    "training_observations": 7249,
+    "validation_observations": 1553,
+    "testing_observations": 1554,
+    "testing_class_0": 1456,
+    "testing_class_1": 98,
+    "random_seed": 42,
+    "splitting_method": "stratified_observation_level",
+    "labels_sha256": "36ec7063d13d323850e8e4252217749715833fda787f765e82956e178166ae50",
+    "split_fingerprints": {
+        "train_indices.npy": "1852ab680e5af078eda5359323859e98032a2710743e3093d1a4868d7599226c",
+        "val_indices.npy": "c02a26c4bf649a36e784b4601fbc986859708ca98bc850e1b255bf1de578903c",
+        "test_indices.npy": "a38bd37ee385deaf5ceed72b3f8d8e557069f2f0a57d109624ea67765d29958a",
+        "y_train.npy": "69e85738ce573f2e114461a2490d7f612d5d58c1b1e86a1939203f66be5b7627",
+        "y_val.npy": "1472d11321abdd32af0642874676b9a6b7c86415fa640cd31695a493cb076dbd",
+        "y_test.npy": "6d93cd52af621dee8e25c470cdd5050cd0dfdd7f73d50421fa1fa38d01e23161"
+    },
+    "historical_split_fingerprints": {
+        "train": "1852ab680e5af078eda5359323859e98032a2710743e3093d1a4868d7599226c",
+        "val": "c02a26c4bf649a36e784b4601fbc986859708ca98bc850e1b255bf1de578903c",
+        "test": "a38bd37ee385deaf5ceed72b3f8d8e557069f2f0a57d109624ea67765d29958a"
+    },
+    "historical_split_key_mapping": {
+        "train_indices.npy": "train",
+        "val_indices.npy": "val",
+        "test_indices.npy": "test"
+    },
+    "partition_overlap_detected": false,
+    "complete_dataset_coverage": true,
+    "historical_fingerprints_verified": true,
+    "historical_dataset_label_fingerprint_verified": true,
+    "historical_index_fingerprints_verified": true,
+    "historical_index_fingerprints_verified_count": 3,
+    "partition_label_consistency_verified": true,
+    "historical_label_file_fingerprints_available": false,
+    "current_label_file_fingerprints_recorded": true,
+    "original_split_configuration_verified": true,
+    "historical_exact_signal_hash_overlap": false,
+    "patient_independent_split": false,
+    "recording_independent_split": false,
+    "clinical_label_mapping_verified": false,
+    "oversampling_applied": false,
+    "undersampling_applied": false,
+    "held_out_test_predictions_generated": false,
+    "output_fingerprints": {
+        "dataset_partition_verification.csv": "125a61c52034e50ead07f4adfbcabecb75459be48cc96f58bebd5aff556e12c9",
+        "split_fingerprint_verification.csv": "b35217581d89ee0a391b232152e179536d1c4233fbcd6227a320226c3e6209d1"
+    },
+    "verification_seconds": 0.10287473499192856,
+    "partition_verification_complete": true,
+    "status": "Passed"
+}

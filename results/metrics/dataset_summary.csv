@@ -1,0 +1,15 @@
+Metric,Value
+Original observations,11233.0
+Cleaned observations,10356.0
+EEG values per observation,36864.0
+Duplicate groups,463.0
+Redundant observations,877.0
+Conflicting label groups,0.0
+Original target 0,9799.0
+Original target 1,1434.0
+Cleaned target 0,9704.0
+Cleaned target 1,652.0
+Original imbalance ratio,6.8333
+Cleaned imbalance ratio,14.8834
+Missing EEG values,0.0
+Infinite EEG values,0.0

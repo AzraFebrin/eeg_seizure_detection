@@ -1,0 +1,13 @@
+Configuration ID,Architecture,Representation,Variant,Sampled vectors,Feature dimensions,Compared feature values,Matched vectors,Maximum absolute difference,Mean absolute difference,Bitwise identical,Tolerance matched,Saved feature fingerprint matched,Image generation time (seconds),CNN extraction time (seconds),Status
+vgg16_stft_baseline,vgg16,STFT,baseline,16,512,8192,16,0.0,0.0,True,True,True,0.08461524899939832,1.0759919239990268,Passed
+vgg16_stft_enhanced,vgg16,STFT,enhanced,16,512,8192,16,0.0,0.0,True,True,True,0.06344032999913907,0.04856598999867856,Passed
+vgg16_dwt_baseline,vgg16,DWT,baseline,16,512,8192,16,0.0,0.0,True,True,True,0.044512705999295576,0.04856344099971466,Passed
+vgg16_dwt_enhanced,vgg16,DWT,enhanced,16,512,8192,16,0.0,0.0,True,True,True,0.0391786090003734,0.04841075500007719,Passed
+vgg16_cwt_baseline,vgg16,CWT,baseline,16,512,8192,16,0.0,0.0,True,True,True,0.9081847100005689,0.04908185199928994,Passed
+vgg16_cwt_enhanced,vgg16,CWT,enhanced,16,512,8192,16,0.0,0.0,True,True,True,0.8536876190009934,0.048731614000644186,Passed
+resnet50_stft_baseline,resnet50,STFT,baseline,16,2048,32768,16,0.0,0.0,True,True,True,0.03492383099910512,0.1927708410003106,Passed
+resnet50_stft_enhanced,resnet50,STFT,enhanced,16,2048,32768,16,0.0,0.0,True,True,True,0.034435098999892944,0.024134845998560195,Passed
+resnet50_dwt_baseline,resnet50,DWT,baseline,16,2048,32768,16,0.0,0.0,True,True,True,0.03919518000111566,0.024358271999517456,Passed
+resnet50_dwt_enhanced,resnet50,DWT,enhanced,16,2048,32768,16,0.0,0.0,True,True,True,0.03881079100028728,0.024200177998864092,Passed
+resnet50_cwt_baseline,resnet50,CWT,baseline,16,2048,32768,16,0.0,0.0,True,True,True,0.8659625849995791,0.024126686999807134,Passed
+resnet50_cwt_enhanced,resnet50,CWT,enhanced,16,2048,32768,16,0.0,0.0,True,True,True,0.870671491999019,0.024349272000108613,Passed

@@ -1,0 +1,37 @@
+Classifier,Architecture,Representation,Variant,Measurements,Feature_matches,Prediction_matches,Maximum_feature_difference,Maximum_score_difference
+Random Forest,inceptionv3,CWT,baseline,20,20,20,5.0067901611328125e-06,0.0
+Random Forest,inceptionv3,CWT,enhanced,20,20,20,5.245208740234375e-06,0.0
+Random Forest,inceptionv3,DWT,baseline,20,20,20,5.245208740234375e-06,0.0
+Random Forest,inceptionv3,DWT,enhanced,20,20,20,6.794929504394531e-06,0.0
+Random Forest,inceptionv3,STFT,baseline,20,20,20,8.821487426757812e-06,0.0
+Random Forest,inceptionv3,STFT,enhanced,20,20,20,1.4007091522216797e-05,0.0
+Random Forest,resnet50,CWT,baseline,20,20,20,0.0,0.0
+Random Forest,resnet50,CWT,enhanced,20,20,20,0.0,0.0
+Random Forest,resnet50,DWT,baseline,20,20,20,0.0,0.0
+Random Forest,resnet50,DWT,enhanced,20,20,20,0.0,0.0
+Random Forest,resnet50,STFT,baseline,20,20,20,0.0,0.0
+Random Forest,resnet50,STFT,enhanced,20,20,20,0.0,0.0
+Random Forest,vgg16,CWT,baseline,20,20,20,1.9073486328125e-06,0.0
+Random Forest,vgg16,CWT,enhanced,20,20,20,1.7285346984863281e-06,0.0
+Random Forest,vgg16,DWT,baseline,20,20,20,1.6689300537109375e-06,0.0
+Random Forest,vgg16,DWT,enhanced,20,20,20,1.9073486328125e-06,0.0
+Random Forest,vgg16,STFT,baseline,20,20,20,1.1920928955078125e-06,0.0
+Random Forest,vgg16,STFT,enhanced,20,20,20,1.1920928955078125e-06,0.0
+SVM,inceptionv3,CWT,baseline,20,20,20,5.0067901611328125e-06,4.247373695864809e-06
+SVM,inceptionv3,CWT,enhanced,20,20,20,5.245208740234375e-06,3.3213652179675535e-06
+SVM,inceptionv3,DWT,baseline,20,20,20,5.245208740234375e-06,6.791295142138942e-06
+SVM,inceptionv3,DWT,enhanced,20,20,20,6.794929504394531e-06,5.141889840132308e-06
+SVM,inceptionv3,STFT,baseline,20,20,20,8.821487426757812e-06,5.6507566323915626e-06
+SVM,inceptionv3,STFT,enhanced,20,20,20,1.4007091522216797e-05,7.019870543190088e-06
+SVM,resnet50,CWT,baseline,20,20,20,0.0,0.0
+SVM,resnet50,CWT,enhanced,20,20,20,0.0,0.0
+SVM,resnet50,DWT,baseline,20,20,20,0.0,0.0
+SVM,resnet50,DWT,enhanced,20,20,20,0.0,0.0
+SVM,resnet50,STFT,baseline,20,20,20,0.0,0.0
+SVM,resnet50,STFT,enhanced,20,20,20,0.0,0.0
+SVM,vgg16,CWT,baseline,20,20,20,1.9073486328125e-06,2.567948209852844e-06
+SVM,vgg16,CWT,enhanced,20,20,20,1.7285346984863281e-06,2.2555063932117037e-06
+SVM,vgg16,DWT,baseline,20,20,20,1.6689300537109375e-06,4.8523614699647055e-06
+SVM,vgg16,DWT,enhanced,20,20,20,1.9073486328125e-06,1.084013726959654e-05
+SVM,vgg16,STFT,baseline,20,20,20,1.1920928955078125e-06,1.871977988954221e-06
+SVM,vgg16,STFT,enhanced,20,20,20,1.1920928955078125e-06,2.7320094826421837e-06

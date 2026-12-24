@@ -1,0 +1,19 @@
+Configuration ID,Representation,Feature fingerprint verified,Representation fingerprint verified
+inceptionv3_cwt_baseline,CWT,True,True
+inceptionv3_cwt_enhanced,CWT,True,True
+inceptionv3_dwt_baseline,DWT,True,True
+inceptionv3_dwt_enhanced,DWT,True,True
+inceptionv3_stft_baseline,STFT,True,True
+inceptionv3_stft_enhanced,STFT,True,True
+resnet50_cwt_baseline,CWT,True,True
+resnet50_cwt_enhanced,CWT,True,True
+resnet50_dwt_baseline,DWT,True,True
+resnet50_dwt_enhanced,DWT,True,True
+resnet50_stft_baseline,STFT,True,True
+resnet50_stft_enhanced,STFT,True,True
+vgg16_cwt_baseline,CWT,True,True
+vgg16_cwt_enhanced,CWT,True,True
+vgg16_dwt_baseline,DWT,True,True
+vgg16_dwt_enhanced,DWT,True,True
+vgg16_stft_baseline,STFT,True,True
+vgg16_stft_enhanced,STFT,True,True

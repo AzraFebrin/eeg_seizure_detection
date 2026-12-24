@@ -1,0 +1,7 @@
+Representation,Variant,Observations,Feature dimensions,Training,Validation,Testing,Storage (MiB),SHA-256 verified,Finite values,Nonzero vectors,Status
+STFT,baseline,10356,2048,7249,1553,1554,80.9063720703125,True,True,True,Verified
+STFT,enhanced,10356,2048,7249,1553,1554,80.9063720703125,True,True,True,Verified
+DWT,baseline,10356,2048,7249,1553,1554,80.9063720703125,True,True,True,Verified
+DWT,enhanced,10356,2048,7249,1553,1554,80.9063720703125,True,True,True,Verified
+CWT,baseline,10356,2048,7249,1553,1554,80.9063720703125,True,True,True,Verified
+CWT,enhanced,10356,2048,7249,1553,1554,80.9063720703125,True,True,True,Verified

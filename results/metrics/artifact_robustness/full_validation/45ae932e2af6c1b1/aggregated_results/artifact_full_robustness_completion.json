@@ -1,0 +1,34 @@
+{
+    "evaluation_partition": "Validation",
+    "validation_observations": 1553,
+    "classification_pipelines": 36,
+    "matched_comparisons": 216,
+    "mean_reference_f1": 0.826334248828095,
+    "mean_contaminated_f1": 0.47218592263158066,
+    "mean_mitigated_f1": 0.6808868964970531,
+    "mean_f1_degradation_pp": -35.41483261965145,
+    "mean_f1_recovery_pp": 20.870097386547258,
+    "mean_f1_remaining_pp": -14.544735233104184,
+    "aggregate_f1_loss_recovered_percentage": 58.93038549889004,
+    "f1_outcome_counts": {
+        "Improved": 179,
+        "Unchanged": 0,
+        "Degraded": 37
+    },
+    "output_fingerprints": {
+        "artifact_full_validation_robustness_comparison.csv": "2f7b16c9242a60f41df416e3eeb9ab794c5a39807b5c28395b0caeacaa9046cf",
+        "artifact_full_validation_overall_robustness_summary.csv": "ec5aac70aa8aaf71800bd57670f7165778ba376a55db525ad5ec7f09436f95a0",
+        "artifact_full_validation_f1_outcomes.csv": "465b70482570a275c2621095d0f43d928750e57a708bab67870570169a48f98e",
+        "artifact_full_validation_artifact_snr_summary.csv": "847629e27d62228658bfb5239b36f680cefb1229e270936ad116862ad8794c1b",
+        "artifact_full_validation_classifier_robustness_summary.csv": "9596912a0dbee7e284ce2948578451e2ca958022ebfd2f65c55e22e84f5a35a4"
+    },
+    "arithmetic_consistency_verified": true,
+    "comparison_coverage_verified": true,
+    "cell_52_summary_consistency_verified": true,
+    "classifier_retraining_performed": false,
+    "threshold_reoptimization_performed": false,
+    "held_out_test_evaluation_performed": false,
+    "robustness_comparison_seconds": 0.3619989290018566,
+    "robustness_comparison_complete": true,
+    "status": "Passed"
+}

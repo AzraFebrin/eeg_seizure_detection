@@ -1,0 +1,137 @@
+{
+    "architecture": "VGG16",
+    "framework": "PyTorch",
+    "torch_version": "2.10.0+cu128",
+    "torchvision_version": "0.25.0+cu128",
+    "pretrained_weights": "VGG16_Weights.IMAGENET1K_V1",
+    "pretrained_dataset": "ImageNet-1K",
+    "frozen": true,
+    "evaluation_mode": true,
+    "total_parameters": 14714688,
+    "trainable_parameters": 0,
+    "input_configuration": {
+        "image_size": 224,
+        "channels": 3,
+        "image_dtype": "uint8",
+        "tensor_dtype": "float32",
+        "imagenet_mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "imagenet_std": [
+            0.229,
+            0.224,
+            0.225
+        ],
+        "additional_resize": false,
+        "center_crop": false,
+        "data_augmentation": false
+    },
+    "feature_configuration": {
+        "extraction_layer": "Final convolutional stack including max pooling",
+        "convolutional_output_shape": [
+            512,
+            7,
+            7
+        ],
+        "pooling": "Global average pooling",
+        "feature_dimensions": 512,
+        "feature_dtype": "float32",
+        "classification_head_removed": true,
+        "feature_selection_applied": false
+    },
+    "numerical_configuration": {
+        "precision": "float32",
+        "mixed_precision": false,
+        "tf32_matmul": false,
+        "tf32_cudnn": false,
+        "cudnn_benchmark": false,
+        "deterministic_algorithms_enabled": false
+    },
+    "batch_configuration": {
+        "batch_size_used": 8,
+        "initial_benchmark_before_tf32_disabled": true,
+        "final_precision_benchmark_complete": true,
+        "fastest_final_precision_batch": 8,
+        "selected_batch_efficiency_percent": 100.0
+    },
+    "dataset_configuration": {
+        "observations_per_configuration": 10356,
+        "training_observations": 7249,
+        "validation_observations": 1553,
+        "testing_observations": 1554,
+        "representations": [
+            "STFT",
+            "DWT",
+            "CWT"
+        ],
+        "variants": [
+            "baseline",
+            "enhanced"
+        ],
+        "completed_configurations": 6,
+        "total_feature_vectors": 62136,
+        "observation_order": "Original cleaned index",
+        "patient_independent": false
+    },
+    "hardware": {
+        "gpu": "NVIDIA L4",
+        "gpu_memory_gib": 22.0450439453125,
+        "cuda_version": "12.8"
+    },
+    "computational_results": {
+        "total_processing_seconds": 1409.7033357260225,
+        "total_processing_minutes": 23.49505559543371,
+        "total_feature_storage_mib": 121.360107421875,
+        "hourly_hpc_rate_rm": 8.27,
+        "estimated_processing_cost_rm": 3.2384018295706123,
+        "single_observation_latency_verified": false
+    },
+    "reproducibility": {
+        "configurations_verified": 6,
+        "matched_batch_vectors_verified": 120,
+        "matched_batch_consistency_passed": true,
+        "module_vectors_verified": 120,
+        "module_consistency_passed": true,
+        "module_weight_equality_passed": true
+    },
+    "module": {
+        "path": "src/feature_extraction/vgg16_feature_extractor.py",
+        "loader": "load_vgg16_feature_extractor",
+        "extraction_function": "extract_vgg16_features",
+        "sha256": "2dba66b25c0fad039eab51d35035140e0ff164403c9709c26021642c3d6d7350"
+    },
+    "methodological_limitations": [
+        "ImageNet weights were trained on natural images",
+        "Global average pooling reduces spatial information",
+        "Replicated grayscale images are used as RGB inputs",
+        "Original EEG signal configuration remains unverified",
+        "Patient-independent splitting is unavailable",
+        "Batched throughput is not single-observation latency",
+        "Classification effectiveness remains unevaluated"
+    ],
+    "random_seed": 42,
+    "pilot_validation_complete": true,
+    "full_extraction_complete": true,
+    "training_feature_quality_assessment_complete": true,
+    "final_quality_review_complete": true,
+    "classification_improvement_verified": false,
+    "final_quality_review": {
+        "status": "Passed",
+        "completed_configurations": 6,
+        "total_feature_vectors": 62136,
+        "feature_dimensions": 512,
+        "selected_batch_size": 8,
+        "selected_batch_efficiency_percent": 100.0,
+        "saved_feature_vectors_verified": 120,
+        "saved_feature_bitwise_identical": true,
+        "module_feature_vectors_verified": 120,
+        "module_feature_bitwise_identical": true,
+        "required_files_verified": 34,
+        "training_feature_quality_passed": true,
+        "feature_selection_applied": false,
+        "classification_improvement_verified": false,
+        "single_observation_latency_verified": false
+    }
+}

@@ -1,0 +1,2 @@
+Comparisons,Mean reference F1-score,Mean contaminated F1-score,Mean mitigated F1-score,Mean F1 degradation (pp),Mean F1 recovery (pp),Mean F1 remaining change (pp),Aggregate F1 loss recovered (%)
+216,0.826334248828095,0.47218592263158066,0.6808868964970531,-35.41483261965145,20.870097386547258,-14.544735233104184,58.93038549889004

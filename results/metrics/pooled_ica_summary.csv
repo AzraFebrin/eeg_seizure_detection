@@ -1,0 +1,2 @@
+Method,Training observations,Available temporal samples,Fitting samples,Components,Converged,Iterations,Fit time (seconds),Reconstruction RMSE,Relative RMSE (%),Artifact removal applied,Signal configuration verified
+Exploratory pooled FastICA,200,409600,50000,18,True,31,0.5338105300033931,3.693841082773182e-15,3.049992377770104e-13,False,False

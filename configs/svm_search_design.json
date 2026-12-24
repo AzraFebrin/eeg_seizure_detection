@@ -1,0 +1,132 @@
+{
+    "classifier": "Support Vector Machine",
+    "implementation": "scikit-learn SVC",
+    "scikit_learn_version": "1.9.1",
+    "random_seed": 42,
+    "parameter_grid": [
+        {
+            "kernel": [
+                "linear"
+            ],
+            "C": [
+                0.1,
+                1.0,
+                10.0
+            ],
+            "gamma": [
+                "scale"
+            ],
+            "class_weight": [
+                null,
+                "balanced"
+            ]
+        },
+        {
+            "kernel": [
+                "rbf"
+            ],
+            "C": [
+                0.1,
+                1.0,
+                10.0
+            ],
+            "gamma": [
+                "scale",
+                "auto",
+                0.0001,
+                0.001,
+                0.01
+            ],
+            "class_weight": [
+                null,
+                "balanced"
+            ]
+        }
+    ],
+    "feature_configurations": 18,
+    "candidates_per_configuration": 36,
+    "planned_candidate_fits": 648,
+    "feature_standardization": {
+        "method": "StandardScaler",
+        "fit_partition": "training",
+        "validation_used_for_fitting": false,
+        "test_used_for_fitting": false
+    },
+    "selection_protocol": {
+        "partition": "validation",
+        "primary_metric": "Average precision",
+        "tie_breakers": [
+            "F1-score",
+            "Balanced accuracy",
+            "Training time",
+            "Candidate ID"
+        ],
+        "default_decision_threshold": 0.0,
+        "threshold_optimization_complete": false,
+        "cross_validation_used": false
+    },
+    "benchmark": {
+        "configurations": [
+            "vgg16_stft_baseline",
+            "vgg16_dwt_enhanced",
+            "resnet50_dwt_baseline",
+            "resnet50_cwt_enhanced",
+            "inceptionv3_cwt_baseline",
+            "inceptionv3_stft_enhanced"
+        ],
+        "candidates": [
+            {
+                "Benchmark ID": "BENCH_01",
+                "kernel": "linear",
+                "C": 1.0,
+                "gamma": "scale",
+                "class_weight": null
+            },
+            {
+                "Benchmark ID": "BENCH_02",
+                "kernel": "linear",
+                "C": 10.0,
+                "gamma": "scale",
+                "class_weight": "balanced"
+            },
+            {
+                "Benchmark ID": "BENCH_03",
+                "kernel": "rbf",
+                "C": 1.0,
+                "gamma": "scale",
+                "class_weight": null
+            },
+            {
+                "Benchmark ID": "BENCH_04",
+                "kernel": "rbf",
+                "C": 10.0,
+                "gamma": 0.001,
+                "class_weight": "balanced"
+            }
+        ],
+        "completed_fits": 24,
+        "all_converged": true,
+        "benchmark_duration_seconds": 177.6273838899997,
+        "estimated_full_search_seconds": 4582.1081572469175,
+        "maximum_observed_time_scenario_minutes": 113.11669473959519,
+        "estimated_full_search_cost_rm": 10.526120683453335
+    },
+    "hardware": {
+        "gpu": "NVIDIA L4",
+        "classifier_device": "CPU",
+        "thread_limit": 8,
+        "kernel_cache_mib": 512,
+        "hourly_hpc_rate_rm": 8.27
+    },
+    "limitations": [
+        "Runtime estimates are based on representative benchmark candidates.",
+        "Scale and auto gamma may be redundant after feature standardization.",
+        "Repeated validation-based model selection may produce optimistic validation performance.",
+        "Historical provenance coverage differs between CNN architectures.",
+        "Patient-independent evaluation is unavailable."
+    ],
+    "search_design_status": "Provisional",
+    "benchmarking_complete": true,
+    "full_hyperparameter_search_complete": false,
+    "held_out_test_evaluation_performed": false
+}

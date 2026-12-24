@@ -1,0 +1,68 @@
+{
+    "notebook": "11_random_forest_classification",
+    "classifier": "Random Forest",
+    "pilot_configuration": "vgg16_stft_baseline",
+    "input_provenance_sha256": "0bf6b1bc643b9d9bf858467ac86a6a20e7ed68fd2b09512af1c872c0fab54a73",
+    "random_seed": 42,
+    "cpu_workers": 8,
+    "training_observations": 7249,
+    "validation_observations": 1553,
+    "feature_dimensions": 512,
+    "pilot_classifiers_trained": 3,
+    "pilot_hyperparameters": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "criterion": "gini",
+        "bootstrap": true,
+        "class_weight_candidates": [
+            null,
+            "balanced",
+            "balanced_subsample"
+        ]
+    },
+    "default_probability_threshold": 0.5,
+    "prediction_rule": "positive_class_probability > threshold",
+    "primary_selection_metric": "Average precision",
+    "selection_tie_breakers": [
+        "F1-score",
+        "Balanced accuracy",
+        "Pilot ID"
+    ],
+    "leading_pilot_id": "RF_PILOT_02",
+    "leading_pilot_classifier": "Balanced",
+    "leading_pilot_validation_metrics": {
+        "Accuracy": 0.9723116548615582,
+        "Balanced accuracy": 0.7901290413072446,
+        "Precision": 0.9661016949152542,
+        "Sensitivity": 0.5816326530612245,
+        "Specificity": 0.9986254295532646,
+        "F1-score": 0.7261146496815286,
+        "ROC-AUC": 0.9741847254365664,
+        "Average precision": 0.8456117057370579
+    },
+    "computational_summary": {
+        "total_training_seconds": 2.546201581993955,
+        "total_validation_scoring_seconds": 0.07213606899313163,
+        "mean_training_seconds": 0.8487338606646517,
+        "mean_compressed_model_size_mib": 1.0251700083414714,
+        "assumed_hourly_rate_rm": 8.27,
+        "estimated_training_cost_rm": 0.005849190856413891
+    },
+    "pilot_output_fingerprints": {
+        "RF_PILOT_01": "9578eb7ad9249e2672bf97b718ca8a5f7301f0723899a79d965810b5153aa4d0",
+        "RF_PILOT_02": "19059906ac71969cb21e6517edb125ab55eb135fabb53803ebd26c96bf3f28d3",
+        "RF_PILOT_03": "0eefd94ddf59ad8f241908d1c8c6d3388ca511819535478bbcbebe5a3b58dac5"
+    },
+    "additional_feature_standardization": false,
+    "resampling_performed": false,
+    "permanent_pilot_models_saved": 0,
+    "all_pilot_fits_complete": true,
+    "pilot_training_complete": true,
+    "full_hyperparameter_search_complete": false,
+    "threshold_optimization_complete": false,
+    "held_out_test_evaluation_performed": false,
+    "status": "Passed"
+}

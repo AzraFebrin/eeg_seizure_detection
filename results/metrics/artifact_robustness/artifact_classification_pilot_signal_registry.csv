@@ -1,0 +1,417 @@
+Signal position,Variant,Observation index,Label,Condition,Artifact type,Target SNR (dB),ICA status,Component removed
+0,baseline,724,1,reference,none,,Not applicable,False
+0,enhanced,724,1,reference,none,,Not applicable,False
+1,baseline,1165,0,reference,none,,Not applicable,False
+1,enhanced,1165,0,reference,none,,Not applicable,False
+2,baseline,1322,1,reference,none,,Not applicable,False
+2,enhanced,1322,1,reference,none,,Not applicable,False
+3,baseline,1668,1,reference,none,,Not applicable,False
+3,enhanced,1668,1,reference,none,,Not applicable,False
+4,baseline,1670,1,reference,none,,Not applicable,False
+4,enhanced,1670,1,reference,none,,Not applicable,False
+5,baseline,1854,0,reference,none,,Not applicable,False
+5,enhanced,1854,0,reference,none,,Not applicable,False
+6,baseline,2315,0,reference,none,,Not applicable,False
+6,enhanced,2315,0,reference,none,,Not applicable,False
+7,baseline,2974,1,reference,none,,Not applicable,False
+7,enhanced,2974,1,reference,none,,Not applicable,False
+8,baseline,3425,0,reference,none,,Not applicable,False
+8,enhanced,3425,0,reference,none,,Not applicable,False
+9,baseline,3684,1,reference,none,,Not applicable,False
+9,enhanced,3684,1,reference,none,,Not applicable,False
+10,baseline,3697,1,reference,none,,Not applicable,False
+10,enhanced,3697,1,reference,none,,Not applicable,False
+11,baseline,3977,1,reference,none,,Not applicable,False
+11,enhanced,3977,1,reference,none,,Not applicable,False
+12,baseline,5349,0,reference,none,,Not applicable,False
+12,enhanced,5349,0,reference,none,,Not applicable,False
+13,baseline,6675,0,reference,none,,Not applicable,False
+13,enhanced,6675,0,reference,none,,Not applicable,False
+14,baseline,7867,0,reference,none,,Not applicable,False
+14,enhanced,7867,0,reference,none,,Not applicable,False
+15,baseline,8446,0,reference,none,,Not applicable,False
+15,enhanced,8446,0,reference,none,,Not applicable,False
+16,baseline,724,1,contaminated,ocular_like,10.0,Not applicable,False
+17,baseline,724,1,ica_mitigated,ocular_like,10.0,ICA convergence failed,False
+16,enhanced,724,1,contaminated,ocular_like,10.0,Not applicable,False
+17,enhanced,724,1,ica_mitigated,ocular_like,10.0,ICA convergence failed,False
+18,baseline,724,1,contaminated,ocular_like,0.0,Not applicable,False
+19,baseline,724,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+18,enhanced,724,1,contaminated,ocular_like,0.0,Not applicable,False
+19,enhanced,724,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+20,baseline,724,1,contaminated,muscle_like,10.0,Not applicable,False
+21,baseline,724,1,ica_mitigated,muscle_like,10.0,Component removed,True
+20,enhanced,724,1,contaminated,muscle_like,10.0,Not applicable,False
+21,enhanced,724,1,ica_mitigated,muscle_like,10.0,Component removed,True
+22,baseline,724,1,contaminated,muscle_like,0.0,Not applicable,False
+23,baseline,724,1,ica_mitigated,muscle_like,0.0,Component removed,True
+22,enhanced,724,1,contaminated,muscle_like,0.0,Not applicable,False
+23,enhanced,724,1,ica_mitigated,muscle_like,0.0,Component removed,True
+24,baseline,724,1,contaminated,power_line,10.0,Not applicable,False
+25,baseline,724,1,ica_mitigated,power_line,10.0,Component removed,True
+24,enhanced,724,1,contaminated,power_line,10.0,Not applicable,False
+25,enhanced,724,1,ica_mitigated,power_line,10.0,Component removed,True
+26,baseline,724,1,contaminated,power_line,0.0,Not applicable,False
+27,baseline,724,1,ica_mitigated,power_line,0.0,Component removed,True
+26,enhanced,724,1,contaminated,power_line,0.0,Not applicable,False
+27,enhanced,724,1,ica_mitigated,power_line,0.0,Component removed,True
+28,baseline,1165,0,contaminated,ocular_like,10.0,Not applicable,False
+29,baseline,1165,0,ica_mitigated,ocular_like,10.0,Component removed,True
+28,enhanced,1165,0,contaminated,ocular_like,10.0,Not applicable,False
+29,enhanced,1165,0,ica_mitigated,ocular_like,10.0,Component removed,True
+30,baseline,1165,0,contaminated,ocular_like,0.0,Not applicable,False
+31,baseline,1165,0,ica_mitigated,ocular_like,0.0,Component removed,True
+30,enhanced,1165,0,contaminated,ocular_like,0.0,Not applicable,False
+31,enhanced,1165,0,ica_mitigated,ocular_like,0.0,Component removed,True
+32,baseline,1165,0,contaminated,muscle_like,10.0,Not applicable,False
+33,baseline,1165,0,ica_mitigated,muscle_like,10.0,Component removed,True
+32,enhanced,1165,0,contaminated,muscle_like,10.0,Not applicable,False
+33,enhanced,1165,0,ica_mitigated,muscle_like,10.0,Component removed,True
+34,baseline,1165,0,contaminated,muscle_like,0.0,Not applicable,False
+35,baseline,1165,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+34,enhanced,1165,0,contaminated,muscle_like,0.0,Not applicable,False
+35,enhanced,1165,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+36,baseline,1165,0,contaminated,power_line,10.0,Not applicable,False
+37,baseline,1165,0,ica_mitigated,power_line,10.0,Component removed,True
+36,enhanced,1165,0,contaminated,power_line,10.0,Not applicable,False
+37,enhanced,1165,0,ica_mitigated,power_line,10.0,Component removed,True
+38,baseline,1165,0,contaminated,power_line,0.0,Not applicable,False
+39,baseline,1165,0,ica_mitigated,power_line,0.0,Component removed,True
+38,enhanced,1165,0,contaminated,power_line,0.0,Not applicable,False
+39,enhanced,1165,0,ica_mitigated,power_line,0.0,Component removed,True
+40,baseline,1322,1,contaminated,ocular_like,10.0,Not applicable,False
+41,baseline,1322,1,ica_mitigated,ocular_like,10.0,Component removed,True
+40,enhanced,1322,1,contaminated,ocular_like,10.0,Not applicable,False
+41,enhanced,1322,1,ica_mitigated,ocular_like,10.0,Component removed,True
+42,baseline,1322,1,contaminated,ocular_like,0.0,Not applicable,False
+43,baseline,1322,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+42,enhanced,1322,1,contaminated,ocular_like,0.0,Not applicable,False
+43,enhanced,1322,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+44,baseline,1322,1,contaminated,muscle_like,10.0,Not applicable,False
+45,baseline,1322,1,ica_mitigated,muscle_like,10.0,ICA convergence failed,False
+44,enhanced,1322,1,contaminated,muscle_like,10.0,Not applicable,False
+45,enhanced,1322,1,ica_mitigated,muscle_like,10.0,ICA convergence failed,False
+46,baseline,1322,1,contaminated,muscle_like,0.0,Not applicable,False
+47,baseline,1322,1,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+46,enhanced,1322,1,contaminated,muscle_like,0.0,Not applicable,False
+47,enhanced,1322,1,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+48,baseline,1322,1,contaminated,power_line,10.0,Not applicable,False
+49,baseline,1322,1,ica_mitigated,power_line,10.0,ICA convergence failed,False
+48,enhanced,1322,1,contaminated,power_line,10.0,Not applicable,False
+49,enhanced,1322,1,ica_mitigated,power_line,10.0,ICA convergence failed,False
+50,baseline,1322,1,contaminated,power_line,0.0,Not applicable,False
+51,baseline,1322,1,ica_mitigated,power_line,0.0,Component removed,True
+50,enhanced,1322,1,contaminated,power_line,0.0,Not applicable,False
+51,enhanced,1322,1,ica_mitigated,power_line,0.0,Component removed,True
+52,baseline,1668,1,contaminated,ocular_like,10.0,Not applicable,False
+53,baseline,1668,1,ica_mitigated,ocular_like,10.0,Component removed,True
+52,enhanced,1668,1,contaminated,ocular_like,10.0,Not applicable,False
+53,enhanced,1668,1,ica_mitigated,ocular_like,10.0,Component removed,True
+54,baseline,1668,1,contaminated,ocular_like,0.0,Not applicable,False
+55,baseline,1668,1,ica_mitigated,ocular_like,0.0,Component removed,True
+54,enhanced,1668,1,contaminated,ocular_like,0.0,Not applicable,False
+55,enhanced,1668,1,ica_mitigated,ocular_like,0.0,Component removed,True
+56,baseline,1668,1,contaminated,muscle_like,10.0,Not applicable,False
+57,baseline,1668,1,ica_mitigated,muscle_like,10.0,Component removed,True
+56,enhanced,1668,1,contaminated,muscle_like,10.0,Not applicable,False
+57,enhanced,1668,1,ica_mitigated,muscle_like,10.0,Component removed,True
+58,baseline,1668,1,contaminated,muscle_like,0.0,Not applicable,False
+59,baseline,1668,1,ica_mitigated,muscle_like,0.0,Component removed,True
+58,enhanced,1668,1,contaminated,muscle_like,0.0,Not applicable,False
+59,enhanced,1668,1,ica_mitigated,muscle_like,0.0,Component removed,True
+60,baseline,1668,1,contaminated,power_line,10.0,Not applicable,False
+61,baseline,1668,1,ica_mitigated,power_line,10.0,Component removed,True
+60,enhanced,1668,1,contaminated,power_line,10.0,Not applicable,False
+61,enhanced,1668,1,ica_mitigated,power_line,10.0,Component removed,True
+62,baseline,1668,1,contaminated,power_line,0.0,Not applicable,False
+63,baseline,1668,1,ica_mitigated,power_line,0.0,Component removed,True
+62,enhanced,1668,1,contaminated,power_line,0.0,Not applicable,False
+63,enhanced,1668,1,ica_mitigated,power_line,0.0,Component removed,True
+64,baseline,1670,1,contaminated,ocular_like,10.0,Not applicable,False
+65,baseline,1670,1,ica_mitigated,ocular_like,10.0,ICA convergence failed,False
+64,enhanced,1670,1,contaminated,ocular_like,10.0,Not applicable,False
+65,enhanced,1670,1,ica_mitigated,ocular_like,10.0,ICA convergence failed,False
+66,baseline,1670,1,contaminated,ocular_like,0.0,Not applicable,False
+67,baseline,1670,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+66,enhanced,1670,1,contaminated,ocular_like,0.0,Not applicable,False
+67,enhanced,1670,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+68,baseline,1670,1,contaminated,muscle_like,10.0,Not applicable,False
+69,baseline,1670,1,ica_mitigated,muscle_like,10.0,ICA convergence failed,False
+68,enhanced,1670,1,contaminated,muscle_like,10.0,Not applicable,False
+69,enhanced,1670,1,ica_mitigated,muscle_like,10.0,ICA convergence failed,False
+70,baseline,1670,1,contaminated,muscle_like,0.0,Not applicable,False
+71,baseline,1670,1,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+70,enhanced,1670,1,contaminated,muscle_like,0.0,Not applicable,False
+71,enhanced,1670,1,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+72,baseline,1670,1,contaminated,power_line,10.0,Not applicable,False
+73,baseline,1670,1,ica_mitigated,power_line,10.0,ICA convergence failed,False
+72,enhanced,1670,1,contaminated,power_line,10.0,Not applicable,False
+73,enhanced,1670,1,ica_mitigated,power_line,10.0,ICA convergence failed,False
+74,baseline,1670,1,contaminated,power_line,0.0,Not applicable,False
+75,baseline,1670,1,ica_mitigated,power_line,0.0,ICA convergence failed,False
+74,enhanced,1670,1,contaminated,power_line,0.0,Not applicable,False
+75,enhanced,1670,1,ica_mitigated,power_line,0.0,ICA convergence failed,False
+76,baseline,1854,0,contaminated,ocular_like,10.0,Not applicable,False
+77,baseline,1854,0,ica_mitigated,ocular_like,10.0,Component removed,True
+76,enhanced,1854,0,contaminated,ocular_like,10.0,Not applicable,False
+77,enhanced,1854,0,ica_mitigated,ocular_like,10.0,Component removed,True
+78,baseline,1854,0,contaminated,ocular_like,0.0,Not applicable,False
+79,baseline,1854,0,ica_mitigated,ocular_like,0.0,Component removed,True
+78,enhanced,1854,0,contaminated,ocular_like,0.0,Not applicable,False
+79,enhanced,1854,0,ica_mitigated,ocular_like,0.0,Component removed,True
+80,baseline,1854,0,contaminated,muscle_like,10.0,Not applicable,False
+81,baseline,1854,0,ica_mitigated,muscle_like,10.0,Component removed,True
+80,enhanced,1854,0,contaminated,muscle_like,10.0,Not applicable,False
+81,enhanced,1854,0,ica_mitigated,muscle_like,10.0,Component removed,True
+82,baseline,1854,0,contaminated,muscle_like,0.0,Not applicable,False
+83,baseline,1854,0,ica_mitigated,muscle_like,0.0,Component removed,True
+82,enhanced,1854,0,contaminated,muscle_like,0.0,Not applicable,False
+83,enhanced,1854,0,ica_mitigated,muscle_like,0.0,Component removed,True
+84,baseline,1854,0,contaminated,power_line,10.0,Not applicable,False
+85,baseline,1854,0,ica_mitigated,power_line,10.0,Component removed,True
+84,enhanced,1854,0,contaminated,power_line,10.0,Not applicable,False
+85,enhanced,1854,0,ica_mitigated,power_line,10.0,Component removed,True
+86,baseline,1854,0,contaminated,power_line,0.0,Not applicable,False
+87,baseline,1854,0,ica_mitigated,power_line,0.0,Component removed,True
+86,enhanced,1854,0,contaminated,power_line,0.0,Not applicable,False
+87,enhanced,1854,0,ica_mitigated,power_line,0.0,Component removed,True
+88,baseline,2315,0,contaminated,ocular_like,10.0,Not applicable,False
+89,baseline,2315,0,ica_mitigated,ocular_like,10.0,ICA convergence failed,False
+88,enhanced,2315,0,contaminated,ocular_like,10.0,Not applicable,False
+89,enhanced,2315,0,ica_mitigated,ocular_like,10.0,ICA convergence failed,False
+90,baseline,2315,0,contaminated,ocular_like,0.0,Not applicable,False
+91,baseline,2315,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+90,enhanced,2315,0,contaminated,ocular_like,0.0,Not applicable,False
+91,enhanced,2315,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+92,baseline,2315,0,contaminated,muscle_like,10.0,Not applicable,False
+93,baseline,2315,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False
+92,enhanced,2315,0,contaminated,muscle_like,10.0,Not applicable,False
+93,enhanced,2315,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False
+94,baseline,2315,0,contaminated,muscle_like,0.0,Not applicable,False
+95,baseline,2315,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+94,enhanced,2315,0,contaminated,muscle_like,0.0,Not applicable,False
+95,enhanced,2315,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+96,baseline,2315,0,contaminated,power_line,10.0,Not applicable,False
+97,baseline,2315,0,ica_mitigated,power_line,10.0,ICA convergence failed,False
+96,enhanced,2315,0,contaminated,power_line,10.0,Not applicable,False
+97,enhanced,2315,0,ica_mitigated,power_line,10.0,ICA convergence failed,False
+98,baseline,2315,0,contaminated,power_line,0.0,Not applicable,False
+99,baseline,2315,0,ica_mitigated,power_line,0.0,ICA convergence failed,False
+98,enhanced,2315,0,contaminated,power_line,0.0,Not applicable,False
+99,enhanced,2315,0,ica_mitigated,power_line,0.0,ICA convergence failed,False
+100,baseline,2974,1,contaminated,ocular_like,10.0,Not applicable,False
+101,baseline,2974,1,ica_mitigated,ocular_like,10.0,Component removed,True
+100,enhanced,2974,1,contaminated,ocular_like,10.0,Not applicable,False
+101,enhanced,2974,1,ica_mitigated,ocular_like,10.0,Component removed,True
+102,baseline,2974,1,contaminated,ocular_like,0.0,Not applicable,False
+103,baseline,2974,1,ica_mitigated,ocular_like,0.0,Component removed,True
+102,enhanced,2974,1,contaminated,ocular_like,0.0,Not applicable,False
+103,enhanced,2974,1,ica_mitigated,ocular_like,0.0,Component removed,True
+104,baseline,2974,1,contaminated,muscle_like,10.0,Not applicable,False
+105,baseline,2974,1,ica_mitigated,muscle_like,10.0,Component removed,True
+104,enhanced,2974,1,contaminated,muscle_like,10.0,Not applicable,False
+105,enhanced,2974,1,ica_mitigated,muscle_like,10.0,Component removed,True
+106,baseline,2974,1,contaminated,muscle_like,0.0,Not applicable,False
+107,baseline,2974,1,ica_mitigated,muscle_like,0.0,Component removed,True
+106,enhanced,2974,1,contaminated,muscle_like,0.0,Not applicable,False
+107,enhanced,2974,1,ica_mitigated,muscle_like,0.0,Component removed,True
+108,baseline,2974,1,contaminated,power_line,10.0,Not applicable,False
+109,baseline,2974,1,ica_mitigated,power_line,10.0,Component removed,True
+108,enhanced,2974,1,contaminated,power_line,10.0,Not applicable,False
+109,enhanced,2974,1,ica_mitigated,power_line,10.0,Component removed,True
+110,baseline,2974,1,contaminated,power_line,0.0,Not applicable,False
+111,baseline,2974,1,ica_mitigated,power_line,0.0,Component removed,True
+110,enhanced,2974,1,contaminated,power_line,0.0,Not applicable,False
+111,enhanced,2974,1,ica_mitigated,power_line,0.0,Component removed,True
+112,baseline,3425,0,contaminated,ocular_like,10.0,Not applicable,False
+113,baseline,3425,0,ica_mitigated,ocular_like,10.0,ICA convergence failed,False
+112,enhanced,3425,0,contaminated,ocular_like,10.0,Not applicable,False
+113,enhanced,3425,0,ica_mitigated,ocular_like,10.0,ICA convergence failed,False
+114,baseline,3425,0,contaminated,ocular_like,0.0,Not applicable,False
+115,baseline,3425,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+114,enhanced,3425,0,contaminated,ocular_like,0.0,Not applicable,False
+115,enhanced,3425,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+116,baseline,3425,0,contaminated,muscle_like,10.0,Not applicable,False
+117,baseline,3425,0,ica_mitigated,muscle_like,10.0,Component removed,True
+116,enhanced,3425,0,contaminated,muscle_like,10.0,Not applicable,False
+117,enhanced,3425,0,ica_mitigated,muscle_like,10.0,Component removed,True
+118,baseline,3425,0,contaminated,muscle_like,0.0,Not applicable,False
+119,baseline,3425,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+118,enhanced,3425,0,contaminated,muscle_like,0.0,Not applicable,False
+119,enhanced,3425,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+120,baseline,3425,0,contaminated,power_line,10.0,Not applicable,False
+121,baseline,3425,0,ica_mitigated,power_line,10.0,Component removed,True
+120,enhanced,3425,0,contaminated,power_line,10.0,Not applicable,False
+121,enhanced,3425,0,ica_mitigated,power_line,10.0,Component removed,True
+122,baseline,3425,0,contaminated,power_line,0.0,Not applicable,False
+123,baseline,3425,0,ica_mitigated,power_line,0.0,Component removed,True
+122,enhanced,3425,0,contaminated,power_line,0.0,Not applicable,False
+123,enhanced,3425,0,ica_mitigated,power_line,0.0,Component removed,True
+124,baseline,3684,1,contaminated,ocular_like,10.0,Not applicable,False
+125,baseline,3684,1,ica_mitigated,ocular_like,10.0,ICA convergence failed,False
+124,enhanced,3684,1,contaminated,ocular_like,10.0,Not applicable,False
+125,enhanced,3684,1,ica_mitigated,ocular_like,10.0,ICA convergence failed,False
+126,baseline,3684,1,contaminated,ocular_like,0.0,Not applicable,False
+127,baseline,3684,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+126,enhanced,3684,1,contaminated,ocular_like,0.0,Not applicable,False
+127,enhanced,3684,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+128,baseline,3684,1,contaminated,muscle_like,10.0,Not applicable,False
+129,baseline,3684,1,ica_mitigated,muscle_like,10.0,ICA convergence failed,False
+128,enhanced,3684,1,contaminated,muscle_like,10.0,Not applicable,False
+129,enhanced,3684,1,ica_mitigated,muscle_like,10.0,ICA convergence failed,False
+130,baseline,3684,1,contaminated,muscle_like,0.0,Not applicable,False
+131,baseline,3684,1,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+130,enhanced,3684,1,contaminated,muscle_like,0.0,Not applicable,False
+131,enhanced,3684,1,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+132,baseline,3684,1,contaminated,power_line,10.0,Not applicable,False
+133,baseline,3684,1,ica_mitigated,power_line,10.0,ICA convergence failed,False
+132,enhanced,3684,1,contaminated,power_line,10.0,Not applicable,False
+133,enhanced,3684,1,ica_mitigated,power_line,10.0,ICA convergence failed,False
+134,baseline,3684,1,contaminated,power_line,0.0,Not applicable,False
+135,baseline,3684,1,ica_mitigated,power_line,0.0,ICA convergence failed,False
+134,enhanced,3684,1,contaminated,power_line,0.0,Not applicable,False
+135,enhanced,3684,1,ica_mitigated,power_line,0.0,ICA convergence failed,False
+136,baseline,3697,1,contaminated,ocular_like,10.0,Not applicable,False
+137,baseline,3697,1,ica_mitigated,ocular_like,10.0,Component removed,True
+136,enhanced,3697,1,contaminated,ocular_like,10.0,Not applicable,False
+137,enhanced,3697,1,ica_mitigated,ocular_like,10.0,Component removed,True
+138,baseline,3697,1,contaminated,ocular_like,0.0,Not applicable,False
+139,baseline,3697,1,ica_mitigated,ocular_like,0.0,Component removed,True
+138,enhanced,3697,1,contaminated,ocular_like,0.0,Not applicable,False
+139,enhanced,3697,1,ica_mitigated,ocular_like,0.0,Component removed,True
+140,baseline,3697,1,contaminated,muscle_like,10.0,Not applicable,False
+141,baseline,3697,1,ica_mitigated,muscle_like,10.0,Component removed,True
+140,enhanced,3697,1,contaminated,muscle_like,10.0,Not applicable,False
+141,enhanced,3697,1,ica_mitigated,muscle_like,10.0,Component removed,True
+142,baseline,3697,1,contaminated,muscle_like,0.0,Not applicable,False
+143,baseline,3697,1,ica_mitigated,muscle_like,0.0,Component removed,True
+142,enhanced,3697,1,contaminated,muscle_like,0.0,Not applicable,False
+143,enhanced,3697,1,ica_mitigated,muscle_like,0.0,Component removed,True
+144,baseline,3697,1,contaminated,power_line,10.0,Not applicable,False
+145,baseline,3697,1,ica_mitigated,power_line,10.0,Component removed,True
+144,enhanced,3697,1,contaminated,power_line,10.0,Not applicable,False
+145,enhanced,3697,1,ica_mitigated,power_line,10.0,Component removed,True
+146,baseline,3697,1,contaminated,power_line,0.0,Not applicable,False
+147,baseline,3697,1,ica_mitigated,power_line,0.0,Component removed,True
+146,enhanced,3697,1,contaminated,power_line,0.0,Not applicable,False
+147,enhanced,3697,1,ica_mitigated,power_line,0.0,Component removed,True
+148,baseline,3977,1,contaminated,ocular_like,10.0,Not applicable,False
+149,baseline,3977,1,ica_mitigated,ocular_like,10.0,Component removed,True
+148,enhanced,3977,1,contaminated,ocular_like,10.0,Not applicable,False
+149,enhanced,3977,1,ica_mitigated,ocular_like,10.0,Component removed,True
+150,baseline,3977,1,contaminated,ocular_like,0.0,Not applicable,False
+151,baseline,3977,1,ica_mitigated,ocular_like,0.0,Component removed,True
+150,enhanced,3977,1,contaminated,ocular_like,0.0,Not applicable,False
+151,enhanced,3977,1,ica_mitigated,ocular_like,0.0,Component removed,True
+152,baseline,3977,1,contaminated,muscle_like,10.0,Not applicable,False
+153,baseline,3977,1,ica_mitigated,muscle_like,10.0,Component removed,True
+152,enhanced,3977,1,contaminated,muscle_like,10.0,Not applicable,False
+153,enhanced,3977,1,ica_mitigated,muscle_like,10.0,Component removed,True
+154,baseline,3977,1,contaminated,muscle_like,0.0,Not applicable,False
+155,baseline,3977,1,ica_mitigated,muscle_like,0.0,Component removed,True
+154,enhanced,3977,1,contaminated,muscle_like,0.0,Not applicable,False
+155,enhanced,3977,1,ica_mitigated,muscle_like,0.0,Component removed,True
+156,baseline,3977,1,contaminated,power_line,10.0,Not applicable,False
+157,baseline,3977,1,ica_mitigated,power_line,10.0,Component removed,True
+156,enhanced,3977,1,contaminated,power_line,10.0,Not applicable,False
+157,enhanced,3977,1,ica_mitigated,power_line,10.0,Component removed,True
+158,baseline,3977,1,contaminated,power_line,0.0,Not applicable,False
+159,baseline,3977,1,ica_mitigated,power_line,0.0,Component removed,True
+158,enhanced,3977,1,contaminated,power_line,0.0,Not applicable,False
+159,enhanced,3977,1,ica_mitigated,power_line,0.0,Component removed,True
+160,baseline,5349,0,contaminated,ocular_like,10.0,Not applicable,False
+161,baseline,5349,0,ica_mitigated,ocular_like,10.0,Component removed,True
+160,enhanced,5349,0,contaminated,ocular_like,10.0,Not applicable,False
+161,enhanced,5349,0,ica_mitigated,ocular_like,10.0,Component removed,True
+162,baseline,5349,0,contaminated,ocular_like,0.0,Not applicable,False
+163,baseline,5349,0,ica_mitigated,ocular_like,0.0,Component removed,True
+162,enhanced,5349,0,contaminated,ocular_like,0.0,Not applicable,False
+163,enhanced,5349,0,ica_mitigated,ocular_like,0.0,Component removed,True
+164,baseline,5349,0,contaminated,muscle_like,10.0,Not applicable,False
+165,baseline,5349,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False
+164,enhanced,5349,0,contaminated,muscle_like,10.0,Not applicable,False
+165,enhanced,5349,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False
+166,baseline,5349,0,contaminated,muscle_like,0.0,Not applicable,False
+167,baseline,5349,0,ica_mitigated,muscle_like,0.0,Component removed,True
+166,enhanced,5349,0,contaminated,muscle_like,0.0,Not applicable,False
+167,enhanced,5349,0,ica_mitigated,muscle_like,0.0,Component removed,True
+168,baseline,5349,0,contaminated,power_line,10.0,Not applicable,False
+169,baseline,5349,0,ica_mitigated,power_line,10.0,Component removed,True
+168,enhanced,5349,0,contaminated,power_line,10.0,Not applicable,False
+169,enhanced,5349,0,ica_mitigated,power_line,10.0,Component removed,True
+170,baseline,5349,0,contaminated,power_line,0.0,Not applicable,False
+171,baseline,5349,0,ica_mitigated,power_line,0.0,Component removed,True
+170,enhanced,5349,0,contaminated,power_line,0.0,Not applicable,False
+171,enhanced,5349,0,ica_mitigated,power_line,0.0,Component removed,True
+172,baseline,6675,0,contaminated,ocular_like,10.0,Not applicable,False
+173,baseline,6675,0,ica_mitigated,ocular_like,10.0,Component removed,True
+172,enhanced,6675,0,contaminated,ocular_like,10.0,Not applicable,False
+173,enhanced,6675,0,ica_mitigated,ocular_like,10.0,Component removed,True
+174,baseline,6675,0,contaminated,ocular_like,0.0,Not applicable,False
+175,baseline,6675,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+174,enhanced,6675,0,contaminated,ocular_like,0.0,Not applicable,False
+175,enhanced,6675,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+176,baseline,6675,0,contaminated,muscle_like,10.0,Not applicable,False
+177,baseline,6675,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False
+176,enhanced,6675,0,contaminated,muscle_like,10.0,Not applicable,False
+177,enhanced,6675,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False
+178,baseline,6675,0,contaminated,muscle_like,0.0,Not applicable,False
+179,baseline,6675,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+178,enhanced,6675,0,contaminated,muscle_like,0.0,Not applicable,False
+179,enhanced,6675,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+180,baseline,6675,0,contaminated,power_line,10.0,Not applicable,False
+181,baseline,6675,0,ica_mitigated,power_line,10.0,ICA convergence failed,False
+180,enhanced,6675,0,contaminated,power_line,10.0,Not applicable,False
+181,enhanced,6675,0,ica_mitigated,power_line,10.0,ICA convergence failed,False
+182,baseline,6675,0,contaminated,power_line,0.0,Not applicable,False
+183,baseline,6675,0,ica_mitigated,power_line,0.0,ICA convergence failed,False
+182,enhanced,6675,0,contaminated,power_line,0.0,Not applicable,False
+183,enhanced,6675,0,ica_mitigated,power_line,0.0,ICA convergence failed,False
+184,baseline,7867,0,contaminated,ocular_like,10.0,Not applicable,False
+185,baseline,7867,0,ica_mitigated,ocular_like,10.0,ICA convergence failed,False
+184,enhanced,7867,0,contaminated,ocular_like,10.0,Not applicable,False
+185,enhanced,7867,0,ica_mitigated,ocular_like,10.0,ICA convergence failed,False
+186,baseline,7867,0,contaminated,ocular_like,0.0,Not applicable,False
+187,baseline,7867,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+186,enhanced,7867,0,contaminated,ocular_like,0.0,Not applicable,False
+187,enhanced,7867,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False
+188,baseline,7867,0,contaminated,muscle_like,10.0,Not applicable,False
+189,baseline,7867,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False
+188,enhanced,7867,0,contaminated,muscle_like,10.0,Not applicable,False
+189,enhanced,7867,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False
+190,baseline,7867,0,contaminated,muscle_like,0.0,Not applicable,False
+191,baseline,7867,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+190,enhanced,7867,0,contaminated,muscle_like,0.0,Not applicable,False
+191,enhanced,7867,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False
+192,baseline,7867,0,contaminated,power_line,10.0,Not applicable,False
+193,baseline,7867,0,ica_mitigated,power_line,10.0,ICA convergence failed,False
+192,enhanced,7867,0,contaminated,power_line,10.0,Not applicable,False
+193,enhanced,7867,0,ica_mitigated,power_line,10.0,ICA convergence failed,False
+194,baseline,7867,0,contaminated,power_line,0.0,Not applicable,False
+195,baseline,7867,0,ica_mitigated,power_line,0.0,ICA convergence failed,False
+194,enhanced,7867,0,contaminated,power_line,0.0,Not applicable,False
+195,enhanced,7867,0,ica_mitigated,power_line,0.0,ICA convergence failed,False
+196,baseline,8446,0,contaminated,ocular_like,10.0,Not applicable,False
+197,baseline,8446,0,ica_mitigated,ocular_like,10.0,Component removed,True
+196,enhanced,8446,0,contaminated,ocular_like,10.0,Not applicable,False
+197,enhanced,8446,0,ica_mitigated,ocular_like,10.0,Component removed,True
+198,baseline,8446,0,contaminated,ocular_like,0.0,Not applicable,False
+199,baseline,8446,0,ica_mitigated,ocular_like,0.0,Component removed,True
+198,enhanced,8446,0,contaminated,ocular_like,0.0,Not applicable,False
+199,enhanced,8446,0,ica_mitigated,ocular_like,0.0,Component removed,True
+200,baseline,8446,0,contaminated,muscle_like,10.0,Not applicable,False
+201,baseline,8446,0,ica_mitigated,muscle_like,10.0,Component removed,True
+200,enhanced,8446,0,contaminated,muscle_like,10.0,Not applicable,False
+201,enhanced,8446,0,ica_mitigated,muscle_like,10.0,Component removed,True
+202,baseline,8446,0,contaminated,muscle_like,0.0,Not applicable,False
+203,baseline,8446,0,ica_mitigated,muscle_like,0.0,Component removed,True
+202,enhanced,8446,0,contaminated,muscle_like,0.0,Not applicable,False
+203,enhanced,8446,0,ica_mitigated,muscle_like,0.0,Component removed,True
+204,baseline,8446,0,contaminated,power_line,10.0,Not applicable,False
+205,baseline,8446,0,ica_mitigated,power_line,10.0,Component removed,True
+204,enhanced,8446,0,contaminated,power_line,10.0,Not applicable,False
+205,enhanced,8446,0,ica_mitigated,power_line,10.0,Component removed,True
+206,baseline,8446,0,contaminated,power_line,0.0,Not applicable,False
+207,baseline,8446,0,ica_mitigated,power_line,0.0,Component removed,True
+206,enhanced,8446,0,contaminated,power_line,0.0,Not applicable,False
+207,enhanced,8446,0,ica_mitigated,power_line,0.0,Component removed,True

@@ -1,0 +1,209 @@
+Classifier,Configuration ID,Signal position,Variant,Observation index,Label,Condition,Artifact type,Target SNR (dB),ICA status,Component removed,Architecture,Representation,Score,Predicted label,Optimized threshold,Correct prediction
+SVM,inceptionv3_cwt_baseline,0,baseline,724,1,reference,none,,Not applicable,False,InceptionV3,CWT,1.2429690653831957,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,1,baseline,1165,0,reference,none,,Not applicable,False,InceptionV3,CWT,-1.5930598805847822,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,2,baseline,1322,1,reference,none,,Not applicable,False,InceptionV3,CWT,0.9602494890969262,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,3,baseline,1668,1,reference,none,,Not applicable,False,InceptionV3,CWT,-0.6422298009585745,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,4,baseline,1670,1,reference,none,,Not applicable,False,InceptionV3,CWT,1.280650671908321,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,5,baseline,1854,0,reference,none,,Not applicable,False,InceptionV3,CWT,-1.7954482766168347,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,6,baseline,2315,0,reference,none,,Not applicable,False,InceptionV3,CWT,-0.8128370338550983,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,7,baseline,2974,1,reference,none,,Not applicable,False,InceptionV3,CWT,-0.2152701058306688,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,8,baseline,3425,0,reference,none,,Not applicable,False,InceptionV3,CWT,-1.5357680107088594,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,9,baseline,3684,1,reference,none,,Not applicable,False,InceptionV3,CWT,1.1695410555345038,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,10,baseline,3697,1,reference,none,,Not applicable,False,InceptionV3,CWT,1.001830319721585,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,11,baseline,3977,1,reference,none,,Not applicable,False,InceptionV3,CWT,0.05501961632926128,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,12,baseline,5349,0,reference,none,,Not applicable,False,InceptionV3,CWT,-1.5950776209809538,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,13,baseline,6675,0,reference,none,,Not applicable,False,InceptionV3,CWT,-1.287897837481157,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,14,baseline,7867,0,reference,none,,Not applicable,False,InceptionV3,CWT,-1.0494600682365738,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,15,baseline,8446,0,reference,none,,Not applicable,False,InceptionV3,CWT,-2.2494658605410445,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,16,baseline,724,1,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,1.1322844752727703,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,17,baseline,724,1,ica_mitigated,ocular_like,10.0,ICA convergence failed,False,InceptionV3,CWT,1.1322844752727703,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,18,baseline,724,1,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,0.7873451535966178,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,19,baseline,724,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,InceptionV3,CWT,0.7873451535966178,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,20,baseline,724,1,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-0.564979564759879,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,21,baseline,724,1,ica_mitigated,muscle_like,10.0,Component removed,True,InceptionV3,CWT,1.2258813688147032,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,22,baseline,724,1,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-0.33195229498822,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,23,baseline,724,1,ica_mitigated,muscle_like,0.0,Component removed,True,InceptionV3,CWT,1.2381028547970994,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,24,baseline,724,1,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-0.5682678442246807,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,25,baseline,724,1,ica_mitigated,power_line,10.0,Component removed,True,InceptionV3,CWT,1.3260801583286057,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,26,baseline,724,1,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.5538109793381872,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,27,baseline,724,1,ica_mitigated,power_line,0.0,Component removed,True,InceptionV3,CWT,1.2543640798433153,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,28,baseline,1165,0,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,-1.6674870872132375,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,29,baseline,1165,0,ica_mitigated,ocular_like,10.0,Component removed,True,InceptionV3,CWT,-1.5806661247631837,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,30,baseline,1165,0,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,-1.2908788202174208,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,31,baseline,1165,0,ica_mitigated,ocular_like,0.0,Component removed,True,InceptionV3,CWT,-1.4152801166140265,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,32,baseline,1165,0,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-1.557042016816609,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,33,baseline,1165,0,ica_mitigated,muscle_like,10.0,Component removed,True,InceptionV3,CWT,-1.6102093050946014,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,34,baseline,1165,0,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-1.1508401893932707,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,35,baseline,1165,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,InceptionV3,CWT,-1.1508401893932707,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,36,baseline,1165,0,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-0.9058374969440486,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,37,baseline,1165,0,ica_mitigated,power_line,10.0,Component removed,True,InceptionV3,CWT,-1.7207085164371931,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,38,baseline,1165,0,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.578446296692858,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,39,baseline,1165,0,ica_mitigated,power_line,0.0,Component removed,True,InceptionV3,CWT,-1.8114372846774884,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,40,baseline,1322,1,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,0.7438630852305086,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,41,baseline,1322,1,ica_mitigated,ocular_like,10.0,Component removed,True,InceptionV3,CWT,0.7145135456835636,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,42,baseline,1322,1,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,0.6990359791152514,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,43,baseline,1322,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,InceptionV3,CWT,0.6990359791152514,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,44,baseline,1322,1,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-0.20383698638161857,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,45,baseline,1322,1,ica_mitigated,muscle_like,10.0,ICA convergence failed,False,InceptionV3,CWT,-0.20383698638161857,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,46,baseline,1322,1,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-0.7086899284014511,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,47,baseline,1322,1,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,InceptionV3,CWT,-0.7086899284014511,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,48,baseline,1322,1,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-0.3260500855831897,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,49,baseline,1322,1,ica_mitigated,power_line,10.0,ICA convergence failed,False,InceptionV3,CWT,-0.3260500855831897,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,50,baseline,1322,1,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.5445578860045714,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,51,baseline,1322,1,ica_mitigated,power_line,0.0,Component removed,True,InceptionV3,CWT,0.8050140541614603,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,52,baseline,1668,1,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,-0.6146112352625741,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,53,baseline,1668,1,ica_mitigated,ocular_like,10.0,Component removed,True,InceptionV3,CWT,-0.5550878989227582,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,54,baseline,1668,1,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,-0.7548580715993946,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,55,baseline,1668,1,ica_mitigated,ocular_like,0.0,Component removed,True,InceptionV3,CWT,0.23386817305163837,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,56,baseline,1668,1,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-0.2641322035907947,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,57,baseline,1668,1,ica_mitigated,muscle_like,10.0,Component removed,True,InceptionV3,CWT,-0.776606701859412,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,58,baseline,1668,1,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-0.3871179413922908,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,59,baseline,1668,1,ica_mitigated,muscle_like,0.0,Component removed,True,InceptionV3,CWT,-0.8101523767720746,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,60,baseline,1668,1,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-0.001732199534108081,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,61,baseline,1668,1,ica_mitigated,power_line,10.0,Component removed,True,InceptionV3,CWT,-0.7736529562701613,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,62,baseline,1668,1,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.10624990801861028,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,63,baseline,1668,1,ica_mitigated,power_line,0.0,Component removed,True,InceptionV3,CWT,-0.8279081309838594,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,64,baseline,1670,1,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,1.2390961558631732,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,65,baseline,1670,1,ica_mitigated,ocular_like,10.0,ICA convergence failed,False,InceptionV3,CWT,1.2390961558631732,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,66,baseline,1670,1,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,0.9810165510608846,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,67,baseline,1670,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,InceptionV3,CWT,0.9810165510608846,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,68,baseline,1670,1,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-0.4193572730306877,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,69,baseline,1670,1,ica_mitigated,muscle_like,10.0,ICA convergence failed,False,InceptionV3,CWT,-0.4193572730306877,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,70,baseline,1670,1,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-0.8791008111440757,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,71,baseline,1670,1,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,InceptionV3,CWT,-0.8791008111440757,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,72,baseline,1670,1,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-0.12105426028642946,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,73,baseline,1670,1,ica_mitigated,power_line,10.0,ICA convergence failed,False,InceptionV3,CWT,-0.12105426028642946,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,74,baseline,1670,1,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.4987040306313958,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,75,baseline,1670,1,ica_mitigated,power_line,0.0,ICA convergence failed,False,InceptionV3,CWT,-0.4987040306313958,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,76,baseline,1854,0,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,-1.6319676357504158,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,77,baseline,1854,0,ica_mitigated,ocular_like,10.0,Component removed,True,InceptionV3,CWT,-1.568506675011745,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,78,baseline,1854,0,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,-1.334525717189055,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,79,baseline,1854,0,ica_mitigated,ocular_like,0.0,Component removed,True,InceptionV3,CWT,-1.2762781714575446,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,80,baseline,1854,0,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-0.8338685524888731,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,81,baseline,1854,0,ica_mitigated,muscle_like,10.0,Component removed,True,InceptionV3,CWT,-1.7756976382248668,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,82,baseline,1854,0,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-0.6143339285850036,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,83,baseline,1854,0,ica_mitigated,muscle_like,0.0,Component removed,True,InceptionV3,CWT,-1.7221034911695865,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,84,baseline,1854,0,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-0.632064954321804,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,85,baseline,1854,0,ica_mitigated,power_line,10.0,Component removed,True,InceptionV3,CWT,-1.8216830327442097,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,86,baseline,1854,0,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.44905293593559453,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,87,baseline,1854,0,ica_mitigated,power_line,0.0,Component removed,True,InceptionV3,CWT,-1.7814358695539276,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,88,baseline,2315,0,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,-1.0521699122682966,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,89,baseline,2315,0,ica_mitigated,ocular_like,10.0,ICA convergence failed,False,InceptionV3,CWT,-1.0521699122682966,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,90,baseline,2315,0,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,-1.409756818779216,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,91,baseline,2315,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,InceptionV3,CWT,-1.409756818779216,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,92,baseline,2315,0,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-1.1605545672684054,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,93,baseline,2315,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False,InceptionV3,CWT,-1.1605545672684054,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,94,baseline,2315,0,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-1.3199694165793012,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,95,baseline,2315,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,InceptionV3,CWT,-1.3199694165793012,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,96,baseline,2315,0,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-1.0388726321331758,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,97,baseline,2315,0,ica_mitigated,power_line,10.0,ICA convergence failed,False,InceptionV3,CWT,-1.0388726321331758,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,98,baseline,2315,0,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.6957161419681315,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,99,baseline,2315,0,ica_mitigated,power_line,0.0,ICA convergence failed,False,InceptionV3,CWT,-0.6957161419681315,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,100,baseline,2974,1,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,-0.10044909302248095,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,101,baseline,2974,1,ica_mitigated,ocular_like,10.0,Component removed,True,InceptionV3,CWT,-0.2458752958519136,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,102,baseline,2974,1,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,0.03894199339697696,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,103,baseline,2974,1,ica_mitigated,ocular_like,0.0,Component removed,True,InceptionV3,CWT,-0.2613900410923081,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,104,baseline,2974,1,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-0.1642367127128061,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,105,baseline,2974,1,ica_mitigated,muscle_like,10.0,Component removed,True,InceptionV3,CWT,-0.23954879526125372,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,106,baseline,2974,1,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-0.567691758322238,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,107,baseline,2974,1,ica_mitigated,muscle_like,0.0,Component removed,True,InceptionV3,CWT,-0.2963270288766734,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,108,baseline,2974,1,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-0.3166848872730138,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,109,baseline,2974,1,ica_mitigated,power_line,10.0,Component removed,True,InceptionV3,CWT,-0.1394564313909883,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,110,baseline,2974,1,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.4778370683863451,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,111,baseline,2974,1,ica_mitigated,power_line,0.0,Component removed,True,InceptionV3,CWT,-0.2211043929025805,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,112,baseline,3425,0,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,-1.7724825883389743,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,113,baseline,3425,0,ica_mitigated,ocular_like,10.0,ICA convergence failed,False,InceptionV3,CWT,-1.7724825883389743,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,114,baseline,3425,0,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,-1.9662986384107224,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,115,baseline,3425,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,InceptionV3,CWT,-1.9662986384107224,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,116,baseline,3425,0,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-1.6614613116851826,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,117,baseline,3425,0,ica_mitigated,muscle_like,10.0,Component removed,True,InceptionV3,CWT,-1.4957889050581512,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,118,baseline,3425,0,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-1.7298700009846015,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,119,baseline,3425,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,InceptionV3,CWT,-1.7298700009846015,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,120,baseline,3425,0,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-1.1153886275028717,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,121,baseline,3425,0,ica_mitigated,power_line,10.0,Component removed,True,InceptionV3,CWT,-1.6490931806664209,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,122,baseline,3425,0,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.7675753938145651,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,123,baseline,3425,0,ica_mitigated,power_line,0.0,Component removed,True,InceptionV3,CWT,-1.6136137431267998,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,124,baseline,3684,1,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,1.1130574858314517,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,125,baseline,3684,1,ica_mitigated,ocular_like,10.0,ICA convergence failed,False,InceptionV3,CWT,1.1130574858314517,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,126,baseline,3684,1,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,0.9954823709789533,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,127,baseline,3684,1,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,InceptionV3,CWT,0.9954823709789533,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,128,baseline,3684,1,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-0.05662864184367883,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,129,baseline,3684,1,ica_mitigated,muscle_like,10.0,ICA convergence failed,False,InceptionV3,CWT,-0.05662864184367883,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,130,baseline,3684,1,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-0.4116145192140575,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,131,baseline,3684,1,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,InceptionV3,CWT,-0.4116145192140575,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,132,baseline,3684,1,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-0.4781731084358076,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,133,baseline,3684,1,ica_mitigated,power_line,10.0,ICA convergence failed,False,InceptionV3,CWT,-0.4781731084358076,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,134,baseline,3684,1,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.364893223965875,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,135,baseline,3684,1,ica_mitigated,power_line,0.0,ICA convergence failed,False,InceptionV3,CWT,-0.364893223965875,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,136,baseline,3697,1,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,0.9306799601544924,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,137,baseline,3697,1,ica_mitigated,ocular_like,10.0,Component removed,True,InceptionV3,CWT,1.2291139735747947,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,138,baseline,3697,1,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,0.5467570615765551,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,139,baseline,3697,1,ica_mitigated,ocular_like,0.0,Component removed,True,InceptionV3,CWT,1.1561266941891,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,140,baseline,3697,1,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,0.37197888474455737,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,141,baseline,3697,1,ica_mitigated,muscle_like,10.0,Component removed,True,InceptionV3,CWT,1.0491090819692028,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,142,baseline,3697,1,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-0.431161369175278,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,143,baseline,3697,1,ica_mitigated,muscle_like,0.0,Component removed,True,InceptionV3,CWT,1.1164079933594506,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,144,baseline,3697,1,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-0.08944659393189053,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,145,baseline,3697,1,ica_mitigated,power_line,10.0,Component removed,True,InceptionV3,CWT,1.0301413963921524,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,146,baseline,3697,1,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.1810896271518579,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,147,baseline,3697,1,ica_mitigated,power_line,0.0,Component removed,True,InceptionV3,CWT,1.0336885975487804,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,148,baseline,3977,1,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,-0.1498629251407883,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,149,baseline,3977,1,ica_mitigated,ocular_like,10.0,Component removed,True,InceptionV3,CWT,0.07697376501028091,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,150,baseline,3977,1,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,-0.11693391671093045,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,151,baseline,3977,1,ica_mitigated,ocular_like,0.0,Component removed,True,InceptionV3,CWT,0.13070150363162297,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,152,baseline,3977,1,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-0.5021351705663237,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,153,baseline,3977,1,ica_mitigated,muscle_like,10.0,Component removed,True,InceptionV3,CWT,-0.11032148975026318,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,154,baseline,3977,1,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-0.5669702668767639,0,-0.39577999552461574,False
+SVM,inceptionv3_cwt_baseline,155,baseline,3977,1,ica_mitigated,muscle_like,0.0,Component removed,True,InceptionV3,CWT,-0.204849951854374,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,156,baseline,3977,1,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-0.22775223315802712,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,157,baseline,3977,1,ica_mitigated,power_line,10.0,Component removed,True,InceptionV3,CWT,0.021527798593674652,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,158,baseline,3977,1,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.27201158626597577,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,159,baseline,3977,1,ica_mitigated,power_line,0.0,Component removed,True,InceptionV3,CWT,-0.038792551173489176,1,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,160,baseline,5349,0,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,-1.4557007265379893,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,161,baseline,5349,0,ica_mitigated,ocular_like,10.0,Component removed,True,InceptionV3,CWT,-1.4982871521163272,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,162,baseline,5349,0,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,-1.8336242260817548,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,163,baseline,5349,0,ica_mitigated,ocular_like,0.0,Component removed,True,InceptionV3,CWT,-1.7733201300120323,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,164,baseline,5349,0,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-1.3022051757822228,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,165,baseline,5349,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False,InceptionV3,CWT,-1.3022051757822228,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,166,baseline,5349,0,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-1.23880537041685,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,167,baseline,5349,0,ica_mitigated,muscle_like,0.0,Component removed,True,InceptionV3,CWT,-1.520553034714996,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,168,baseline,5349,0,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-1.7113620830182932,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,169,baseline,5349,0,ica_mitigated,power_line,10.0,Component removed,True,InceptionV3,CWT,-1.4774229478781962,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,170,baseline,5349,0,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.7468335972917398,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,171,baseline,5349,0,ica_mitigated,power_line,0.0,Component removed,True,InceptionV3,CWT,-1.394577974043408,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,172,baseline,6675,0,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,-1.5777864071320784,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,173,baseline,6675,0,ica_mitigated,ocular_like,10.0,Component removed,True,InceptionV3,CWT,-1.0448913776821143,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,174,baseline,6675,0,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,-1.8227040351173431,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,175,baseline,6675,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,InceptionV3,CWT,-1.8227040351173431,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,176,baseline,6675,0,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-1.221880216135047,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,177,baseline,6675,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False,InceptionV3,CWT,-1.221880216135047,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,178,baseline,6675,0,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-1.006593892494856,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,179,baseline,6675,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,InceptionV3,CWT,-1.006593892494856,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,180,baseline,6675,0,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-1.1659622460465306,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,181,baseline,6675,0,ica_mitigated,power_line,10.0,ICA convergence failed,False,InceptionV3,CWT,-1.1659622460465306,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,182,baseline,6675,0,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.6969692072697433,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,183,baseline,6675,0,ica_mitigated,power_line,0.0,ICA convergence failed,False,InceptionV3,CWT,-0.6969692072697433,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,184,baseline,7867,0,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,-1.8174901107038772,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,185,baseline,7867,0,ica_mitigated,ocular_like,10.0,ICA convergence failed,False,InceptionV3,CWT,-1.8174901107038772,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,186,baseline,7867,0,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,-2.2134772308409456,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,187,baseline,7867,0,ica_mitigated,ocular_like,0.0,ICA convergence failed,False,InceptionV3,CWT,-2.2134772308409456,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,188,baseline,7867,0,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-1.3656252825136312,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,189,baseline,7867,0,ica_mitigated,muscle_like,10.0,ICA convergence failed,False,InceptionV3,CWT,-1.3656252825136312,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,190,baseline,7867,0,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-1.0517576551173775,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,191,baseline,7867,0,ica_mitigated,muscle_like,0.0,ICA convergence failed,False,InceptionV3,CWT,-1.0517576551173775,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,192,baseline,7867,0,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-1.2835931083473324,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,193,baseline,7867,0,ica_mitigated,power_line,10.0,ICA convergence failed,False,InceptionV3,CWT,-1.2835931083473324,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,194,baseline,7867,0,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.9999247793506258,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,195,baseline,7867,0,ica_mitigated,power_line,0.0,ICA convergence failed,False,InceptionV3,CWT,-0.9999247793506258,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,196,baseline,8446,0,contaminated,ocular_like,10.0,Not applicable,False,InceptionV3,CWT,-2.0689546472325624,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,197,baseline,8446,0,ica_mitigated,ocular_like,10.0,Component removed,True,InceptionV3,CWT,-2.373849584607709,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,198,baseline,8446,0,contaminated,ocular_like,0.0,Not applicable,False,InceptionV3,CWT,-1.7427920281487552,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,199,baseline,8446,0,ica_mitigated,ocular_like,0.0,Component removed,True,InceptionV3,CWT,-1.9297640579218218,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,200,baseline,8446,0,contaminated,muscle_like,10.0,Not applicable,False,InceptionV3,CWT,-1.8155053423337204,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,201,baseline,8446,0,ica_mitigated,muscle_like,10.0,Component removed,True,InceptionV3,CWT,-2.192046271899058,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,202,baseline,8446,0,contaminated,muscle_like,0.0,Not applicable,False,InceptionV3,CWT,-1.2020276291131065,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,203,baseline,8446,0,ica_mitigated,muscle_like,0.0,Component removed,True,InceptionV3,CWT,-2.1781264630727013,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,204,baseline,8446,0,contaminated,power_line,10.0,Not applicable,False,InceptionV3,CWT,-1.5278305186485572,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,205,baseline,8446,0,ica_mitigated,power_line,10.0,Component removed,True,InceptionV3,CWT,-2.260441523915798,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,206,baseline,8446,0,contaminated,power_line,0.0,Not applicable,False,InceptionV3,CWT,-0.9110504034118214,0,-0.39577999552461574,True
+SVM,inceptionv3_cwt_baseline,207,baseline,8446,0,ica_mitigated,power_line,0.0,Component removed,True,InceptionV3,CWT,-2.2341602989424216,0,-0.39577999552461574,True

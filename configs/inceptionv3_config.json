@@ -1,0 +1,187 @@
+{
+    "architecture": "InceptionV3",
+    "framework": "PyTorch",
+    "torch_version": "2.10.0+cu128",
+    "torchvision_version": "0.25.0+cu128",
+    "numpy_version": "2.4.6",
+    "pretrained_weights": "Inception_V3_Weights.IMAGENET1K_V1",
+    "seed": 42,
+    "frozen_feature_extractor": true,
+    "evaluation_mode": true,
+    "original_parameters": 27161264,
+    "retained_parameters": 21785568,
+    "removed_parameters": 5375696,
+    "trainable_parameters": 0,
+    "image_size": 299,
+    "image_channels": 3,
+    "input_format": "NHWC uint8",
+    "model_input_format": "NCHW float32",
+    "imagenet_mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "imagenet_std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "additional_resizing": false,
+    "center_cropping": false,
+    "data_augmentation": false,
+    "transform_input": true,
+    "auxiliary_classifier_removed": true,
+    "classification_head_removed": true,
+    "dropout_replaced_with_identity": true,
+    "feature_layer": "Mixed_7c",
+    "pooling": "Global average pooling",
+    "feature_dimensions": 2048,
+    "feature_dtype": "float32",
+    "precision": {
+        "tf32_matmul_enabled": false,
+        "tf32_cudnn_enabled": false,
+        "cudnn_benchmark_enabled": false
+    },
+    "batch_optimization": {
+        "candidates": [
+            1,
+            8,
+            16,
+            32,
+            64,
+            128
+        ],
+        "selected_batch_size": 16,
+        "selected_throughput_observations_per_second": 401.16627661652905,
+        "maximum_throughput_observations_per_second": 401.16627661652905,
+        "batch_efficiency_percent": 100.0,
+        "batch_consistency_passed": true
+    },
+    "representations": [
+        "STFT",
+        "DWT",
+        "CWT"
+    ],
+    "preprocessing_variants": [
+        "baseline",
+        "enhanced"
+    ],
+    "dataset": {
+        "observations": 10356,
+        "training_observations": 7249,
+        "validation_observations": 1553,
+        "testing_observations": 1554,
+        "observation_order": "Original cleaned index",
+        "patient_independent_split": false,
+        "patient_identifiers_available": false
+    },
+    "hardware": {
+        "gpu": "NVIDIA L4",
+        "cuda_version": "12.8",
+        "gpu_memory_gib": 22.0450439453125
+    },
+    "full_extraction": {
+        "completed_configurations": 6,
+        "total_feature_vectors": 62136,
+        "total_feature_storage_mib": 485.438232421875,
+        "total_processing_seconds": 1408.7678787209888,
+        "total_processing_minutes": 23.479464645349815,
+        "hourly_hpc_rate_rm": 8.27,
+        "estimated_processing_cost_rm": 3.236252876950716,
+        "cwt_processing_percentage": 83.70656361412908,
+        "configuration_level_recovery": true,
+        "sha256_verification": true
+    },
+    "saved_feature_reproducibility": {
+        "verified_configurations": 6,
+        "sampled_feature_vectors": 120,
+        "bitwise_identical_configurations": 6,
+        "maximum_absolute_difference": 0.0,
+        "all_consistent": true
+    },
+    "training_feature_quality": {
+        "assessed_configurations": 6,
+        "training_observations_per_configuration": 7249,
+        "validation_observations_used": 0,
+        "testing_observations_used": 0,
+        "feature_selection_applied": false,
+        "retained_feature_dimensions": 2048
+    },
+    "reusable_module": {
+        "path": "src/feature_extraction/inceptionv3_feature_extractor.py",
+        "sha256": "c41be78a9cea9eeca5c4ee2fbb4a785884d3d6f022108ea9864a2416fbdc6893",
+        "model_weights_identical": true,
+        "verified_configurations": 6,
+        "all_consistent": true,
+        "bitwise_identical_configurations": 6
+    },
+    "extraction_provenance": {
+        "datasets": {
+            "baseline": "730426619321458a1d2e6233107884a6f03a0d18ff566347def02a4a687c8f18",
+            "enhanced": "d01e33d96716d8762ec7b728749291560bec05e91ebde27aa739e3203aabacd5"
+        },
+        "representations": {
+            "STFT": {
+                "module_sha256": "c29aab4d1c38ec1a5d74e14e0db2761961f9237fd72538328df8b1f24ee5481f",
+                "config_sha256": "23b1a4bea186e3b8869beb3c462411f4bc17aa4aaf78b8d231bf2ffcbeaf07c7"
+            },
+            "DWT": {
+                "module_sha256": "31d6342db5831538c81adab51c4a7fe69aff77d9305b21d1622caa6085b94afe",
+                "config_sha256": "522346097ab2ca9e148f2121b335ec8dcbe649f81ba1f1451ff3044141f6463f"
+            },
+            "CWT": {
+                "module_sha256": "6b7056862b91575af7a0a39beff3319bef6b789318eb787893350595c54c8c4a",
+                "config_sha256": "37ecbaf89f6c2e615e6dc701cd666f243f5ca4df647c5c7b449a0bb6a846f944"
+            }
+        },
+        "model_state_sha256": "2f04223d7a5096784e791de04161d5bf1e889e3150487cb7abfa49a1708475f6",
+        "labels_sha256": "36ec7063d13d323850e8e4252217749715833fda787f765e82956e178166ae50",
+        "split_fingerprints": {
+            "train": "1852ab680e5af078eda5359323859e98032a2710743e3093d1a4868d7599226c",
+            "val": "c02a26c4bf649a36e784b4601fbc986859708ca98bc850e1b255bf1de578903c",
+            "test": "a38bd37ee385deaf5ceed72b3f8d8e557069f2f0a57d109624ea67765d29958a"
+        }
+    },
+    "limitations": [
+        "EEG channel configuration and sampling rate are assumed rather than independently verified.",
+        "Patient-independent evaluation is unavailable.",
+        "Original dataset scaling provenance is unverified.",
+        "Pretrained ImageNet features are not EEG-specific.",
+        "Numerical reproducibility was assessed using sampled observations.",
+        "Amortised batch processing time is not single-observation inference latency.",
+        "Estimated processing cost excludes idle allocation time.",
+        "Classification performance improvement has not yet been established."
+    ],
+    "pilot_validation_complete": true,
+    "full_extraction_complete": true,
+    "training_feature_quality_assessment_complete": true,
+    "module_verification_complete": true,
+    "classification_improvement_verified": false,
+    "final_quality_review_complete": true,
+    "final_quality_review": {
+        "status": "Passed",
+        "checks": {
+            "six_configurations_completed": true,
+            "all_extractions_completed": true,
+            "feature_inventory_verified": true,
+            "feature_hashes_verified": true,
+            "all_saved_features_consistent": true,
+            "training_quality_assessed": true,
+            "correct_feature_dimensions": true,
+            "correct_image_resolution": true,
+            "correct_batch_size": true,
+            "frozen_model": true,
+            "evaluation_mode": true,
+            "auxiliary_classifier_removed": true,
+            "internal_input_transformation_preserved": true,
+            "tf32_disabled": true,
+            "module_weights_identical": true,
+            "module_numerically_consistent": true,
+            "module_hash_verified": true,
+            "all_required_files_verified": true
+        },
+        "total_checks": 18,
+        "passed_checks": 18,
+        "verified_output_files": 37
+    }
+}

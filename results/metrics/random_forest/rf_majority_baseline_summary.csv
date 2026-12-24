@@ -1,0 +1,2 @@
+Classifier,Configuration ID,Training observations,Validation observations,Training time (seconds),Accuracy,Balanced accuracy,Precision,Recall,Sensitivity,Specificity,F1-score,ROC-AUC,Average precision,MCC,True negatives,False positives,False negatives,True positives
+Majority-class baseline,vgg16_stft_baseline,7249,1553,0.004701341997133568,0.9368963296844817,0.5,0.0,0.0,0.0,1.0,0.0,0.5,0.06310367031551835,0.0,1455,0,98,0

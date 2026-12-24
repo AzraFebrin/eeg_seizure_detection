@@ -1,0 +1,14 @@
+{
+    "architectures": [
+        "inceptionv3"
+    ],
+    "target_configurations": 6,
+    "completed_configurations_in_execution": 6,
+    "newly_trained_candidates": 216,
+    "recovered_candidates": 0,
+    "global_completed_candidates": 648,
+    "global_selected_models": 18,
+    "execution_duration_seconds": 3831.7455270510036,
+    "estimated_execution_cost_rm": 8.802370974642166,
+    "held_out_test_evaluation": false
+}

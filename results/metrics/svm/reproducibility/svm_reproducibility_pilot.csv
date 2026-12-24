@@ -1,0 +1,2 @@
+Configuration ID,Feature dimensions,Validation observations,Optimized threshold,Maximum absolute score difference,Bitwise identical scores,Model fingerprint matched,Threshold fingerprint matched,Validation score fingerprint matched,Training scaler statistics matched,Default predictions matched,Optimized predictions matched,Validation metrics matched,Inference time (seconds),Verification time (seconds),Additional SVM fits,Status
+resnet50_cwt_baseline,2048,1553,-0.041611369357132943,0.0,True,True,True,True,True,True,True,True,1.3339104820042849,2.9583819870022126,0,Passed

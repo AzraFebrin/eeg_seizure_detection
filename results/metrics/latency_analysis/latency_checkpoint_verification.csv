@@ -1,0 +1,37 @@
+Classifier,Configuration ID,Measurements,Warm-up executions,Feature matches,Prediction matches,Checkpoint integrity,Observation coverage,Timing verification
+SVM,inceptionv3_cwt_baseline,20,5,20,20,True,True,True
+SVM,inceptionv3_cwt_enhanced,20,5,20,20,True,True,True
+SVM,inceptionv3_dwt_baseline,20,5,20,20,True,True,True
+SVM,inceptionv3_dwt_enhanced,20,5,20,20,True,True,True
+SVM,inceptionv3_stft_baseline,20,5,20,20,True,True,True
+SVM,inceptionv3_stft_enhanced,20,5,20,20,True,True,True
+SVM,resnet50_cwt_baseline,20,5,20,20,True,True,True
+SVM,resnet50_cwt_enhanced,20,5,20,20,True,True,True
+SVM,resnet50_dwt_baseline,20,5,20,20,True,True,True
+SVM,resnet50_dwt_enhanced,20,5,20,20,True,True,True
+SVM,resnet50_stft_baseline,20,5,20,20,True,True,True
+SVM,resnet50_stft_enhanced,20,5,20,20,True,True,True
+SVM,vgg16_cwt_baseline,20,5,20,20,True,True,True
+SVM,vgg16_cwt_enhanced,20,5,20,20,True,True,True
+SVM,vgg16_dwt_baseline,20,5,20,20,True,True,True
+SVM,vgg16_dwt_enhanced,20,5,20,20,True,True,True
+SVM,vgg16_stft_baseline,20,5,20,20,True,True,True
+SVM,vgg16_stft_enhanced,20,5,20,20,True,True,True
+Random Forest,inceptionv3_cwt_baseline,20,5,20,20,True,True,True
+Random Forest,inceptionv3_cwt_enhanced,20,5,20,20,True,True,True
+Random Forest,inceptionv3_dwt_baseline,20,5,20,20,True,True,True
+Random Forest,inceptionv3_dwt_enhanced,20,5,20,20,True,True,True
+Random Forest,inceptionv3_stft_baseline,20,5,20,20,True,True,True
+Random Forest,inceptionv3_stft_enhanced,20,5,20,20,True,True,True
+Random Forest,resnet50_cwt_baseline,20,5,20,20,True,True,True
+Random Forest,resnet50_cwt_enhanced,20,5,20,20,True,True,True
+Random Forest,resnet50_dwt_baseline,20,5,20,20,True,True,True
+Random Forest,resnet50_dwt_enhanced,20,5,20,20,True,True,True
+Random Forest,resnet50_stft_baseline,20,5,20,20,True,True,True
+Random Forest,resnet50_stft_enhanced,20,5,20,20,True,True,True
+Random Forest,vgg16_cwt_baseline,20,5,20,20,True,True,True
+Random Forest,vgg16_cwt_enhanced,20,5,20,20,True,True,True
+Random Forest,vgg16_dwt_baseline,20,5,20,20,True,True,True
+Random Forest,vgg16_dwt_enhanced,20,5,20,20,True,True,True
+Random Forest,vgg16_stft_baseline,20,5,20,20,True,True,True
+Random Forest,vgg16_stft_enhanced,20,5,20,20,True,True,True

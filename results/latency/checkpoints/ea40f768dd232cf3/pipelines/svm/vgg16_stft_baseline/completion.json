@@ -1,0 +1,21 @@
+{
+    "classifier": "SVM",
+    "configuration_id": "vgg16_stft_baseline",
+    "architecture": "vgg16",
+    "representation": "STFT",
+    "variant": "baseline",
+    "protocol_sha256": "ea40f768dd232cf3932f9e5c002d992f45d96527666464729f66ccee363c7c22",
+    "sample_sha256": "fd944c50b9c6db1433e5fb2cd7d7e998377e11fa9c3db9428ff21adc41d8d780",
+    "implementation_sha256": "7a92d867295b563440c111009837d0d9527c769928040303394781e8829912b9",
+    "warmup_executions": 5,
+    "recorded_measurements": 20,
+    "classifier_loading_seconds": 0.024105889999191277,
+    "feature_matches": 20,
+    "prediction_matches": 20,
+    "mean_end_to_end_ms": 6.036406151542906,
+    "median_end_to_end_ms": 6.0213950055185705,
+    "p95_end_to_end_ms": 6.103817658004118,
+    "measurements_sha256": "b0fd93480394611c6946fed19b981ad8b5269aa3f71691bea91bc2968b0dab92",
+    "pipeline_processing_seconds": 0.5275223740027286,
+    "completed": true
+}

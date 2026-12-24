@@ -1,0 +1,129 @@
+{
+    "representation": "DWT",
+    "candidate_channels": 18,
+    "samples_per_channel": 2048,
+    "assumed_sampling_rate_hz": 256.0,
+    "signal_configuration_verified": false,
+    "wavelet": "db4",
+    "wavelet_family": "Daubechies",
+    "filter_length": 8,
+    "decomposition_level": 5,
+    "extension_mode": "symmetric",
+    "coefficient_groups": [
+        "A5",
+        "D5",
+        "D4",
+        "D3",
+        "D2",
+        "D1"
+    ],
+    "coefficient_lengths": [
+        70,
+        70,
+        134,
+        262,
+        517,
+        1027
+    ],
+    "transformation": "log1p squared magnitude",
+    "coefficient_sign_preserved": false,
+    "temporal_alignment": {
+        "method": "linear interpolation",
+        "coordinate_system": "normalized position",
+        "time_bins": 256,
+        "exact_temporal_alignment": false
+    },
+    "representation_shape": [
+        18,
+        6,
+        256
+    ],
+    "image_layout": {
+        "rows": 3,
+        "columns": 6,
+        "channel_order": "row-major",
+        "independent_channel_resize": true,
+        "coefficient_axis_flipped": true,
+        "horizontal_interpolation": "bilinear",
+        "vertical_interpolation": "nearest"
+    },
+    "intensity_scaling": {
+        "method": "shared percentile clipping",
+        "percentile": 99.5,
+        "minimum": 0.0,
+        "maximum": 4.645373344421387,
+        "fitted_on": "Training subset only",
+        "variants": [
+            "baseline",
+            "enhanced"
+        ],
+        "calibration_observations": 1000,
+        "sampled_values_per_observation": 2048,
+        "gamma_candidates": [
+            1.0,
+            0.75,
+            0.5,
+            0.25
+        ],
+        "selected_gamma": 0.25,
+        "gamma_applied_before_resizing": true,
+        "gamma_applied_before_quantization": true,
+        "shared_across_variants": true,
+        "selection_subset": "Training only",
+        "selection_basis": "Intensity diversity, reduced zero-valued pixels, limited saturation and computational performance",
+        "classification_improvement_verified": false
+    },
+    "image_format": "RGB",
+    "colour_mapping": "replicated grayscale",
+    "image_dtype": "uint8",
+    "image_sizes": {
+        "vgg16": 224,
+        "resnet50": 224,
+        "inceptionv3": 299
+    },
+    "generation_strategy": "on-demand",
+    "initial_decomposition_validation": {
+        "reconstruction_observations": 1,
+        "reconstruction_rmse": 4.1492908433712636e-08,
+        "relative_rmse_percent": 2.0738957621415576e-05
+    },
+    "pywavelets_version": "1.8.0",
+    "random_seed": 42,
+    "pilot_validation_complete": true,
+    "final_quality_review_complete": true,
+    "extended_reconstruction_validation": {
+        "observations_per_variant": 200,
+        "total_reconstructions": 400,
+        "maximum_relative_rmse_percent": 2.511021579491922e-05,
+        "passed": true
+    },
+    "quality_validation": {
+        "training_observations": 200,
+        "observations_per_class": 100,
+        "independent_of_calibration_sample": true,
+        "independent_of_pilot_sample": true,
+        "same_observations_as_stft": true,
+        "evaluated_images": 1600,
+        "constant_images": 0,
+        "classification_validation": false
+    },
+    "module": {
+        "path": "src/representations/dwt_representation.py",
+        "entry_function": "generate_dwt_image",
+        "reproducibility_checks": 80,
+        "reproducibility_passed": true
+    },
+    "numerical_validation_complete": true,
+    "final_pilot_directory": "images/dwt/final_pilot",
+    "final_quality_review": {
+        "status": "Passed",
+        "selected_gamma": 0.25,
+        "quality_validation_observations": 200,
+        "evaluated_images": 1600,
+        "selected_gamma_images": 800,
+        "constant_images": 0,
+        "reconstruction_checks": 400,
+        "module_reproducibility_passed": true,
+        "classification_improvement_verified": false
+    }
+}

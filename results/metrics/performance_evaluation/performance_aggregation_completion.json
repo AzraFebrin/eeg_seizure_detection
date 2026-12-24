@@ -1,0 +1,30 @@
+{
+    "evaluation_partition": "Testing",
+    "classification_pipelines": 36,
+    "svm_pipelines": 18,
+    "random_forest_pipelines": 18,
+    "testing_observations": 1554,
+    "testing_class_0": 1456,
+    "testing_class_1": 98,
+    "testing_predictions": 55944,
+    "verified_pipelines": 36,
+    "maximum_metric_difference": 0.0,
+    "duplicate_predictions_detected": false,
+    "partition_overlap_detected": false,
+    "frozen_thresholds_verified": true,
+    "validation_based_model_selection_preserved": true,
+    "model_retraining_performed": false,
+    "threshold_reoptimization_performed": false,
+    "held_out_test_evaluation_performed": true,
+    "patient_independent_evaluation": false,
+    "clinical_label_mapping_verified": false,
+    "output_fingerprints": {
+        "results/metrics/performance_evaluation/predictions/all_test_predictions.csv": "a28593c062313cda41c4e7d9ee437ffd090f53cad20f7639e0258347f729a1f0",
+        "results/metrics/performance_evaluation/all_test_classification_metrics.csv": "1d2caf54c54aa582858c17c4d339fda0f76442640869717c40ed89257b42113e",
+        "results/metrics/performance_evaluation/test_prediction_verification.csv": "354ef6fa4b4063bf637ab726a8605f121c0f8d896d69abc872aca3c4b940bd26",
+        "results/metrics/performance_evaluation/selected_pipeline_test_results.csv": "f6a12a427ebd93dd4d7f24ab73f7b6f4feae63bb75d2df66e553e22700d09616"
+    },
+    "aggregation_seconds": 0.7865624100086279,
+    "aggregation_complete": true,
+    "status": "Passed"
+}

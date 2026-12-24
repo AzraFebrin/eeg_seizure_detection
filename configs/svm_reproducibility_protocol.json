@@ -1,0 +1,17 @@
+{
+    "search_fingerprint": "6674ffabbdc4ecb420cf006be1e7859591ff2bfba684ead1ed542d9e01de14a5",
+    "configurations": 18,
+    "verification_partition": "Validation",
+    "observations_per_configuration": 1553,
+    "score_relative_tolerance": 1e-10,
+    "score_absolute_tolerance": 1e-12,
+    "verify_model_fingerprints": true,
+    "verify_threshold_fingerprints": true,
+    "verify_validation_score_fingerprints": true,
+    "verify_fitted_scaler": true,
+    "verify_default_predictions": true,
+    "verify_optimized_predictions": true,
+    "verify_validation_metrics": true,
+    "model_refitting_required": false,
+    "held_out_test_evaluation": false
+}

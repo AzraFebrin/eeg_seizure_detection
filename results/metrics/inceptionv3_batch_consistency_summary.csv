@@ -1,0 +1,2 @@
+reference_batch_size,comparison_batch_size,verified_observations,maximum_absolute_difference,mean_absolute_difference,mean_relative_l2_percent,maximum_relative_l2_percent,mean_cosine_similarity,minimum_cosine_similarity,relative_l2_threshold_percent,cosine_similarity_threshold,bitwise_identical,strict_allclose,tf32_matmul_enabled,tf32_cudnn_enabled,consistent,status
+1,16,128,1.2159347534179688e-05,6.000183002843711e-07,0.00021578700642412442,0.0003528746948065232,0.999999999997548,0.9999999999939696,0.1,0.9999,False,True,False,False,True,Passed

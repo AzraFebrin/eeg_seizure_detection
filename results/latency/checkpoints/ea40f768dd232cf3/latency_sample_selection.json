@@ -1,0 +1,49 @@
+{
+    "seed": 42,
+    "partition": "Validation",
+    "benchmark_indices": [
+        8656,
+        1311,
+        7623,
+        165,
+        1854,
+        758,
+        10231,
+        3108,
+        774,
+        3935,
+        7652,
+        3014,
+        3425,
+        1587,
+        1026,
+        142,
+        7271,
+        701,
+        94,
+        249
+    ],
+    "warmup_indices": [
+        3300,
+        4298,
+        9360,
+        3745,
+        10006
+    ],
+    "benchmark_class_0": 10,
+    "benchmark_class_1": 10,
+    "benchmark_observations": 20,
+    "warmup_observations": 5,
+    "benchmark_warmup_overlap": false,
+    "test_partition_overlap": false,
+    "signal_shape": [
+        18,
+        2048
+    ],
+    "signal_dtype": "float32",
+    "signal_fingerprints": {
+        "baseline": "730426619321458a1d2e6233107884a6f03a0d18ff566347def02a4a687c8f18",
+        "enhanced": "d01e33d96716d8762ec7b728749291560bec05e91ebde27aa739e3203aabacd5"
+    },
+    "protocol_sha256": "ea40f768dd232cf3932f9e5c002d992f45d96527666464729f66ccee363c7c22"
+}

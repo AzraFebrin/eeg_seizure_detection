@@ -1,0 +1,19 @@
+Configuration ID,Architecture,Representation,Variant,Image height,Image width,Channels,Data type,Minimum intensity,Maximum intensity,Verified
+vgg16_stft_baseline,vgg16,STFT,baseline,224,224,3,uint8,1,243,True
+vgg16_stft_enhanced,vgg16,STFT,enhanced,224,224,3,uint8,0,252,True
+resnet50_stft_baseline,resnet50,STFT,baseline,224,224,3,uint8,1,243,True
+resnet50_stft_enhanced,resnet50,STFT,enhanced,224,224,3,uint8,0,252,True
+inceptionv3_stft_baseline,inceptionv3,STFT,baseline,299,299,3,uint8,1,249,True
+inceptionv3_stft_enhanced,inceptionv3,STFT,enhanced,299,299,3,uint8,0,252,True
+vgg16_dwt_baseline,vgg16,DWT,baseline,224,224,3,uint8,9,240,True
+vgg16_dwt_enhanced,vgg16,DWT,enhanced,224,224,3,uint8,5,230,True
+resnet50_dwt_baseline,resnet50,DWT,baseline,224,224,3,uint8,9,240,True
+resnet50_dwt_enhanced,resnet50,DWT,enhanced,224,224,3,uint8,5,230,True
+inceptionv3_dwt_baseline,inceptionv3,DWT,baseline,299,299,3,uint8,8,240,True
+inceptionv3_dwt_enhanced,inceptionv3,DWT,enhanced,299,299,3,uint8,5,236,True
+vgg16_cwt_baseline,vgg16,CWT,baseline,224,224,3,uint8,8,218,True
+vgg16_cwt_enhanced,vgg16,CWT,enhanced,224,224,3,uint8,1,236,True
+resnet50_cwt_baseline,resnet50,CWT,baseline,224,224,3,uint8,8,218,True
+resnet50_cwt_enhanced,resnet50,CWT,enhanced,224,224,3,uint8,1,236,True
+inceptionv3_cwt_baseline,inceptionv3,CWT,baseline,299,299,3,uint8,8,218,True
+inceptionv3_cwt_enhanced,inceptionv3,CWT,enhanced,299,299,3,uint8,1,236,True

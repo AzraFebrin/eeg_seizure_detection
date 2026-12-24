@@ -1,0 +1,33 @@
+{
+    "evaluation_partition": "Validation",
+    "validation_observations": 1553,
+    "artifact_injections": 9318,
+    "ica_converged": 6133,
+    "ica_nonconverged": 3185,
+    "ica_convergence_rate": 0.6581884524576089,
+    "components_removed": 6128,
+    "component_removal_rate": 0.6576518566215926,
+    "fallback_observations": 3190,
+    "fallback_prediction_pairs": 114840,
+    "maximum_snr_error_db": 5.17059923765828e-08,
+    "restoration_metric": "Normalized RMSE",
+    "restoration_summary_groups": 12,
+    "output_fingerprints": {
+        "artifact_full_validation_restoration_audit.csv": "46836cc469875522baf23ea93dbf3d89beba189fd4fc81e853499f492377b765",
+        "artifact_full_validation_ica_overall_summary.csv": "1796a2163be27857a260dc9bb527a0ccbf332ac11abd956c812ac8a260504117",
+        "artifact_full_validation_ica_status_summary.csv": "a9a0178986117024b7e3261a13db53213e6074951d1d75ce9a792a6b165b6595",
+        "artifact_full_validation_ica_artifact_summary.csv": "637fd8b483d9d4787db2786335e18d138495a68cf6b86998ec7f7e5103c97161",
+        "artifact_full_validation_signal_restoration_summary.csv": "a5b81fb181eda5394fd23ab5908b4d26464e09020987f85496aeb4a98c55f684",
+        "artifact_full_validation_restoration_overall_summary.csv": "1a069e3fd03032674b32da4716a3134d4410691c46a774658ddb794a3332865a"
+    },
+    "artifact_coverage_verified": true,
+    "snr_accuracy_verified": true,
+    "fallback_signal_consistency_verified": true,
+    "fallback_prediction_coverage_verified": true,
+    "oracle_assisted_component_selection": true,
+    "natural_artifact_removal_verified": false,
+    "held_out_test_evaluation_performed": false,
+    "restoration_analysis_seconds": 0.3033933300030185,
+    "restoration_analysis_complete": true,
+    "status": "Passed"
+}

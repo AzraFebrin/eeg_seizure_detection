@@ -1,0 +1,19 @@
+Metric,Outcome,Classifier,Configuration ID,Architecture,Representation,Variant,Metric value,Validation-selected pipeline
+Accuracy,Highest,SVM,resnet50_cwt_enhanced,resnet50,CWT,enhanced,0.9916344916344917,False
+Accuracy,Lowest,Random Forest,inceptionv3_dwt_enhanced,inceptionv3,DWT,enhanced,0.9581724581724582,False
+Balanced accuracy,Highest,SVM,inceptionv3_cwt_baseline,inceptionv3,CWT,baseline,0.9591346153846154,False
+Balanced accuracy,Lowest,Random Forest,inceptionv3_dwt_enhanced,inceptionv3,DWT,enhanced,0.8063677394034536,False
+Precision,Highest,SVM,resnet50_cwt_enhanced,resnet50,CWT,enhanced,0.9885057471264368,False
+Precision,Lowest,Random Forest,vgg16_cwt_enhanced,vgg16,CWT,enhanced,0.6356589147286822,False
+Sensitivity,Highest,SVM,inceptionv3_cwt_baseline,inceptionv3,CWT,baseline,0.9285714285714286,False
+Sensitivity,Lowest,Random Forest,inceptionv3_dwt_enhanced,inceptionv3,DWT,enhanced,0.6326530612244898,False
+Specificity,Highest,SVM,resnet50_cwt_enhanced,resnet50,CWT,enhanced,0.9993131868131868,False
+Specificity,Lowest,Random Forest,vgg16_cwt_enhanced,vgg16,CWT,enhanced,0.9677197802197802,False
+F1-score,Highest,SVM,resnet50_cwt_enhanced,resnet50,CWT,enhanced,0.9297297297297298,False
+F1-score,Lowest,Random Forest,inceptionv3_dwt_enhanced,inceptionv3,DWT,enhanced,0.656084656084656,False
+ROC-AUC,Highest,SVM,resnet50_cwt_enhanced,resnet50,CWT,enhanced,0.9977363198026463,False
+ROC-AUC,Lowest,Random Forest,inceptionv3_stft_baseline,inceptionv3,STFT,baseline,0.953990524781341,False
+Average precision,Highest,SVM,resnet50_cwt_enhanced,resnet50,CWT,enhanced,0.9811934640575551,False
+Average precision,Lowest,Random Forest,inceptionv3_dwt_enhanced,inceptionv3,DWT,enhanced,0.7074343644096288,False
+MCC,Highest,SVM,resnet50_cwt_enhanced,resnet50,CWT,enhanced,0.9271529512093825,False
+MCC,Lowest,Random Forest,inceptionv3_dwt_enhanced,inceptionv3,DWT,enhanced,0.6343426232428043,False

@@ -1,0 +1,2 @@
+Evaluation observations,Mean RMSE before,Mean RMSE after,Mean RMSE reduction (%),Mean SNR before (dB),Mean SNR after (dB),Mean SNR improvement (dB),Mean correlation before,Mean correlation after,Improved observations,Mean mitigation time (ms)
+20,0.4297883397406784,0.15543345248874058,34.256840920855865,6.699435924277236,12.900138264680612,6.200702340403375,0.9124704612032566,0.9882274831246904,16,1.1068193998653442

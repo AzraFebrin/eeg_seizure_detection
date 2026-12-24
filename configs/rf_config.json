@@ -1,0 +1,123 @@
+{
+    "notebook": "11_random_forest_classification",
+    "classifier": "Random Forest",
+    "random_seed": 42,
+    "search_fingerprint": "60d929e3edacc5857867024f891aa0a78af35ec17f94afa302d0681cc429ee6a",
+    "total_configurations": 18,
+    "architectures": [
+        "vgg16",
+        "resnet50",
+        "inceptionv3"
+    ],
+    "representations": [
+        "STFT",
+        "DWT",
+        "CWT"
+    ],
+    "preprocessing_variants": [
+        "baseline",
+        "enhanced"
+    ],
+    "candidate_fits": 972,
+    "candidates_per_configuration": 54,
+    "persisted_models": 18,
+    "optimized_thresholds": 18,
+    "hyperparameter_selection_metric": "Average precision",
+    "threshold_selection_metric": "F1-score",
+    "default_probability_threshold": 0.5,
+    "prediction_rule": "positive probability > threshold",
+    "dataset_partition": {
+        "total_observations": 10356,
+        "training_observations": 7249,
+        "validation_observations": 1553,
+        "reserved_test_observations": 1554,
+        "labels_sha256": "36ec7063d13d323850e8e4252217749715833fda787f765e82956e178166ae50",
+        "split_fingerprints": {
+            "train": "1852ab680e5af078eda5359323859e98032a2710743e3093d1a4868d7599226c",
+            "val": "c02a26c4bf649a36e784b4601fbc986859708ca98bc850e1b255bf1de578903c",
+            "test": "a38bd37ee385deaf5ceed72b3f8d8e557069f2f0a57d109624ea67765d29958a"
+        }
+    },
+    "feature_fingerprints": {
+        "vgg16_stft_baseline": "d2632731c71a2d288808c9a7e85a25edc0fcf744ba782da6f4742fd57a4277dd",
+        "vgg16_stft_enhanced": "23937daf864b83382b38b8326960407d76b9283b3193e283a77901a4de2cf75d",
+        "vgg16_dwt_baseline": "7048f587c2a48410665d909764c651f30da5346a2d84960f13db883db1cb0f37",
+        "vgg16_dwt_enhanced": "eb22f20fa5184683682d71895e1b52dd7d8a630dfdc9e4bb3d36b23a13f21c3d",
+        "vgg16_cwt_baseline": "0c40bdcef50703ec2629dd53f80739fbf545fee1bb2878f89abbdbc0d677a61c",
+        "vgg16_cwt_enhanced": "3d55dd3d111c51f37b05366d9ce6022e0e45265df662e1d7e68b89f54d1f0789",
+        "resnet50_stft_baseline": "5400026a81f7958c3d78dc2c959f6479caa444229a63459e27befcd213d13ea3",
+        "resnet50_stft_enhanced": "8e93e8c853d912bd7be44fee7f53a1488e9c6f3a78f5f4199c2aed60cd03af22",
+        "resnet50_dwt_baseline": "5304ecf77cfcd73b9b861f41995a222357f61efbb72065460ac2d2c2c87c8ee8",
+        "resnet50_dwt_enhanced": "ff7131fd81a4c0d80ad70dc73b446df56b39cf85ab47e311338ff1ba17f497a0",
+        "resnet50_cwt_baseline": "eab4a340b4ea2f5916260c1796243bacf3a06ce1d42a3fcf788ac2c90ed799d1",
+        "resnet50_cwt_enhanced": "a7c291cd407659c6ef14b2b7366a4085a8850ee277e366e80bd43ac3e5d1e350",
+        "inceptionv3_stft_baseline": "3dd55b5b3ced8556d92c705cc878f0d5b01f907184035fef517495789eb42b3a",
+        "inceptionv3_stft_enhanced": "22f1a012537f909f7f4819164ac51cacbd658dc5ec39b0886440128d936e228b",
+        "inceptionv3_dwt_baseline": "733e37f2d8b53b30cddc80f501001f46040202b5fba358aa514bd56836b1feb3",
+        "inceptionv3_dwt_enhanced": "92879056ca27ba9f4efbb2905774b96fe7f116f587127ed47073fb1bfef7b8af",
+        "inceptionv3_cwt_baseline": "7853a52f11c5676bf40f3de272e391a567e2de058ee326a7fb38e48b11a05f7f",
+        "inceptionv3_cwt_enhanced": "e8f1fff8ebb28f93b9d6b5d2d6d57cdb4aa6a25e388efeff0c5a5a8d35bbf405"
+    },
+    "processed_dataset_fingerprints": {
+        "baseline": "730426619321458a1d2e6233107884a6f03a0d18ff566347def02a4a687c8f18",
+        "enhanced": "d01e33d96716d8762ec7b728749291560bec05e91ebde27aa739e3203aabacd5"
+    },
+    "leading_validation_ap": {
+        "configuration_id": "resnet50_cwt_baseline",
+        "average_precision": 0.9021625491989168,
+        "f1_score": 0.8342245989304813
+    },
+    "leading_validation_f1": {
+        "configuration_id": "resnet50_cwt_baseline",
+        "f1_score": 0.8342245989304813
+    },
+    "computational_resources": {
+        "candidate_training_seconds": 3509.3296655429804,
+        "selected_model_training_seconds": 89.27137344199582,
+        "model_storage_mib": 32.695982933044434,
+        "total_selected_trees": 4700,
+        "training_cpu_workers": 8,
+        "probability_scoring_workers": 1
+    },
+    "threshold_analysis": {
+        "mean_default_f1": 0.6830477058914917,
+        "mean_optimized_f1": 0.7850551881025958,
+        "mean_f1_improvement_pp": 10.200748221110397,
+        "mean_sensitivity_change_pp": 17.687074829931973,
+        "mean_specificity_change_pp": -0.5727376861397478
+    },
+    "persistent_outputs": {
+        "model_registry": "results/metrics/random_forest/rf_final_model_registry.csv",
+        "model_registry_sha256": "0cec0936ce3d1f33327fe571e0651bca04a6cd72d1149b1f2fbb83762ca331f0",
+        "validation_results": "results/metrics/random_forest/rf_final_validation_results.csv",
+        "validation_results_sha256": "700de9627afe759a601429549bbeedbb04f9d20a5ffce0090147f1c245a01d23",
+        "threshold_registry": "results/metrics/random_forest/threshold_optimization/rf_optimized_threshold_registry.json",
+        "threshold_registry_sha256": "e0360dc83d871022e3ee8288cdac331c97db320b36e735d3957c1137611ab4bc",
+        "output_manifest": "results/metrics/random_forest/rf_final_output_manifest.csv",
+        "output_manifest_sha256": "646fe8a41f10f43f356195c90e1fd2ef16552ea462d327efaa1543a4d8f2e94b"
+    },
+    "reusable_module": {
+        "relative_path": "src/classification/random_forest_classifier.py",
+        "sha256": "450941fc136aa31a66289ba9b4d05e511110a20475f510f127c747806b7c5b3c",
+        "verified": true
+    },
+    "software_environment": {
+        "python_version": "3.11.18",
+        "numpy_version": "2.4.6",
+        "sklearn_version": "1.9.1"
+    },
+    "input_provenance_verification_complete": true,
+    "pilot_training_complete": true,
+    "benchmarking_complete": true,
+    "full_hyperparameter_search_complete": true,
+    "final_model_training_complete": true,
+    "threshold_optimization_complete": true,
+    "validation_analysis_complete": true,
+    "reusable_module_complete": true,
+    "final_quality_review_complete": true,
+    "held_out_test_evaluation_performed": false,
+    "patient_independent_evaluation": false,
+    "clinical_label_mapping_verified": false,
+    "probability_calibration_performed": false,
+    "status": "Passed"
+}

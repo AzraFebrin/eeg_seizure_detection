@@ -1,0 +1,74 @@
+{
+    "selection_partition": "Validation",
+    "primary_selection_metric": "Validation average precision",
+    "secondary_selection_metric": "Validation F1-score",
+    "tie_breaking": "Classifier and configuration ID ascending",
+    "classification_pipelines": 36,
+    "primary_selected_pipeline": {
+        "classifier": "SVM",
+        "configuration_id": "resnet50_cwt_baseline",
+        "architecture": "resnet50",
+        "representation": "CWT",
+        "variant": "baseline",
+        "validation_average_precision": 0.968941704694194,
+        "validation_f1_score": 0.9148936170212766,
+        "optimized_threshold": -0.041611369357132943,
+        "model_sha256": "6d4fa2e050a74dc65f7a1ebae36c1bae821969d70e5a71d271765814d5dacbca"
+    },
+    "leading_validation_f1_pipeline": {
+        "classifier": "SVM",
+        "configuration_id": "resnet50_dwt_baseline",
+        "architecture": "resnet50",
+        "representation": "DWT",
+        "variant": "baseline",
+        "validation_average_precision": 0.9624657697236642,
+        "validation_f1_score": 0.9239130434782609,
+        "optimized_threshold": -0.0678976320750711,
+        "model_sha256": "437b58f7328e6d3f114a9173afa1e591d1c33d2e4c87065e6a68a037e54ad833"
+    },
+    "selected_classifier_pipelines": {
+        "SVM": {
+            "classifier": "SVM",
+            "configuration_id": "resnet50_cwt_baseline",
+            "architecture": "resnet50",
+            "representation": "CWT",
+            "variant": "baseline",
+            "validation_average_precision": 0.968941704694194,
+            "validation_f1_score": 0.9148936170212766,
+            "optimized_threshold": -0.041611369357132943,
+            "model_sha256": "6d4fa2e050a74dc65f7a1ebae36c1bae821969d70e5a71d271765814d5dacbca"
+        },
+        "Random Forest": {
+            "classifier": "Random Forest",
+            "configuration_id": "resnet50_cwt_baseline",
+            "architecture": "resnet50",
+            "representation": "CWT",
+            "variant": "baseline",
+            "validation_average_precision": 0.9021625491989168,
+            "validation_f1_score": 0.8342245989304813,
+            "optimized_threshold": 0.5581299943110849,
+            "model_sha256": "a65acff2e0fe312ef578ab16a6cd7fc87e2adda0a8ac8e3651e2fd8f0d59c8ec"
+        }
+    },
+    "classifier_registry_sha256": "cc4d3ed679b0d3ea3c7006c2afeb4b96ff44542ef5353789b01d851edb3cd4b6",
+    "upstream_configuration_fingerprints": {
+        "Dataset": "740c184ef057967c4f149d64ff48913543a701446053683bd228f0f4452cd330",
+        "Dataset splitting": "08f921dd55e1b4c7ca66a5bebf8e5b17f2653be3cfb1dc1f40120d49d8519310",
+        "Preprocessing": "bce67b5ba387c3cd2009de56377604b8beaf340cf31ceaeffdab0759c876626c",
+        "STFT": "23b1a4bea186e3b8869beb3c462411f4bc17aa4aaf78b8d231bf2ffcbeaf07c7",
+        "DWT": "522346097ab2ca9e148f2121b335ec8dcbe649f81ba1f1451ff3044141f6463f",
+        "CWT": "37ecbaf89f6c2e615e6dc701cd666f243f5ca4df647c5c7b449a0bb6a846f944",
+        "VGG16": "c67a560c77e3900d48db15c33e98aeef89cfa798f02bdc84c3a6115c70b47843",
+        "ResNet50": "d0b2a4a70c3d008057198f542342bb62eba08e6deabdb30f9620010e7802a5c7",
+        "InceptionV3": "d3610a449550bb1136b45e0360a057dd80bbbb0a33903cb8e981f3b10753122e",
+        "SVM": "9f2b45199cc951858a78e5b4fbb6d55d2c23410bdc6f875d4272d3b09e2f1ec9",
+        "Random Forest": "51532207a9310136d12265c1f4c004374fe6cb8f24ba2f91864478d1c0387a78",
+        "Preprocessing comparison": "60de70c72071b6ea88eba25bc8dd50df77ae764a1b8ec523afb846172519f6f1"
+    },
+    "testing_indices_sha256": "a38bd37ee385deaf5ceed72b3f8d8e557069f2f0a57d109624ea67765d29958a",
+    "testing_predictions_used_for_selection": false,
+    "classifier_retraining_allowed": false,
+    "hyperparameter_reoptimization_allowed": false,
+    "threshold_reoptimization_allowed": false,
+    "model_selection_frozen": true
+}

@@ -1,0 +1,21 @@
+{
+    "classifier": "SVM",
+    "configuration_id": "resnet50_dwt_baseline",
+    "architecture": "resnet50",
+    "representation": "DWT",
+    "variant": "baseline",
+    "protocol_sha256": "ea40f768dd232cf3932f9e5c002d992f45d96527666464729f66ccee363c7c22",
+    "sample_sha256": "fd944c50b9c6db1433e5fb2cd7d7e998377e11fa9c3db9428ff21adc41d8d780",
+    "implementation_sha256": "7a92d867295b563440c111009837d0d9527c769928040303394781e8829912b9",
+    "warmup_executions": 5,
+    "recorded_measurements": 20,
+    "classifier_loading_seconds": 0.07435453200014308,
+    "feature_matches": 20,
+    "prediction_matches": 20,
+    "mean_end_to_end_ms": 9.548792000714457,
+    "median_end_to_end_ms": 9.534505006740801,
+    "p95_end_to_end_ms": 9.710062550584553,
+    "measurements_sha256": "6a37c67ed77ea375ae0585d7f95a5bae4d1e694e0a12bec894e97f5746513ca6",
+    "pipeline_processing_seconds": 0.5094152120000217,
+    "completed": true
+}

@@ -1,0 +1,20 @@
+{
+    "pilot_configuration": "vgg16_stft_baseline",
+    "pilot_classifiers_trained": 4,
+    "all_classifiers_converged": true,
+    "best_pilot_id": "PILOT_03",
+    "best_kernel": "rbf",
+    "best_class_weight": "None",
+    "best_validation_average_precision": 0.9138992436665506,
+    "best_validation_f1": 0.7354838709677419,
+    "best_validation_sensitivity": 0.5816326530612245,
+    "best_validation_specificity": 1.0,
+    "majority_baseline_average_precision": 0.06310367031551835,
+    "total_training_seconds": 7.809100522001245,
+    "estimated_training_cost_rm": 0.017939239254708417,
+    "model_size_mib": 4.048257827758789,
+    "remaining_filesystem_storage_gib": 10.047309875488281,
+    "pilot_model_persistence_verified": true,
+    "full_hyperparameter_optimization_complete": false,
+    "held_out_test_evaluation_performed": false
+}

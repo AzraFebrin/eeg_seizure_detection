@@ -1,0 +1,101 @@
+{
+    "configurations": [
+        "vgg16_stft_baseline",
+        "resnet50_cwt_baseline",
+        "inceptionv3_cwt_baseline"
+    ],
+    "candidates": [
+        {
+            "benchmark_id": "RF_B01",
+            "description": "Reference",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_split": 2,
+                "min_samples_leaf": 1,
+                "class_weight": "balanced"
+            }
+        },
+        {
+            "benchmark_id": "RF_B02",
+            "description": "200 trees",
+            "parameters": {
+                "n_estimators": 200,
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_split": 2,
+                "min_samples_leaf": 1,
+                "class_weight": "balanced"
+            }
+        },
+        {
+            "benchmark_id": "RF_B03",
+            "description": "300 trees",
+            "parameters": {
+                "n_estimators": 300,
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_split": 2,
+                "min_samples_leaf": 1,
+                "class_weight": "balanced"
+            }
+        },
+        {
+            "benchmark_id": "RF_B04",
+            "description": "Maximum depth 10",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": 10,
+                "max_features": "sqrt",
+                "min_samples_split": 2,
+                "min_samples_leaf": 1,
+                "class_weight": "balanced"
+            }
+        },
+        {
+            "benchmark_id": "RF_B05",
+            "description": "Maximum depth 20",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": 20,
+                "max_features": "sqrt",
+                "min_samples_split": 2,
+                "min_samples_leaf": 1,
+                "class_weight": "balanced"
+            }
+        },
+        {
+            "benchmark_id": "RF_B06",
+            "description": "Logarithmic feature sampling",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": null,
+                "max_features": "log2",
+                "min_samples_split": 2,
+                "min_samples_leaf": 1,
+                "class_weight": "balanced"
+            }
+        },
+        {
+            "benchmark_id": "RF_B07",
+            "description": "Minimum leaf size 4",
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": null,
+                "max_features": "sqrt",
+                "min_samples_split": 2,
+                "min_samples_leaf": 4,
+                "class_weight": "balanced"
+            }
+        }
+    ],
+    "total_benchmark_fits": 21,
+    "random_seed": 42,
+    "cpu_workers": 8,
+    "evaluation_partition": "Validation",
+    "selection_metric": "Average precision",
+    "default_probability_threshold": 0.5,
+    "permanent_benchmark_models_saved": false,
+    "held_out_test_evaluation_performed": false
+}

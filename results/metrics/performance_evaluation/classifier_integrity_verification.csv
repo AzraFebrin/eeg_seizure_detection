@@ -1,0 +1,37 @@
+Classifier,Configuration ID,Model fingerprint verified,Validation scores fingerprint verified,Metadata available,Optimized threshold,Feature dimensions
+SVM,vgg16_stft_baseline,True,True,True,-0.4514771180645389,512
+SVM,vgg16_stft_enhanced,True,True,True,-0.11507093623613596,512
+SVM,vgg16_dwt_baseline,True,True,True,-0.32026981661092,512
+SVM,vgg16_dwt_enhanced,True,True,True,-0.24597549789308792,512
+SVM,vgg16_cwt_baseline,True,True,True,-0.23108999535696162,512
+SVM,vgg16_cwt_enhanced,True,True,True,-0.05984266531011306,512
+SVM,resnet50_stft_baseline,True,True,True,0.10934945997052026,2048
+SVM,resnet50_stft_enhanced,True,True,True,-0.3441593069507111,2048
+SVM,resnet50_dwt_baseline,True,True,True,-0.0678976320750711,2048
+SVM,resnet50_dwt_enhanced,True,True,True,-0.16086430986539596,2048
+SVM,resnet50_cwt_baseline,True,True,True,-0.041611369357132943,2048
+SVM,resnet50_cwt_enhanced,True,True,True,0.13476472915740634,2048
+SVM,inceptionv3_stft_baseline,True,True,True,-0.08006011762227905,2048
+SVM,inceptionv3_stft_enhanced,True,True,True,-0.22274914368421217,2048
+SVM,inceptionv3_dwt_baseline,True,True,True,-0.16045834733215114,2048
+SVM,inceptionv3_dwt_enhanced,True,True,True,-0.2809927994614039,2048
+SVM,inceptionv3_cwt_baseline,True,True,True,-0.39577999552461574,2048
+SVM,inceptionv3_cwt_enhanced,True,True,True,-0.20169472885028897,2048
+Random Forest,vgg16_stft_baseline,True,True,True,0.46450103530813003,512
+Random Forest,vgg16_stft_enhanced,True,True,True,0.5060032890956829,512
+Random Forest,vgg16_dwt_baseline,True,True,True,0.32054459987602196,512
+Random Forest,vgg16_dwt_enhanced,True,True,True,0.4378476299791525,512
+Random Forest,vgg16_cwt_baseline,True,True,True,0.23370292670292675,512
+Random Forest,vgg16_cwt_enhanced,True,True,True,0.43108087810465684,512
+Random Forest,resnet50_stft_baseline,True,True,True,0.5267584569884963,2048
+Random Forest,resnet50_stft_enhanced,True,True,True,0.27666666666666667,2048
+Random Forest,resnet50_dwt_baseline,True,True,True,0.47847419059176893,2048
+Random Forest,resnet50_dwt_enhanced,True,True,True,0.2833333333333333,2048
+Random Forest,resnet50_cwt_baseline,True,True,True,0.5581299943110849,2048
+Random Forest,resnet50_cwt_enhanced,True,True,True,0.39648572755415,2048
+Random Forest,inceptionv3_stft_baseline,True,True,True,0.4520444355239979,2048
+Random Forest,inceptionv3_stft_enhanced,True,True,True,0.42684417862135443,2048
+Random Forest,inceptionv3_dwt_baseline,True,True,True,0.2937277168715996,2048
+Random Forest,inceptionv3_dwt_enhanced,True,True,True,0.33045215062243743,2048
+Random Forest,inceptionv3_cwt_baseline,True,True,True,0.2402021127021128,2048
+Random Forest,inceptionv3_cwt_enhanced,True,True,True,0.4565153776431616,2048

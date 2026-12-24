@@ -1,0 +1,21 @@
+{
+    "classifier": "SVM",
+    "configuration_id": "vgg16_dwt_baseline",
+    "architecture": "vgg16",
+    "representation": "DWT",
+    "variant": "baseline",
+    "protocol_sha256": "ea40f768dd232cf3932f9e5c002d992f45d96527666464729f66ccee363c7c22",
+    "sample_sha256": "fd944c50b9c6db1433e5fb2cd7d7e998377e11fa9c3db9428ff21adc41d8d780",
+    "implementation_sha256": "7a92d867295b563440c111009837d0d9527c769928040303394781e8829912b9",
+    "warmup_executions": 5,
+    "recorded_measurements": 20,
+    "classifier_loading_seconds": 0.013104696990922093,
+    "feature_matches": 20,
+    "prediction_matches": 20,
+    "mean_end_to_end_ms": 6.203012550395215,
+    "median_end_to_end_ms": 6.194788998982403,
+    "p95_end_to_end_ms": 6.274448197655147,
+    "measurements_sha256": "61ec7c953f77eedb8abd04fb75fa2a394456c4fd6dafca884914080ddef58133",
+    "pipeline_processing_seconds": 0.27644360800331924,
+    "completed": true
+}

@@ -1,0 +1,32 @@
+{
+    "evaluation_partition": "Validation",
+    "matched_preprocessing_comparisons": 234,
+    "reference_preprocessing_comparisons": 18,
+    "contaminated_preprocessing_comparisons": 108,
+    "mitigated_preprocessing_comparisons": 108,
+    "figures_generated": 9,
+    "comparison_tables_generated": 5,
+    "figure_directory": "results/figures/artifact_robustness/full_validation/45ae932e2af6c1b1",
+    "figure_fingerprints": {
+        "01_overall_classification_performance.png": "10e32fd59161df5a07134ad23cfc72dd92a2af9472945813ea7a72962b7b4334",
+        "02_artifact_snr_classification_performance.png": "e9448cc49592a03744aff5437629ad8601f7c0da23aca8234b70abc43b83a899",
+        "03_ica_f1_recovery.png": "4e94ceb03d900b07eaa4b56365b329fa6bf1599a506f3b9dc211fb0ad108311a",
+        "04_preprocessing_comparison.png": "385c0fb803a3d6355c495a6b6ea21ca1655c37843651e5f4924a49b6e91b66f4",
+        "05_architecture_robustness.png": "1e445c5add32d02dba5c0060632e064e0c0c8b51fad577bb3ef5d9892701dcae",
+        "06_representation_robustness.png": "312f4f5e67cc2dd7fa07c3a2bb1ed7c82ffc066197f2f5e978feefb65267c656",
+        "07_classifier_preprocessing_robustness.png": "99485330e309575a24495acd566d93ca632fc07b24cb130447409d317b0f714a",
+        "08_signal_restoration_nrmse.png": "569c2725f84f013404e5774d4759d190bc25a841a0d2118fd9e16d024c5bcc34",
+        "09_ica_convergence_and_removal.png": "dd525bf525de01f0eac8f811ed1854f4be99a593056f0c9125f2bf244a9b2dfb"
+    },
+    "table_fingerprints": {
+        "artifact_full_preprocessing_comparison.csv": "db42c87bc0ae494f771850829bec4ab174aaeb9beef7a6002813e9975ae391d7",
+        "artifact_full_preprocessing_condition_summary.csv": "a9f6fc694c7e3c2f58c7a8af89e17848bb654a89aaf42c6544d1736991c5dfc3",
+        "artifact_full_architecture_robustness_summary.csv": "383d2205847aff0d64d08f4700e0449e283b6af3786de881ba803898b359fa5a",
+        "artifact_full_representation_robustness_summary.csv": "8902b7df4c47f4b18aabe37cfc3a4784d7955b42fc0d9258964af4f578ef4679",
+        "artifact_full_variant_robustness_summary.csv": "7d904fa334cf081060237002c689f96705ebd05c4db82180cf2e73c952c1835f"
+    },
+    "held_out_test_evaluation_performed": false,
+    "visualization_complete": true,
+    "execution_seconds": 4.244918622993282,
+    "status": "Passed"
+}

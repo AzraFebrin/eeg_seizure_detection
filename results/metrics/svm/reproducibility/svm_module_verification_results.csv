@@ -1,0 +1,19 @@
+Configuration ID,Feature dimensions,Validation observations,Maximum absolute score difference,Bitwise identical scores,Model integrity verified,Threshold integrity verified,Default predictions matched,Optimized predictions matched,Validation metrics matched,Single-observation inference verified,Status
+vgg16_stft_baseline,512,1553,0.0,True,True,True,True,True,True,True,Passed
+vgg16_stft_enhanced,512,1553,0.0,True,True,True,True,True,True,True,Passed
+vgg16_dwt_baseline,512,1553,0.0,True,True,True,True,True,True,True,Passed
+vgg16_dwt_enhanced,512,1553,0.0,True,True,True,True,True,True,True,Passed
+vgg16_cwt_baseline,512,1553,0.0,True,True,True,True,True,True,True,Passed
+vgg16_cwt_enhanced,512,1553,0.0,True,True,True,True,True,True,True,Passed
+resnet50_stft_baseline,2048,1553,0.0,True,True,True,True,True,True,True,Passed
+resnet50_stft_enhanced,2048,1553,0.0,True,True,True,True,True,True,True,Passed
+resnet50_dwt_baseline,2048,1553,0.0,True,True,True,True,True,True,True,Passed
+resnet50_dwt_enhanced,2048,1553,0.0,True,True,True,True,True,True,True,Passed
+resnet50_cwt_baseline,2048,1553,0.0,True,True,True,True,True,True,True,Passed
+resnet50_cwt_enhanced,2048,1553,0.0,True,True,True,True,True,True,True,Passed
+inceptionv3_stft_baseline,2048,1553,0.0,True,True,True,True,True,True,True,Passed
+inceptionv3_stft_enhanced,2048,1553,0.0,True,True,True,True,True,True,True,Passed
+inceptionv3_dwt_baseline,2048,1553,0.0,True,True,True,True,True,True,True,Passed
+inceptionv3_dwt_enhanced,2048,1553,0.0,True,True,True,True,True,True,True,Passed
+inceptionv3_cwt_baseline,2048,1553,0.0,True,True,True,True,True,True,True,Passed
+inceptionv3_cwt_enhanced,2048,1553,0.0,True,True,True,True,True,True,True,Passed

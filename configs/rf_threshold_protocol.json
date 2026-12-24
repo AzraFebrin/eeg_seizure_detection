@@ -1,0 +1,23 @@
+{
+    "classifier": "Random Forest",
+    "search_fingerprint": "60d929e3edacc5857867024f891aa0a78af35ec17f94afa302d0681cc429ee6a",
+    "total_configurations": 18,
+    "optimization_partition": "Validation",
+    "validation_observations": 1553,
+    "default_threshold": 0.5,
+    "threshold_candidate_method": "Unique validation probabilities and boundary thresholds",
+    "threshold_range": [
+        0.0,
+        1.0
+    ],
+    "prediction_rule": "positive probability > threshold",
+    "selection_metric": "F1-score",
+    "tie_breaking_order": [
+        "Balanced accuracy",
+        "Distance from default threshold",
+        "Higher threshold"
+    ],
+    "additional_model_training": false,
+    "probability_calibration_performed": false,
+    "held_out_test_evaluation_performed": false
+}

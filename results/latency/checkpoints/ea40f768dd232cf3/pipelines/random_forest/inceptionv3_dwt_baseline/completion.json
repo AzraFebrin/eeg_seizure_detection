@@ -1,0 +1,21 @@
+{
+    "classifier": "Random Forest",
+    "configuration_id": "inceptionv3_dwt_baseline",
+    "architecture": "inceptionv3",
+    "representation": "DWT",
+    "variant": "baseline",
+    "protocol_sha256": "ea40f768dd232cf3932f9e5c002d992f45d96527666464729f66ccee363c7c22",
+    "sample_sha256": "fd944c50b9c6db1433e5fb2cd7d7e998377e11fa9c3db9428ff21adc41d8d780",
+    "implementation_sha256": "7a92d867295b563440c111009837d0d9527c769928040303394781e8829912b9",
+    "warmup_executions": 5,
+    "recorded_measurements": 20,
+    "classifier_loading_seconds": 0.06989648099988699,
+    "feature_matches": 20,
+    "prediction_matches": 20,
+    "mean_end_to_end_ms": 31.808999349595982,
+    "median_end_to_end_ms": 31.811119501071516,
+    "p95_end_to_end_ms": 32.01559960070881,
+    "measurements_sha256": "47b693b2e9badada69048a0ead5271e37dd5b979d1563a4bc247cded62def7f1",
+    "pipeline_processing_seconds": 1.3336917690030532,
+    "completed": true
+}

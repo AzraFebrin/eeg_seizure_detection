@@ -1,0 +1,4 @@
+Architecture,Initialization seconds,Device
+vgg16,1.6960255020094337,cuda:0
+resnet50,0.5805315489997156,cuda:0
+inceptionv3,0.4713633499923162,cuda:0

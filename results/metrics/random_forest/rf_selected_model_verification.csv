@@ -1,0 +1,19 @@
+Configuration ID,Candidate ID,Feature dimensions,Number of trees,Validation observations,Maximum absolute score difference,Bitwise identical scores,Model fingerprint matched,Score fingerprint matched,Predictions matched,Validation metrics matched,Reload inference time (seconds),Status
+vgg16_stft_baseline,RF_C035,512,200,1553,0.0,True,True,True,True,True,0.03273252800136106,Passed
+vgg16_stft_enhanced,RF_C036,512,300,1553,0.0,True,True,True,True,True,0.04841117399337236,Passed
+vgg16_dwt_baseline,RF_C009,512,300,1553,0.0,True,True,True,True,True,0.04866647100425325,Passed
+vgg16_dwt_enhanced,RF_C025,512,100,1553,0.0,True,True,True,True,True,0.01684384599502664,Passed
+vgg16_cwt_baseline,RF_C018,512,300,1553,0.0,True,True,True,True,True,0.04681914400134701,Passed
+vgg16_cwt_enhanced,RF_C029,512,200,1553,0.0,True,True,True,True,True,0.03215221300342819,Passed
+resnet50_stft_baseline,RF_C036,2048,300,1553,0.0,True,True,True,True,True,0.05058969100355171,Passed
+resnet50_stft_enhanced,RF_C015,2048,300,1553,0.0,True,True,True,True,True,0.05393548800202552,Passed
+resnet50_dwt_baseline,RF_C034,2048,100,1553,0.0,True,True,True,True,True,0.017055012001947034,Passed
+resnet50_dwt_enhanced,RF_C015,2048,300,1553,0.0,True,True,True,True,True,0.05204087800666457,Passed
+resnet50_cwt_baseline,RF_C036,2048,300,1553,0.0,True,True,True,True,True,0.046707120003702585,Passed
+resnet50_cwt_enhanced,RF_C047,2048,200,1553,0.0,True,True,True,True,True,0.031164738000370562,Passed
+inceptionv3_stft_baseline,RF_C036,2048,300,1553,0.0,True,True,True,True,True,0.05301937399781309,Passed
+inceptionv3_stft_enhanced,RF_C036,2048,300,1553,0.0,True,True,True,True,True,0.05318223799986299,Passed
+inceptionv3_dwt_baseline,RF_C054,2048,300,1553,0.0,True,True,True,True,True,0.049518761996296234,Passed
+inceptionv3_dwt_enhanced,RF_C054,2048,300,1553,0.0,True,True,True,True,True,0.0495191000009072,Passed
+inceptionv3_cwt_baseline,RF_C018,2048,300,1553,0.0,True,True,True,True,True,0.049871451999933925,Passed
+inceptionv3_cwt_enhanced,RF_C024,2048,300,1553,0.0,True,True,True,True,True,0.048181398000451736,Passed

@@ -1,0 +1,54 @@
+{
+    "search_fingerprint": "6674ffabbdc4ecb420cf006be1e7859591ff2bfba684ead1ed542d9e01de14a5",
+    "classifier": "Support Vector Machine",
+    "implementation": "scikit-learn SVC",
+    "feature_configurations": 18,
+    "candidates_per_configuration": 36,
+    "completed_candidate_fits": 648,
+    "selected_models": 18,
+    "all_candidates_converged": true,
+    "all_selected_models_verified": true,
+    "selection_protocol": {
+        "partition": "Validation",
+        "primary_metric": "Average precision",
+        "tie_breakers": [
+            "F1-score",
+            "Balanced accuracy",
+            "Candidate ID"
+        ],
+        "decision_threshold": 0.0
+    },
+    "computational_summary": {
+        "candidate_training_seconds": 6022.296673044049,
+        "candidate_validation_scoring_seconds": 1788.0189396790047,
+        "selected_model_refit_seconds": 85.41426097498697,
+        "selected_model_storage_mib": 249.53427982330322,
+        "hourly_hpc_rate_rm": 8.27,
+        "estimated_candidate_training_cost_rm": 13.834553746131746
+    },
+    "selected_model_fingerprints": {
+        "vgg16_stft_baseline": "5adfc9bdcfbbf9f5395873d1b0aef18531c3ab02d4cd4960d46d83dde57a1855",
+        "vgg16_stft_enhanced": "948f8cb4684768ca038c463298ccd46369cb6224799493478ea3e42d4759ef06",
+        "vgg16_dwt_baseline": "e02b12d8fa4a252625805276f3a725a70da4ff7ab41f5edf14e1d774d6a5c6bc",
+        "vgg16_dwt_enhanced": "d4c2ce09be73a631d79337bcb2b0db739fd20cbe5265e6b82ac2b42c08191d62",
+        "vgg16_cwt_baseline": "475bc1b7c294a48528dea37634847e737c0b3e432e2d3121c894e06d7ed8a0d5",
+        "vgg16_cwt_enhanced": "ca06ee561cb6d7c5ac94570be794fc26cea1d1f9c15f92ce822f7067cf7306ff",
+        "resnet50_stft_baseline": "78d696c7ccc5a3481fe73e0ede3e372692e106a49c054cc81cc09843df66fe8b",
+        "resnet50_stft_enhanced": "f99f77aa9fba92516329bc195faaf5970f5228c25699f50cea436e2d26254448",
+        "resnet50_dwt_baseline": "437b58f7328e6d3f114a9173afa1e591d1c33d2e4c87065e6a68a037e54ad833",
+        "resnet50_dwt_enhanced": "e66dfa855c985f396e6a8153417d2f580bfd1b0a84d6f14b1a78653be8c1d34e",
+        "resnet50_cwt_baseline": "6d4fa2e050a74dc65f7a1ebae36c1bae821969d70e5a71d271765814d5dacbca",
+        "resnet50_cwt_enhanced": "2fec8b8332f695ebc4a13f08fc2fb1859121d8580291e13e00554389c216d1c1",
+        "inceptionv3_stft_baseline": "709ebd9b8fe667372e361ffdf535df03cd4cbc8f03c0a1230ea285323217bb1c",
+        "inceptionv3_stft_enhanced": "3aab7eb17a5f041910c18343624a4e292620300c901db3e93d9158803367de1c",
+        "inceptionv3_dwt_baseline": "eb1051f1ec3970500c627501c8fee49d1732bfc6dfdbde4c93428b01c222a6b7",
+        "inceptionv3_dwt_enhanced": "8b1f6ebe12800c272612a1c1247e15bee847d9a93f184807a787f5d06ec18880",
+        "inceptionv3_cwt_baseline": "5a1a91c0c8e6e584598863b8524b0d658e31de9aa9baa291106a7b054cdf9cea",
+        "inceptionv3_cwt_enhanced": "c86627fa7403c5715c2bf7a14415176158697d12e9cae9369f21953aa04799a2"
+    },
+    "full_hyperparameter_search_complete": true,
+    "threshold_optimization_complete": false,
+    "held_out_test_evaluation_performed": false,
+    "patient_independent_evaluation": false,
+    "status": "Passed"
+}

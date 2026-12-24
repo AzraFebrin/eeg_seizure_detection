@@ -1,0 +1,15 @@
+{
+    "classifier": "SVM",
+    "evaluation_partition": "Testing",
+    "configurations": 18,
+    "testing_observations": 1554,
+    "testing_predictions": 27972,
+    "model_selection_sha256": "c8eb318fbdc2dac7a0e2890774cb0b4a8041dd8e59511c0a5dd3aa298b80878d",
+    "predictions_sha256": "d7cb0d6ddfa4bd85ed805cb133bf7a32a7ad76daae712f1106569d4c52356f84",
+    "metrics_sha256": "2a94862ab7c579fc650c70dd88d6480dc948768b8bbe5cf4b78239da9977aa14",
+    "execution_seconds": 25.718011870994815,
+    "model_retraining_performed": false,
+    "threshold_reoptimization_performed": false,
+    "held_out_test_evaluation_performed": true,
+    "status": "Passed"
+}

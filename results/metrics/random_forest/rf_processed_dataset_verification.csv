@@ -1,0 +1,3 @@
+Variant,Observations,Channels,Samples per channel,Data type,Dataset SHA-256,Fingerprint matched,Status
+baseline,10356,18,2048,float32,730426619321458a1d2e6233107884a6f03a0d18ff566347def02a4a687c8f18,True,Passed
+enhanced,10356,18,2048,float32,d01e33d96716d8762ec7b728749291560bec05e91ebde27aa739e3203aabacd5,True,Passed

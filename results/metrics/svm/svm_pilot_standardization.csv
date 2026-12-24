@@ -1,0 +1,2 @@
+Configuration,Training observations,Validation observations,Feature dimensions,Constant training dimensions,Nonconstant training dimensions,Maximum absolute training mean,Maximum training std deviation from one,Mean absolute validation feature mean,Mean validation feature std,Standardization time (seconds),Validation used for fitting,Test used for fitting
+vgg16_stft_baseline,7249,1553,512,0,512,3.2791859079591023e-15,2.7977620220553945e-13,0.022313677207520893,1.0098412808288209,0.027358616000128677,False,False

@@ -1,0 +1,18 @@
+{
+    "search_fingerprint": "6674ffabbdc4ecb420cf006be1e7859591ff2bfba684ead1ed542d9e01de14a5",
+    "selection_partition": "Validation",
+    "primary_metric": "F1-score",
+    "tie_breakers": [
+        "Sensitivity",
+        "Specificity",
+        "Distance from default",
+        "Threshold"
+    ],
+    "default_threshold": 0.0,
+    "prediction_rule": "decision_score > threshold",
+    "candidate_strategy": "All distinct validation decision boundaries",
+    "positive_class": 1,
+    "validation_observations": 1553,
+    "model_refitting_required": false,
+    "held_out_test_evaluation": false
+}

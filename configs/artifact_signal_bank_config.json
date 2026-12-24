@@ -1,0 +1,25 @@
+{
+    "observations": 16,
+    "total_signals": 416,
+    "signals_per_variant": 208,
+    "artifact_types": [
+        "ocular_like",
+        "muscle_like",
+        "power_line"
+    ],
+    "snr_levels_db": [
+        10.0,
+        0.0
+    ],
+    "signal_fingerprints": {
+        "baseline": "bcc170ffe29fe64fcb3dde1a6adf2e0fdb3252e6a3e9b870f89d593db9999f3b",
+        "enhanced": "daddf9651e0c89027ebe1aed00db21e3d441c88ca5f1f9eae3f371a084151eda"
+    },
+    "registry_sha256": "df56cea1253f409ac87bbef29b9893f4728efee6e5a652e3a154a4efe608c2d6",
+    "signal_bank_seconds": 24.141907568002352,
+    "reference_signal_verification": true,
+    "ica_fallback_verification": true,
+    "training_normalization_reused": true,
+    "held_out_test_evaluation_performed": false,
+    "signal_bank_complete": true
+}
